@@ -1,0 +1,737 @@
+{
+  "audit": {
+    "athlete_rows": 252565,
+    "modern_rows": 124244,
+    "modern_medalist_rows": 18301,
+    "modern_raw_awards": 8508,
+    "modern_groups": 42,
+    "modern_official_awards": 8392,
+    "reconciled_cells": 168,
+    "fallback_cells": 13,
+    "program_max_year": 2024,
+    "paris_named_nocs": 204,
+    "paris_events": 329,
+    "paris_official_gold_all": 328,
+    "paris_official_total_all": 1039
+  },
+  "backtests": [
+    {
+      "year": 2004,
+      "n": 201,
+      "host_factor": 1.1185989777865046,
+      "novice_scale": 1.0,
+      "sigma": 0.24,
+      "model": {
+        "gold_mae": 0.5992039800995025,
+        "gold_rmse": 1.4836655859841599,
+        "total_mae": 1.2266003316749585,
+        "total_rmse": 2.9728053849462728,
+        "gold_coverage_all": 0.9800995024875622,
+        "gold_width_all": 2.2039800995024876,
+        "gold_coverage_major": 0.9565217391304348,
+        "gold_width_major": 11.565217391304348,
+        "total_coverage_all": 0.9601990049751243,
+        "total_width_all": 5.303482587064677,
+        "total_coverage_major": 0.9565217391304348,
+        "total_width_major": 27.47826086956522
+      },
+      "persistence": {
+        "gold_mae": 0.5373134328358209,
+        "gold_rmse": 1.4000710714014215,
+        "total_mae": 1.054726368159204,
+        "total_rmse": 2.343616289718271
+      },
+      "weighted_noc": {
+        "gold_mae": 0.6204022401266591,
+        "gold_rmse": 1.58565344776988,
+        "total_mae": 1.2725104057352934,
+        "total_rmse": 3.1309145135225878
+      },
+      "no_host": {
+        "gold_mae": 0.5987285793255942,
+        "gold_rmse": 1.4756338392588706,
+        "total_mae": 1.2055500276395799,
+        "total_rmse": 2.953669672686496
+      },
+      "actual_inputs": {
+        "gold_mae": 0.5949695964621338,
+        "gold_rmse": 1.468517380171698,
+        "total_mae": 1.2163626312880047,
+        "total_rmse": 2.9444397592711766
+      },
+      "first": {
+        "n": 83,
+        "mean": 4.908888888888889,
+        "actual": 3,
+        "new_outside_roster": 0,
+        "brier": 0.03787383608508106,
+        "interval": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "year": 2008,
+      "n": 205,
+      "host_factor": 1.2365865091424244,
+      "novice_scale": 0.6012934401631356,
+      "sigma": 0.24,
+      "model": {
+        "gold_mae": 0.6098644986449865,
+        "gold_rmse": 1.8321560217529973,
+        "total_mae": 1.4661571815718157,
+        "total_rmse": 3.934608552640439,
+        "gold_coverage_all": 0.9560975609756097,
+        "gold_width_all": 2.1170731707317074,
+        "gold_coverage_major": 0.7619047619047619,
+        "gold_width_major": 11.571428571428571,
+        "total_coverage_all": 0.9121951219512195,
+        "total_width_all": 5.151219512195122,
+        "total_coverage_major": 0.8095238095238095,
+        "total_width_major": 28.38095238095238
+      },
+      "persistence": {
+        "gold_mae": 0.697560975609756,
+        "gold_rmse": 1.883173243069961,
+        "total_mae": 1.6,
+        "total_rmse": 4.474316952912696
+      },
+      "weighted_noc": {
+        "gold_mae": 0.6675162835350165,
+        "gold_rmse": 2.0437229361220886,
+        "total_mae": 1.475168773742076,
+        "total_rmse": 4.341548369065869
+      },
+      "no_host": {
+        "gold_mae": 0.6457669376693768,
+        "gold_rmse": 2.0582098471163324,
+        "total_mae": 1.5330623306233062,
+        "total_rmse": 4.411697778630455
+      },
+      "actual_inputs": {
+        "gold_mae": 0.6120650406504065,
+        "gold_rmse": 1.8603400141863897,
+        "total_mae": 1.4683577235772358,
+        "total_rmse": 3.980327433764201
+      },
+      "first": {
+        "n": 83,
+        "mean": 2.4944444444444445,
+        "actual": 6,
+        "new_outside_roster": 1,
+        "brier": 0.06852326342406663,
+        "interval": [
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "year": 2012,
+      "n": 205,
+      "host_factor": 1.3318103492039317,
+      "novice_scale": 1.0146194890141484,
+      "sigma": 0.48,
+      "model": {
+        "gold_mae": 0.7107967479674796,
+        "gold_rmse": 1.9148171194721932,
+        "total_mae": 1.4468184281842817,
+        "total_rmse": 3.3220102641506015,
+        "gold_coverage_all": 0.9707317073170731,
+        "gold_width_all": 2.824390243902439,
+        "gold_coverage_major": 0.96,
+        "gold_width_major": 15.36,
+        "total_coverage_all": 0.9707317073170731,
+        "total_width_all": 7.9365853658536585,
+        "total_coverage_major": 0.96,
+        "total_width_major": 42.68
+      },
+      "persistence": {
+        "gold_mae": 0.6487804878048781,
+        "gold_rmse": 1.7544368841562255,
+        "total_mae": 1.248780487804878,
+        "total_rmse": 2.7354938912869633
+      },
+      "weighted_noc": {
+        "gold_mae": 0.6583721242327186,
+        "gold_rmse": 1.846006720545426,
+        "total_mae": 1.4437853170501032,
+        "total_rmse": 3.428607610590401
+      },
+      "no_host": {
+        "gold_mae": 0.7034363143631437,
+        "gold_rmse": 1.9569660717452564,
+        "total_mae": 1.4709159891598917,
+        "total_rmse": 3.50473119722895
+      },
+      "actual_inputs": {
+        "gold_mae": 0.7101246612466123,
+        "gold_rmse": 1.916522153147458,
+        "total_mae": 1.4665474254742548,
+        "total_rmse": 3.3666097180511736
+      },
+      "first": {
+        "n": 79,
+        "mean": 3.8088888888888888,
+        "actual": 7,
+        "new_outside_roster": 0,
+        "brier": 0.0779290514142835,
+        "interval": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "year": 2016,
+      "n": 206,
+      "host_factor": 1.3743678437082891,
+      "novice_scale": 1.3090081110596659,
+      "sigma": 0.48,
+      "model": {
+        "gold_mae": 0.6256957928802588,
+        "gold_rmse": 1.4612522275896598,
+        "total_mae": 1.4796655879180152,
+        "total_rmse": 3.611078768422087,
+        "gold_coverage_all": 0.970873786407767,
+        "gold_width_all": 2.8349514563106797,
+        "gold_coverage_major": 0.9310344827586207,
+        "gold_width_major": 13.827586206896552,
+        "total_coverage_all": 0.9660194174757282,
+        "total_width_all": 7.941747572815534,
+        "total_coverage_major": 0.9310344827586207,
+        "total_width_major": 38.41379310344828
+      },
+      "persistence": {
+        "gold_mae": 0.5922330097087378,
+        "gold_rmse": 1.4747058288192252,
+        "total_mae": 1.2135922330097086,
+        "total_rmse": 2.9063038281892646
+      },
+      "weighted_noc": {
+        "gold_mae": 0.610200297564365,
+        "gold_rmse": 1.5004835240209975,
+        "total_mae": 1.4458514435749237,
+        "total_rmse": 3.4258352934821974
+      },
+      "no_host": {
+        "gold_mae": 0.6183279395900755,
+        "gold_rmse": 1.4076253058105315,
+        "total_mae": 1.4922869471413158,
+        "total_rmse": 3.456487968078982
+      },
+      "actual_inputs": {
+        "gold_mae": 0.6306688241639697,
+        "gold_rmse": 1.4584791985406622,
+        "total_mae": 1.4843905070118664,
+        "total_rmse": 3.5990958734544254
+      },
+      "first": {
+        "n": 73,
+        "mean": 3.7177777777777776,
+        "actual": 2,
+        "new_outside_roster": 1,
+        "brier": 0.025915677321156773,
+        "interval": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "year": 2020,
+      "n": 207,
+      "host_factor": 1.4053654475814814,
+      "novice_scale": 1.1854521706700325,
+      "sigma": 0.48,
+      "model": {
+        "gold_mae": 0.6371443907675791,
+        "gold_rmse": 1.577598985885574,
+        "total_mae": 1.6112184648416537,
+        "total_rmse": 3.325902944018952,
+        "gold_coverage_all": 0.966183574879227,
+        "gold_width_all": 2.845410628019324,
+        "gold_coverage_major": 0.96,
+        "gold_width_major": 14.92,
+        "total_coverage_all": 0.9468599033816425,
+        "total_width_all": 7.913043478260869,
+        "total_coverage_major": 0.96,
+        "total_width_major": 41.68
+      },
+      "persistence": {
+        "gold_mae": 0.7294685990338164,
+        "gold_rmse": 1.9249192215939441,
+        "total_mae": 1.671497584541063,
+        "total_rmse": 3.669958996203694
+      },
+      "weighted_noc": {
+        "gold_mae": 0.6483234286899212,
+        "gold_rmse": 1.6423155456102145,
+        "total_mae": 1.4549090247631746,
+        "total_rmse": 3.0460872199007527
+      },
+      "no_host": {
+        "gold_mae": 0.6387869028448738,
+        "gold_rmse": 1.6862369883887371,
+        "total_mae": 1.61938808373591,
+        "total_rmse": 3.4401347495249035
+      },
+      "actual_inputs": {
+        "gold_mae": 0.6376167471819645,
+        "gold_rmse": 1.4974037052524767,
+        "total_mae": 1.4349543746645197,
+        "total_rmse": 2.8442290180264944
+      },
+      "first": {
+        "n": 72,
+        "mean": 3.2333333333333334,
+        "actual": 3,
+        "new_outside_roster": 0,
+        "brier": 0.040037174211248285,
+        "interval": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "n": 206,
+      "host_factor": 1.3594689442528392,
+      "novice_scale": 1.1684585615992549,
+      "sigma": 0.48,
+      "model": {
+        "gold_mae": 0.712017259978425,
+        "gold_rmse": 1.9812032593926772,
+        "total_mae": 1.7164401294498384,
+        "total_rmse": 5.422980659903213,
+        "gold_coverage_all": 0.970873786407767,
+        "gold_width_all": 3.1407766990291264,
+        "gold_coverage_major": 0.9545454545454546,
+        "gold_width_major": 16.681818181818183,
+        "total_coverage_all": 0.9466019417475728,
+        "total_width_all": 8.825242718446601,
+        "total_coverage_major": 1.0,
+        "total_width_major": 46.40909090909091
+      },
+      "persistence": {
+        "gold_mae": 0.6893203883495146,
+        "gold_rmse": 1.9878270323847624,
+        "total_mae": 1.7572815533980584,
+        "total_rmse": 5.947994685328748
+      },
+      "weighted_noc": {
+        "gold_mae": 0.7337003804319061,
+        "gold_rmse": 2.102213581685144,
+        "total_mae": 1.6629967997001973,
+        "total_rmse": 5.576196069866556
+      },
+      "no_host": {
+        "gold_mae": 0.7274325782092772,
+        "gold_rmse": 1.9876871493682384,
+        "total_mae": 1.7435922330097084,
+        "total_rmse": 5.570204445263032
+      },
+      "actual_inputs": {
+        "gold_mae": 0.6456742179072277,
+        "gold_rmse": 1.4081559318381929,
+        "total_mae": 1.1956202804746494,
+        "total_rmse": 2.3304212474784016
+      },
+      "first": {
+        "n": 70,
+        "mean": 3.382222222222222,
+        "actual": 4,
+        "new_outside_roster": 0,
+        "brier": 0.055834144620811293,
+        "interval": [
+          1,
+          7
+        ]
+      }
+    }
+  ],
+  "sigma": 0.48,
+  "sigma_grid": {
+    "0.0": [
+      0.007353497164461248,
+      0.04446712018140591,
+      0.014799999999999999,
+      0.08705112960761,
+      0.046800000000000015,
+      0.0013223140495867778
+    ],
+    "0.12": [
+      0.007353497164461248,
+      0.04446712018140591,
+      0.011600000000000004,
+      0.029976218787158157,
+      0.0020000000000000035,
+      0.0021487603305785138
+    ],
+    "0.24": [
+      0.0031947069943289233,
+      0.01362811791383221,
+      0.0004000000000000007,
+      0.010000000000000009,
+      0.001999999999999997,
+      0.0015289256198347113
+    ],
+    "0.36": [
+      0.0031947069943289233,
+      0.010907029478458055,
+      0.001999999999999997,
+      0.0009631391200951218,
+      0.001999999999999997,
+      0.006487603305785123
+    ],
+    "0.48": [
+      0.0031947069943289233,
+      0.005918367346938776,
+      0.003599999999999993,
+      0.0009631391200951218,
+      0.003599999999999993,
+      0.006487603305785123
+    ]
+  },
+  "novice_scale": 1.2031758949160576,
+  "host_factor": 1.4485253362888815,
+  "host_ratios": [
+    [
+      2000,
+      1.399662265676655
+    ],
+    [
+      2004,
+      1.6706087902626798
+    ],
+    [
+      2008,
+      1.6121445358549085
+    ],
+    [
+      2012,
+      1.610293279530722
+    ],
+    [
+      2016,
+      1.2005030777602748
+    ],
+    [
+      2020,
+      1.4084663066236414
+    ],
+    [
+      2024,
+      1.7244009586065387
+    ]
+  ],
+  "program": {
+    "Archery": 5,
+    "Artistic Swimming": 2,
+    "Athletics": 48,
+    "Badminton": 5,
+    "Baseball and Softball": 2,
+    "Basketball": 4,
+    "Boxing": 13,
+    "Canoeing": 16,
+    "Cricket": 2,
+    "Cycling": 22,
+    "Diving": 8,
+    "Equestrian": 6,
+    "Fencing": 12,
+    "Flag football": 2,
+    "Football": 2,
+    "Golf": 2,
+    "Gymnastics": 18,
+    "Handball": 2,
+    "Hockey": 2,
+    "Judo": 15,
+    "Lacrosse": 2,
+    "Marathon Swimming": 2,
+    "Modern Pentathlon": 2,
+    "Rowing": 14,
+    "Rugby Sevens": 2,
+    "Sailing": 10,
+    "Shooting": 15,
+    "Skateboarding": 4,
+    "Sport Climbing": 4,
+    "Squash": 2,
+    "Surfing": 2,
+    "Swimming": 35,
+    "Table Tennis": 5,
+    "Taekwondo": 8,
+    "Tennis": 5,
+    "Triathlon": 3,
+    "Volleyball": 4,
+    "Water Polo": 2,
+    "Weightlifting": 10,
+    "Wrestling": 18
+  },
+  "supply": {
+    "Gold": 337,
+    "Silver": 337,
+    "Bronze": 391
+  },
+  "first": {
+    "n": 66,
+    "mean": 3.6852,
+    "median": 4,
+    "interval": [
+      1,
+      7
+    ],
+    "distribution": {
+      "0": 0.0213,
+      "1": 0.0901,
+      "2": 0.1689,
+      "3": 0.2108,
+      "4": 0.1986,
+      "5": 0.1512,
+      "6": 0.0856,
+      "7": 0.0432,
+      "8": 0.0197,
+      "9": 0.007,
+      "10": 0.0025,
+      "11": 0.0004,
+      "12": 0.0006,
+      "13": 0.0001
+    }
+  },
+  "coach_cases": [
+    {
+      "country": "USA",
+      "sport": "Volleyball",
+      "before": [
+        1996,
+        2000,
+        2004
+      ],
+      "after": 2008,
+      "pre": [
+        0,
+        0,
+        0
+      ],
+      "actual": 1,
+      "expected": 0.0,
+      "excess": 1.0,
+      "peers": 4,
+      "p_upper": 0.2,
+      "peer_median": -0.16666666666666666,
+      "peer_adjusted": 1.1666666666666667,
+      "exposure_before": [
+        3,
+        3,
+        3
+      ],
+      "exposure_after": 3,
+      "recent_series": {
+        "1992": 1,
+        "1996": 0,
+        "2000": 0,
+        "2004": 0,
+        "2008": 1,
+        "2012": 1,
+        "2016": 1,
+        "2020": 1,
+        "2024": 1
+      }
+    },
+    {
+      "country": "CHN",
+      "sport": "Volleyball",
+      "before": [
+        2004,
+        2008,
+        2012
+      ],
+      "after": 2016,
+      "pre": [
+        1,
+        1,
+        0
+      ],
+      "actual": 1,
+      "expected": 0.6666666666666666,
+      "excess": 0.33333333333333337,
+      "peers": 5,
+      "p_upper": 0.3333333333333333,
+      "peer_median": -0.3333333333333333,
+      "peer_adjusted": 0.6666666666666667,
+      "exposure_before": [
+        3,
+        3,
+        3
+      ],
+      "exposure_after": 3,
+      "recent_series": {
+        "1992": 0,
+        "1996": 1,
+        "2000": 0,
+        "2004": 1,
+        "2008": 1,
+        "2012": 0,
+        "2016": 1,
+        "2020": 0,
+        "2024": 0
+      }
+    },
+    {
+      "country": "ROU",
+      "sport": "Gymnastics",
+      "before": [
+        1968,
+        1972
+      ],
+      "after": 1976,
+      "pre": [
+        0,
+        0
+      ],
+      "actual": 7,
+      "expected": 0.0,
+      "excess": 7.0,
+      "peers": 14,
+      "p_upper": 0.06666666666666667,
+      "peer_median": 0.0,
+      "peer_adjusted": 7.0,
+      "exposure_before": [
+        18,
+        18
+      ],
+      "exposure_after": 18,
+      "recent_series": {
+        "1968": 0,
+        "1972": 0,
+        "1976": 7,
+        "1992": 5,
+        "1996": 7,
+        "2000": 5,
+        "2004": 6,
+        "2008": 2,
+        "2012": 3,
+        "2016": 0,
+        "2020": 0,
+        "2024": 1
+      }
+    },
+    {
+      "country": "USA",
+      "sport": "Gymnastics",
+      "before": [
+        1992,
+        1996
+      ],
+      "after": 2000,
+      "pre": [
+        5,
+        4
+      ],
+      "actual": 1,
+      "expected": 4.25,
+      "excess": -3.25,
+      "peers": 12,
+      "p_upper": 1.0,
+      "peer_median": 0.0,
+      "peer_adjusted": -3.25,
+      "exposure_before": [
+        20,
+        18
+      ],
+      "exposure_after": 18,
+      "recent_series": {
+        "1992": 5,
+        "1996": 4,
+        "2000": 1,
+        "2004": 6,
+        "2008": 8,
+        "2012": 5,
+        "2016": 9,
+        "2020": 6,
+        "2024": 7
+      }
+    }
+  ],
+  "coach_options": [
+    {
+      "country": "IND",
+      "sport": "Shooting",
+      "events": 15,
+      "base": 1.4110003111907987,
+      "lifts": [
+        {
+          "multiplier": 1.1,
+          "added": 0.1300450658073724,
+          "p_base": 0.7163383818338365,
+          "p_with": 0.7448191864414285
+        },
+        {
+          "multiplier": 1.25,
+          "added": 0.32181254592945185,
+          "p_base": 0.7163383818338365,
+          "p_with": 0.7812221476158445
+        },
+        {
+          "multiplier": 1.5,
+          "added": 0.6330379172206084,
+          "p_base": 0.7163383818338365,
+          "p_with": 0.8287677353980514
+        }
+      ]
+    },
+    {
+      "country": "MEX",
+      "sport": "Diving",
+      "events": 8,
+      "base": 1.5786541248894366,
+      "lifts": [
+        {
+          "multiplier": 1.1,
+          "added": 0.1394054078147191,
+          "p_base": 0.7556221095189948,
+          "p_with": 0.7821296336530064
+        },
+        {
+          "multiplier": 1.25,
+          "added": 0.3432483016795984,
+          "p_base": 0.7556221095189948,
+          "p_with": 0.8155194363704578
+        },
+        {
+          "multiplier": 1.5,
+          "added": 0.6698004840429983,
+          "p_base": 0.7556221095189948,
+          "p_with": 0.8582333524580423
+        }
+      ]
+    },
+    {
+      "country": "BRA",
+      "sport": "Gymnastics",
+      "events": 18,
+      "base": 2.5108282973331915,
+      "lifts": [
+        {
+          "multiplier": 1.1,
+          "added": 0.23335612272689765,
+          "p_base": 0.8692443669550735,
+          "p_with": 0.8886448553501177
+        },
+        {
+          "multiplier": 1.25,
+          "added": 0.5779841486341941,
+          "p_base": 0.8692443669550735,
+          "p_with": 0.911689758131817
+        },
+        {
+          "multiplier": 1.5,
+          "added": 1.138521570396465,
+          "p_base": 0.8692443669550735,
+          "p_with": 0.9387142283350236
+        }
+      ]
+    }
+  ]
+}

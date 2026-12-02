@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MATLAB runtime / autosave files
+output/matlab/prefs/
+*.asv
+*.m~
+*.mdl.autosave
+
+# Office temp / lock files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
