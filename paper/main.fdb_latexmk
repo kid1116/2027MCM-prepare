@@ -1,0 +1,25 @@
+# Fdb version 4
+["pdflatex"] 1796297925.96056 "c:/Users/12120/Desktop/2027MCM-prepare/paper/main.tex" "main.pdf" "main" 1796297926.61392 0
+  "c:/Users/12120/Desktop/2027MCM-prepare/paper/main.tex" 1796297925 956 0d10f113f3d2c5817436c3c121b7f7df ""
+  "d:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1796293817 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "d:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1796292998 1324 c910af8c371558dc20f2d7822f66fe64 ""
+  "d:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm" 1796292998 1288 655e228510b4c2a1abe905c368440826 ""
+  "d:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm" 1796292998 1292 296a67155bdbfc32aa9c636f21e91433 ""
+  "d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb" 1796292433 32080 340ef9bf63678554ee606688e7b5339d ""
+  "d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1796292433 32722 d7379af29a190c3f453aba36302ff5a9 ""
+  "d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb" 1796292433 32362 bc3f3eec7ab7d65fe700963d4017d32c ""
+  "d:/texlive/2026/texmf-dist/tex/latex/base/article.cls" 1796294483 20144 c320f103d647f141332f1a6594e2527e ""
+  "d:/texlive/2026/texmf-dist/tex/latex/base/size12.clo" 1796294483 8449 9a167f54d8e3849eb2497477d7d3768b ""
+  "d:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def" 1796294458 32329 5a14ce68d6ebeee2b94ed7e985f19882 ""
+  "d:/texlive/2026/texmf-dist/web2c/texmf.cnf" 1796292339 43815 bcd8835056a2dfac260166a1c9541261 ""
+  "d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1796296826 5693910 48a006832681b42297fe64f9053bed24 ""
+  "d:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1796296881 3673869 0f03fcd0050b06b2c7588591d8efb539 ""
+  "d:/texlive/2026/texmf.cnf" 1796296794 713 e69b156964470283e0530f5060668171 ""
+  "main.aux" 1796297926 271 bf0abc2c349a1447f975636a87fce217 "pdflatex"
+  "main.tex" 1796297925 956 0d10f113f3d2c5817436c3c121b7f7df ""
+  (generated)
+  "main.aux"
+  "main.fls"
+  "main.log"
+  "main.pdf"
+  (rewritten before read)

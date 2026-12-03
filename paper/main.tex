@@ -1,0 +1,28 @@
+\documentclass[12pt]{article}
+\author{Tianyu Wu}
+
+\begin{document}
+
+\title{Forecasting Olympic Medal Counts}
+\maketitle
+
+\section{Data and Preprocessing}
+
+We constructed a dataset of 1,783 delegation-edition records
+covering nine Summer Olympic Games from 1992 to 2024.
+Each record represents one delegation at one edition.
+
+We identified participating delegations from the athlete records.
+After standardizing delegation names to NOC codes, we joined the
+participation and medal tables by edition and delegation. For
+delegations that competed but had no entry in the medal table,
+we assigned zero medals. We then checked that the gold, silver,
+and bronze counts summed to the reported total for each record.
+
+\section{Baseline Model and Historical Backtesting}
+
+The baseline predicts each delegation's medal count using
+its result from the previous Games. We evaluate gold and
+total medal predictions separately.
+
+\end{document}
