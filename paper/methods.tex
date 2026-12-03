@@ -1,0 +1,62 @@
+\section{Data and Preprocessing}
+
+The forecast uses the athlete, medal, programme, and host tables supplied with the problem~\cite{comap2025c}. We check their fields against the supplied data dictionary. Medal counts are model inputs through 2024. The host file identifies the United States as the 2028 host, while the last year column of the local programme CSV is 2024. Accordingly, every 2028 result is conditional on a specified event programme and delegation roster.
+
+\subsection{Delegations and Historical Coverage}
+
+We constructed a dataset of 1,783 delegation-edition records covering nine Summer Olympic Games from 1992 to 2024. Each record represents one regular delegation at one edition. We identified participating delegations from the athlete records. After standardizing names to NOC codes, we joined the participation and medal tables by edition and delegation. For delegations that competed but had no entry in the medal table, we assigned zero medals. We checked that the gold, silver, and bronze counts summed to the reported total for each record.
+
+The 1992--2024 forecast window retains multiple Summer Games under broadly comparable participation patterns. To identify first-medal candidates, we search the supplied medal history back to 1896. We harmonize documented name variants, such as Ceylon and Sri Lanka, and use Russian Olympic Committee records as Russian historical results for the re-entry scenario. Predecessor or combined delegations, such as the Unified Team, retain distinct identities. Mixed teams and special categories such as neutral and refugee entries are outside the regular-delegation forecast. The main 2028 roster is the 204 regular delegations observed in Paris. A separate scenario admits Russia and Belarus, using their historical profiles.
+
+\subsection{From Athlete Rows to Sport Awards}
+
+We harmonize sport and discipline labels across editions and map them to the programme. For example, we separate open-water races from pool swimming using the event text. Some 2024 athlete records list several sports in a single field. Where those rows identify an event, we assign it to the matching discipline or its shared sport group. We keep the team label as a crew identifier and collapse duplicate records with the same edition, sport, NOC, event, medal colour, and team. Thus, a relay medal counts once for the represented delegation. Residual ambiguities include unnumbered same-delegation ties and inconsistent event labels.
+
+For each edition, NOC and colour with at least one observed sport award, we multiply the sport counts by the ratio of the corresponding official NOC count to the sum of the deduplicated awards. When official medals exist but the corresponding athlete awards are missing, we allocate them in proportion to that delegation's observed awards of other colours, or its sport entries if those awards are also absent. A final fallback uses the observed programme. Of 168 discrepancies across NOC-edition-colour cells, 13 had no matching athlete award of that colour. Reconciliation preserves official NOC totals and yields fractional sport credits for estimating strength. The Paris programme lists 35 pool-swimming events, while the athlete file yields 34 identifiable gold awards. We use programme counts to set opportunities and retain the discrepancy in the audit.
+
+\section{Medal Forecasting Model}
+
+\subsection{From a Delegation Baseline to Sport-Level Pools}
+
+The persistence model (V0) takes each delegation's medal count from the preceding edition. V1 averages the previous three editions with weights $1,0.65,0.65^2$, renormalizing over the editions entered by that delegation. V2 multiplies the host's total by the median ratio of earlier hosts' actual to V1-predicted total medals. V3 shares a fixed aggregate budget among V2 scores:
+\begin{equation}
+    \widehat T_{i,t}=M_t\frac{w_{i,t}}{\sum_j w_{j,t}},
+    \qquad
+    M_t=\operatorname{round}\left(e_{t-1}\frac{\sum_{r=1}^{3}T_{\cdot,t-r}}{\sum_{r=1}^{3}e_{t-r}}\right).
+    \label{eq:aggregate-pool}
+\end{equation}
+Here $i$ and $j$ index delegations, $t$ indexes Olympic editions, $e_t$ is the event count, $T_{\cdot,t}$ is the total of official regular-delegation medals, and $w_{i,t}$ is the V2 score. Tokyo is indexed as 2020, following the dataset. Equation~\eqref{eq:aggregate-pool} gives 1,043 medals when 2028 is assigned Paris's 329 events. The final model extends the same allocation idea to each sport and colour.
+
+\subsection{Sport Strength, Host Adjustment, and Smoothing}
+
+Let $m_{isct}$ be the reconciled historical medal credit for delegation $i$, sport $s$, and colour $c$ at edition $t$. We estimate the host multiplier from official medal \emph{shares}. At each historical host edition $u$, we divide that host's total-medal share by its average share over up to three earlier editions, weighted by $1,0.65,0.65^2$. For the $J_t$ valid ratios $r_u$ before the target, we use
+\begin{equation}
+    H_t=\exp\left[\frac{J_t}{J_t+2}\operatorname{median}_{u<t}\log r_u\right].
+    \label{eq:host}
+\end{equation}
+This shrinks the estimate toward one when few host cases are available. We divide historical hosts' medal credits by $H_t$ in their host editions to estimate underlying strength. Before estimating target shares, we multiply the upcoming host's score by $H_t$. For 2028, the multiplier is about 1.45. The effect on medal counts is smaller than a direct 45\% increase because the host competes for a shared pool.
+
+We sum adjusted medal credits with weights $0.45^{t-u-1}$ over previous editions $u$. This extends the recent-edition emphasis tested in V1. Each sport also receives a small prior based on the square root of weighted counts of delegation-event entries. We mix 97\% of that normalized sport participation profile with 3\% of a global profile based on the square root of weighted delegation size plus one. For each colour, the prior has mass two and mixes the resulting entry profile (80\%) with a normalized national medal profile (20\%). The national profile itself is smoothed with five units of the global participation profile. We also add 0.15 times each delegation's within-sport average across the three colours to each colour score. For a sport without historical medals among the forecast delegations, we use the pooled national profile directly.
+
+We reduce the variance of sport estimates by blending 50\% of each past medallist's sport weight toward its share of pooled national strength of the same colour. Let $a_{isc}$ be the score after entry smoothing and $\mathcal H$ the set of eligible delegations with a medal before $t$. For $i\in\mathcal H$ this step replaces $a_{isc}$ by
+\begin{equation}
+    (1-b)a_{isc}+b\left(\sum_{j\in\mathcal H}a_{jsc}\right)g_{ic},\qquad b=0.50,
+    \quad \sum_{i\in\mathcal H}g_{ic}=1,
+    \label{eq:blend}
+\end{equation}
+where $g_{ic}$ is the national profile normalized within $\mathcal H$. The mass available to never-medalled delegations is preserved by this blending step. The decay and blend were retained from the preliminary model comparison, which used 2004, 2008, and 2012 for development. We assess the selected specification on the later three editions. We use simple participation profiles because the future athlete list and country-specific qualification quotas are unknown. Heavy national pooling can also dilute genuine specialization, so we examine results by sport and test the fixed-budget effect of moving events between sports.
+
+\subsection{Joint Predictive Distribution}
+
+After applying the host adjustment and the first-medal calibration below, we normalize the scores so that each sport-colour share $q_{isc}$ sums to one across the forecast roster. For $e_s$ events we assign $e_s$ gold, $e_s$ silver, and $e_s$ bronze slots, plus one additional bronze per event in boxing, judo, taekwondo, wrestling, and karate, if present. Thus the main Paris-sized programme implies 329 gold, 329 silver, and 383 bronze medals, or 1,041 total. This supply convention differs from the empirical aggregate pool in Equation~\eqref{eq:aggregate-pool}, and it does not reproduce every tie, vacancy, or subsequent medal reallocation.
+
+In replication $b$, a common delegation perturbation $U_i^{(b)}=\exp(\sigma Z_i^{(b)})$, $Z_i^{(b)}\sim N(0,1)$, modifies that delegation's share across sports and colours:
+\begin{equation}
+    p_{isc}^{(b)}=\frac{q_{isc}U_i^{(b)}}{\sum_j q_{jsc}U_j^{(b)}}.
+    \label{eq:simulation-shares}
+\end{equation}
+For individual sports we use multinomial allocations by colour. In the main designated team sports, each event's gold, silver, and bronze are assigned sequentially, removing each winning delegation from eligibility for the remaining colours in that event. These are sport-level approximations. They respect the medal supply and $G_i\leq T_i$ in every draw. The model does not predict which athletes qualify. We use 10,000 replications for the main 2028 forecast, report simulation means, and use the 5th and 95th percentiles as marginal 90\% prediction intervals. These are intervals for realized medal counts under the scenario. They do not include every source of structural uncertainty.
+
+\subsection{First-Medal Calibration}
+
+Delegations with no recorded medals before the target receive positive scores through the participation prior. We multiply all such scores by a common factor. To fit it, we sum the observed number of first-medal delegations over completed historical backtests, restricted to the forecast roster in each fold. For candidate multipliers we approximate the corresponding predicted sum by $\sum_i (1-\exp[-\lambda_i])$, where $\lambda_i$ is the expected total count from the fixed sport supplies and normalized shares. We choose the factor by matching those two sums over earlier folds. Final probability estimates come from the joint simulation. Each delegation contributes one to the first-medal count when its simulated total is positive, regardless of how many medals it wins.

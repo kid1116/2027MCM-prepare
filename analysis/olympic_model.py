@@ -13,6 +13,9 @@ OUTPUT = ROOT / 'output' / 'model'
 COLORS = ['Gold', 'Silver', 'Bronze']
 MODERN = list(range(1992, 2025, 4))
 TEST = list(range(2004, 2025, 4))
+CALIBRATION = TEST[:3]
+RECENCY = 0.45
+NATIONAL_BLEND = 0.50
 HOST_NAMES = {
     'Spain': 'ESP', 'United States': 'USA', 'Australia': 'AUS', 'Greece': 'GRE',
     'China': 'CHN', 'United Kingdom': 'GBR', 'Brazil': 'BRA', 'Japan': 'JPN',
@@ -45,6 +48,21 @@ PRIOR_MASS = 2.0
 
 def sport_group(name):
     return 'Cycling' if name.startswith('Cycling') else SPORT_ALIASES.get(name, name)
+
+
+def athlete_sports(rows):
+    sport = rows.Sport.copy()
+    marathon = rows.Event.str.contains(r'10\s*(?:km|kilomet)|open water', case=False, regex=True)
+    swim = sport.isin(['Swimming', 'Marathon Swimming, Swimming'])
+    sport.loc[swim & marathon] = 'Marathon Swimming'
+    sport.loc[swim & ~marathon] = 'Swimming'
+    triathlon = sport.eq('Cycling Road, Triathlon')
+    sport.loc[triathlon & rows.Event.str.endswith('Individual')] = 'Triathlon'
+    sport.loc[triathlon & ~rows.Event.str.endswith('Individual')] = 'Cycling Road'
+    sport.loc[sport.eq('3x3 Basketball, Basketball')] = 'Basketball'
+    cycling = sport.str.startswith('Cycling') & sport.str.contains(',')
+    sport.loc[cycling] = 'Cycling'
+    return sport
 
 
 class OlympicData:
@@ -84,11 +102,9 @@ class OlympicData:
         self.yindex = {year: i for i, year in enumerate(MODERN)}
 
         modern = a[a.Year.isin(MODERN)].copy()
-        shared = modern.Sport.str.contains(',')
-        modern.loc[shared, 'Sport'] = modern.loc[shared, 'Event'].str.split(', ').str[0]
+        modern['Sport'] = athlete_sports(modern)
         modern['Discipline'] = modern.Sport
         modern['Sport'] = modern.Sport.map(sport_group)
-        # A multi-sport label with no allocable event still informs the national roster.
         p['Sport'] = p.Sport.str.replace('\u00a0', ' ').str.strip()
         p['Group'] = np.where(p.Sport.eq('Aquatics'), p.Discipline, p.Sport.map(sport_group))
         p = p[~p.Sport.str.startswith('Total ')]
@@ -183,11 +199,12 @@ class OlympicData:
         logs = [np.log(ratio) for _, ratio in self.host_ratios(year)]
         return float(np.exp(np.median(logs) * len(logs) / (len(logs) + 2))) if logs else 1.0
 
-    def forecast(self, year, roster, program, novice_scale=1.0, host=True, future_host=True):
+    def forecast(self, year, roster, program, novice_scale=1.0, host=True, future_host=True,
+                 recency=RECENCY, blend=NATIONAL_BLEND):
         t = self.yindex.get(year, len(MODERN))
         mask = self.mask(roster)
         i = np.arange(t)
-        d = 0.65 ** (t - i - 1)
+        d = recency ** (t - i - 1)
         history = self.medals[:t].copy()
         factor = self.host_factor(year) if host else 1.0
         for j, y in enumerate(MODERN[:t]):
@@ -212,7 +229,13 @@ class OlympicData:
             q[s] *= mask[:, None]
             # Same-sport total strength provides a small prior for medal color.
             q[s] += 0.15 * q[s].mean(axis=1, keepdims=True)
-        q[:, self.never(year), :] *= novice_scale
+        never = self.never(year)
+        q[:, never, :] *= novice_scale
+        credited = mask & ~never
+        if blend and credited.any():
+            reference = pooled[credited] / pooled[credited].sum(axis=0)
+            mass = q[:, credited, :].sum(axis=1, keepdims=True)
+            q[:, credited, :] = (1 - blend) * q[:, credited, :] + blend * mass * reference
         if host and future_host:
             q[:, self.index[self.host[year]], :] *= factor
         q /= q.sum(axis=1, keepdims=True)
@@ -345,11 +368,12 @@ def backtest(data):
         prior *= supply.sum(axis=0) / prior.sum(axis=0)
         selected = choose_sigma(sigma_history)
         saved = None
-        for s, history in sigma_history.items():
+        candidates = sigma_history if year in CALIBRATION else {selected: []}
+        for s, history in candidates.items():
             draws, _ = simulate(q, supply, data.sports, s, 900, 15000 + year)
             score = metrics(draws.mean(axis=0), target, union, draws)
-            history.append(np.mean([(score[k] - 0.90) ** 2 for k in
-                                    ['gold_coverage_major', 'total_coverage_major']]))
+            if year in CALIBRATION:
+                history.append(prediction_interval_score(draws, target, union))
             if s == selected:
                 saved = draws
                 selected_metrics = score
@@ -367,6 +391,17 @@ def backtest(data):
 
 def choose_sigma(history):
     return min(history, key=lambda s: np.mean(history[s])) if history[0.0] else 0.24
+
+
+def prediction_interval_score(draws, target, mask):
+    major = mask & (target.sum(axis=1) >= 10)
+    scores = []
+    for samples, actual in zip(observables(draws), observables(target)):
+        lo, hi = intervals(samples[:, major])
+        values = actual[major]
+        penalties = 20 * (np.maximum(lo - values, 0) + np.maximum(values - hi, 0))
+        scores.append(float((hi - lo + penalties).mean() / (1 + values.mean())))
+    return float(np.mean(scores))
 
 
 def rank_table(data, roster, draws):
@@ -447,7 +482,10 @@ def write_results():
     proposed = reference.copy()
     proposed.loc[NEW_SPORTS] = 2
     proposed.loc['Breaking'] = 0
-    q, supply, factor = data.forecast(2028, roster, proposed, scale)
+    shifted = reference.copy()
+    shifted.loc['Swimming'] -= 2
+    shifted.loc['Athletics'] += 2
+    q, supply, factor = data.forecast(2028, roster, reference, scale)
     draws, details = simulate(q, supply, data.sports, sigma, 10000, 202512, detailed=True)
     main = rank_table(data, roster, draws)
     main.to_csv(OUTPUT / 'medal_table_2028.csv', index=False, encoding='utf-8-sig', float_format='%.4f')
@@ -455,18 +493,30 @@ def write_results():
     fresh.to_csv(OUTPUT / 'first_medal_odds.csv', index=False, encoding='utf-8-sig', float_format='%.4f')
     novice = (draws[:, data.mask(roster) & data.never(2028)].sum(axis=2) > 0).sum(axis=1)
     scenario_rows = []
+    scenario_first = {}
+    scenario_deltas = []
     for name, scenario_roster, program, use_host in [
-        ('LA scenario', roster, proposed, True), ('Paris programme', roster, reference, True),
-        ('No host effect', roster, proposed, False), ('Russia and Belarus return', roster | {'RUS', 'BLR'}, proposed, True),
+        ('LA scenario', roster, reference, True), ('Expanded programme', roster, proposed, True),
+        ('Swimming to athletics', roster, shifted, True), ('No host effect', roster, reference, False),
+        ('Russia and Belarus return', roster | {'RUS', 'BLR'}, reference, True),
     ]:
         qs, ns, hf = data.forecast(2028, scenario_roster, program, scale, future_host=use_host)
         scenario_draws = draws if name == 'LA scenario' else simulate(qs, ns, data.sports, sigma, 5000, 202512)[0]
         table = rank_table(data, scenario_roster, scenario_draws)
+        first_mask = data.mask(scenario_roster) & data.never(2028)
+        first_counts = (scenario_draws[:, first_mask].sum(axis=2) > 0).sum(axis=1)
+        scenario_first[name] = {'mean': float(first_counts.mean()),
+                                'interval': intervals(first_counts).tolist()}
+        delta = expectation(qs, ns) - expectation(q, supply)
         for row in table.itertuples():
             scenario_rows.append({'scenario': name, 'events': int(ns[:, 0].sum()), 'host_factor': hf if use_host else 1.0,
                                   'NOC': row.NOC, 'gold': row.Gold_mean, 'total': row.Total_mean,
                                   'gold_odds_up': row.P_gold_up, 'total_odds_up': row.P_total_up})
+            i = data.index[row.NOC]
+            scenario_deltas.append({'scenario': name, 'NOC': row.NOC, 'gold_change': delta[i, 0],
+                                    'total_change': delta[i].sum()})
     pd.DataFrame(scenario_rows).to_csv(OUTPUT / 'scenario_forecasts.csv', index=False, float_format='%.4f')
+    pd.DataFrame(scenario_deltas).to_csv(OUTPUT / 'scenario_expected_delta.csv', index=False, float_format='%.4f')
 
     by_sport = details.mean(axis=0)
     sport_rows = []
@@ -485,6 +535,7 @@ def write_results():
             if supply[j, 0] > 0:
                 sport_rows.append({'NOC': c, 'sport': s, 'events': int(supply[j, 0]),
                                    'expected': totals[j], 'share': shares[j],
+                                   'gold_at_central_strength': q[j, i, 0] * supply[j, 0],
                                    'athlete_2024_events': int(data.entries[-1, j, i]),
                                    'estimated_2024_awards': data.medals[-1, j, i].sum()})
     pd.DataFrame(sport_rows).to_csv(OUTPUT / 'sport_medal_forecasts.csv', index=False, float_format='%.4f')
@@ -495,8 +546,9 @@ def write_results():
              coach_case(data, 'ROU', 'Gymnastics', [1968, 1972], 1976),
              coach_case(data, 'USA', 'Gymnastics', [1992, 1996], 2000)]
     result = {'audit': data.audit, 'backtests': scores, 'sigma': sigma, 'sigma_grid': sigma_grid,
+              'calibration_editions': CALIBRATION, 'recency': RECENCY, 'national_blend': NATIONAL_BLEND,
               'novice_scale': scale, 'host_factor': factor, 'host_ratios': data.host_ratios(2028),
-              'program': {s: int(n) for s, n in proposed.items() if n > 0},
+              'program': {s: int(n) for s, n in reference.items() if n > 0}, 'scenario_first': scenario_first,
               'supply': dict(zip(COLORS, map(int, supply.sum(axis=0)))),
               'first': {'n': len(fresh), 'mean': float(novice.mean()), 'median': int(np.median(novice)),
                         'interval': intervals(novice).tolist(),

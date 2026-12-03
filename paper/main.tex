@@ -1,28 +1,142 @@
-\documentclass[12pt]{article}
-\author{Tianyu Wu}
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage{fancyhdr,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\TeamNumber}{130}
+\newcommand{\ProblemChosen}{C}
+\newcommand{\ContestYear}{2025}
+\newcommand{\PaperTitle}{Forecasting Olympic Medal Counts for Los Angeles 2028}
+
+\hypersetup{pdftitle={\PaperTitle}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Team \# \TeamNumber}
+\fancyhead[R]{Page \thepage\ of \pageref*{page:solution-end}}
+\renewcommand{\headrulewidth}{0.4pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.70}
+
+\fancypagestyle{aireport}{%
+    \fancyhf{}%
+    \fancyhead[L]{Team \# \TeamNumber}%
+    \fancyhead[R]{AI Use Report}%
+}
 
 \begin{document}
 
-\title{Forecasting Olympic Medal Counts}
-\maketitle
+% Summary Sheet
+\thispagestyle{empty}
+\noindent
+\begin{minipage}[t]{0.32\linewidth}
+    \centering
+    \textbf{Problem Chosen}\par\smallskip
+    {\Large\color{red}\ProblemChosen}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}
+    \centering
+    {\bfseries \ContestYear\par MCM/ICM\par Summary Sheet\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}
+    \centering
+    \textbf{Team Control Number}\par\smallskip
+    {\Large\color{red}\TeamNumber}
+\end{minipage}
 
-\section{Data and Preprocessing}
+\par\medskip\noindent\rule{\linewidth}{0.4pt}
+\begin{center}
+    {\Large\bfseries\PaperTitle\par}
+    \medskip
+    \textbf{Summary}
+\end{center}
 
-We constructed a dataset of 1,783 delegation-edition records
-covering nine Summer Olympic Games from 1992 to 2024.
-Each record represents one delegation at one edition.
+We forecast Olympic medals by assigning each sport a separate medal pool and distributing it by delegation strength. Historical medal results are weighted by recency, adjusted for hosting, and smoothed using national performance and event participation. We reconcile athlete awards and national medal totals, counting team medals once. A joint simulation preserves the medal supply and estimates predictive uncertainty.
 
-We identified participating delegations from the athlete records.
-After standardizing delegation names to NOC codes, we joined the
-participation and medal tables by edition and delegation. For
-delegations that competed but had no entry in the medal table,
-we assigned zero medals. We then checked that the gold, silver,
-and bronze counts summed to the reported total for each record.
+Across held-out Games in 2016, 2020, and 2024, the model achieves mean absolute errors of 0.654 gold and 1.517 total medals per delegation, compared with 0.670 and 1.548 for persistence. For delegations with at least ten observed medals, the nominal 90\% intervals cover 94.7\% of gold outcomes and 90.2\% of total outcomes. Under a Paris-sized 329-event programme and the 204 regular Paris delegations, the United States leads with \textbf{56.7 gold} (90\% interval 37--79) and \textbf{167.6 total medals} (115--229). China follows with 35.0 gold and 84.0 total. The United States has an 88.9\% chance of increasing its total from Paris, while France has a 96.0\% chance of declining.
 
-\section{Baseline Model and Historical Backtesting}
+Among 66 delegations without a prior Summer medal, we expect \textbf{3.83 first medallists}, with median four and a 90\% interval of one to seven. The probability of at least one is 97.9\%. The U.S. medal mean falls to 123.4 when we remove its 2028 hosting boost. Moving two events from swimming to athletics at fixed total supply instead shifts 0.37 expected medals away from Australia and adds 0.21 for Kenya. Sports matter through both national specialization and the number of medal opportunities.
 
-The baseline predicts each delegation's medal count using
-its result from the previous Games. We evaluate gold and
-total medal predictions separately.
+Historical coaching comparisons show both gains and losses across the selected cases. Under an illustrative 25\% sport-strength improvement, the projected gains are 0.23 medals for India in shooting, 0.19 for Mexico in diving, and 0.47 for Brazil in gymnastics. These are conditional estimates for investment decisions. To manage programme risk, committees can examine a sport's medal share together with its event count. Kenya's athletics has a higher portfolio share than Malaysia's badminton, yet a two-event cut has a greater modeled impact on Malaysia.
+
+\medskip
+\noindent\textbf{Keywords:} Olympic medal forecasting, predictive intervals, host advantage, programme sensitivity.
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\section{Introduction}
+
+The Paris 2024 medal table highlights the difference between winning the most gold and winning the most medals. The United States and China tied with 40 golds, while their total counts differed by 35~\cite{comap2025c}. Projecting both outcomes requires a model for the opportunities available and the probability that each delegation captures them.
+
+For each delegation on the forecast roster, we estimate gold and total medals and assess first-medal prospects. We compare event programmes and home-strength assumptions, examine historical coaching evidence, and make recommendations for Olympic committees. We extend the aggregate baseline to sport-level allocation and validate it on held-out editions. OpenAI Codex assisted with development and writing~\cite{codex}, as documented after the solution.
+
+\input{methods}
+\input{results}
+\input{coaching}
+
+\section{Portfolio Risk and Committee Decisions}
+
+A medal forecast can also inform how a committee protects its total against programme changes. Let $\mu_{is}$ be the simulated expected medal count for delegation $i$ in sport $s$, and let $f_{is}=\mu_{is}/\sum_r\mu_{ir}$. The effective number of sports is
+\begin{equation}
+    D_i=\frac{1}{\sum_s f_{is}^{\,2}}.
+    \label{eq:diversity}
+\end{equation}
+If a delegation wins equally across $k$ sports, $D_i=k$. If one sport supplies all its medals, $D_i=1$. Across the main simulations, Ethiopia, Jamaica, and Kenya receive 54.3\%, 53.8\%, and 53.7\% of their expected medals from athletics. Their effective sport counts are 3.27, 3.33, and 3.34. China has an effective count of 17.53, with 10.5\% of its expected medals from its largest sport, swimming. The common delegation shock in Equation~\eqref{eq:simulation-shares} means that a diversified portfolio can still be affected by a delegation-wide setback.
+
+Concentration and event exposure answer different questions. At unchanged shares, removing $k$ events from a sport with $e_s$ equivalent modeled events reduces its expected contribution by approximately $(k/e_s)\mu_{is}$. For Kenya, athletics supplies 5.88 of 10.96 expected medals, and a two-event cut removes about 0.25 expected medals. Malaysia's badminton contributes a smaller fraction of its portfolio, about 32.1\%, but two events comprise a larger fraction of badminton's five-event pool. The same two-event cut removes about 0.30 expected medals. This calculation holds other sports' budgets fixed. It is distinct from the reallocation in Equation~\eqref{eq:swap}.
+
+A committee can use the two measures together. The share shows how much depends on a sport. The expected medals per event show where a specific programme revision can have the largest effect. Kenya can prioritize sustaining its athletics pipeline while testing secondary sports with documented qualification prospects. Malaysia can examine the precise badminton events under review before changing its budget. The sensitivity to national smoothing also argues for checking each secondary sport's evidence rather than reading the model's small positive weight as a qualification forecast.
+
+\section{Sensitivity and Limitations}
+
+\textbf{Historical weighting and pooling.} Holding first-medal calibration fixed, we vary recency and the national blend and compare central-strength allocations on the same three held-out editions. At decay 0.45 and blend 0.50, gold and total MAE are 0.651 and 1.508. A slower decay of 0.65 raises them to 0.660 and 1.559. Removing the national blend gives 0.653 and 1.529. A 0.75 blend gives 0.653 and 1.501. These results favour borrowing information across sports, but cannot identify a precise blend. Heavy smoothing can obscure specialization.
+
+\textbf{Host and programme assumptions.} Removing the host adjustment shifts the U.S. total mean by 44.3 medals. The U.S. mean remains first and its gold margin over China narrows. The host estimate draws on few observations and combines preparation, participation, and venue effects. The reported intervals describe uncertainty within each scenario. Programme and roster alternatives describe separate sources of variation.
+
+\textbf{Qualification, scope, and sparse evidence.} The sport pools omit event-specific quotas and exceptional medal rulings. Reconciliation preserves national totals, but incomplete athlete records can still distort sport shares. Historical identities affect first-medal classification. Three held-out Games give limited evidence for small MAE differences. Coaching returns depend on an assumed strength shift and need validation with systematic appointment and performance data.
+
+\section{Conclusion}
+
+A sport-level allocation model keeps the global medal budget coherent while producing forecasts for all 204 regular delegations in the reference roster. The 2028 estimates favour the United States, but its medal count is highly sensitive to the host adjustment. Four delegations is a useful planning estimate for new Summer medallists, with considerable uncertainty about which delegations will succeed. Moving an event can favour the countries with the largest medal shares in that event's sport. For Olympic committees, combining expected medals per event with portfolio concentration provides a basis for testing programme exposure, while targeted coaching scenarios show the gains that would follow from specified improvements in sport strength.
+
+\begin{thebibliography}{9}
+    \addcontentsline{toc}{section}{References}
+    \bibitem{comap2025c}
+    COMAP. \emph{2025 MCM Problem C: Models for Olympic Medal Tables}.
+    Problem statement and accompanying data, 2025.
+    \href{https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/2025_MCM_Problem_C.pdf}{Problem statement}.
+
+    \bibitem{fivb-lang}
+    FIVB. \emph{Lang Ping: Iron Hammer nailing gold}. 13 May 2022.
+    \href{https://www.fivb.com/lang-ping-iron-hammer-nailing-gold/}{FIVB profile}.
+
+    \bibitem{usag-karolyi}
+    USA Gymnastics. \emph{Karolyi Named National Team Coordinator for USA Women}.
+    16 November 1999.
+    \href{https://usagym.org/karolyi-named-national-team-coordinator-for-usa-women/}{Appointment announcement}.
+
+    \bibitem{codex}
+    OpenAI. \emph{Codex}, AI-assisted modeling and writing, December 2026.
+\end{thebibliography}
+
+\appendix
+\input{generated/forecast_appendix}
+\label{page:solution-end}
+
+\clearpage
+\pagestyle{aireport}
+\section*{Report on Use of AI Tools}
+
+\textbf{Tool and scope.} OpenAI Codex was used in December 2026. Its contributions included discussing the problem formulation, assisting with data preparation and code, explaining the MATLAB modeling and validation workflow, reconstructing and running the Python sport model, reviewing historical coaching context, generating the forecast tables and figures, drafting and revising the paper, and checking the compiled PDF.
+
+\textbf{Representative requests and outputs.} During practice, the user asked how to extend persistence forecasts through recent-edition weighting, host adjustment, and constrained medal allocation in MATLAB. Codex explained the modeling steps while the user performed the interactive MATLAB work. The user then requested a \LaTeX{} framework patterned on an example paper, followed by a complete solution based on the previous modeling work and covering every part of the problem. The outputs included the framework, reproducible Python scripts, model results, figures and appendix tables, and the present paper.
+
+\textbf{Verification.} The final numerical tables and intervals were generated from the supplied CSV data. The verification checked slot conservation in simulation, output completeness, historical error and coverage, and consistency of the PDF's references and page layout. Coaching appointment context was checked against the cited FIVB and USA Gymnastics sources. The cited external sources inform historical interpretation. Numerical forecasting inputs come from the problem's supplied files.
 
 \end{document}

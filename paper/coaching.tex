@@ -1,0 +1,127 @@
+\section{Coaching Evidence and Investment}
+\label{sec:coaching}
+
+\subsection{Historical Changes Around Coaching Cases}
+
+We examine two women's indoor volleyball cases involving Lang Ping and two
+women's artistic gymnastics cases involving B\'ela K\'arolyi. The international
+volleyball federation documents Lang's U.S. tenure (2005--2008) and her return
+to the Chinese national team in 2013~\cite{fivb-lang}. USA Gymnastics identifies
+K\'arolyi as Nadia Com\u{a}neci's coach at the time of her 1976 Olympic success
+and records his appointment as U.S. women's national team coordinator in
+1999~\cite{usag-karolyi}. These records establish the timing and scope of the
+cases. We compute all medal outcomes and comparisons from the supplied athlete
+data, counting each delegation, event, medal color, and team identifier once
+per edition.
+
+Let $Y_{it}$ be the resulting count for delegation $i$ and $S_t$ the sum of
+recorded medals in that discipline at edition $t$. For a focal edition $q$
+with preceding editions $\mathcal P$, define the expected count at the prior
+average medal share and the observed excess as
+\begin{equation}
+    \widetilde Y_{iq}=S_q\,\frac{1}{|\mathcal P|}
+        \sum_{t\in\mathcal P}\frac{Y_{it}}{S_t},
+    \qquad d_i=Y_{iq}-\widetilde Y_{iq}.
+\end{equation}
+For each case, we apply the same rule to the other named delegations with
+athletes in the discipline in every edition of its comparison window. We
+subtract the median peer excess from $d_i$ to obtain a peer-adjusted contrast.
+We also report the upper-tail rank $(1+\#\{j:d_j\geq d_i\})/(1+n)$, where $n$
+is the number of peers. This rank summarizes how unusual the increase was in
+the chosen comparison group, with ties counted conservatively.
+
+\begin{table}[htbp]
+    \centering
+    \setlength{\tabcolsep}{5pt}
+    \caption{Historical case contrasts in discipline medals. The baseline uses
+    prior medal shares. The peer-adjusted column subtracts the median peer
+    excess, and the last column gives the upper-tail rank.}
+    \label{tab:coach-history}
+    \begin{tabular}{lrrrrrr}
+        \toprule
+        Case and focal edition & Baseline & Observed & Excess & Adjusted & Peers & Tail \\
+        \midrule
+        USA volleyball, 2008 & 0.00 & 1 & $+1.00$ & $+1.17$ & 4 & 0.20 \\
+        China volleyball, 2016 & 0.67 & 1 & $+0.33$ & $+0.67$ & 5 & 0.33 \\
+        Romania gymnastics, 1976 & 0.00 & 7 & $+7.00$ & $+7.00$ & 14 & 0.07 \\
+        USA gymnastics, 2000 & 4.25 & 1 & $-3.25$ & $-3.25$ & 12 & 1.00 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The comparison windows are 1996--2004 for U.S. volleyball, 2004--2012 for
+Chinese volleyball, 1968--1972 for Romanian gymnastics, and 1992--1996 for
+U.S. gymnastics. The volleyball results exceed the prior-share baseline by
+1.00 and 0.33 medals. A country can win at most one medal in women's indoor
+volleyball at one Games, so the peer-adjusted $+1.17$ is a relative contrast
+against a declining peer median. The contrasting outcome under Lang at Tokyo,
+where China finished outside the medal positions~\cite{fivb-lang}, also
+illustrates the variability of a one-tournament measure.
+
+Romania has the most exceptional positive change in Table~\ref{tab:coach-history}.
+Its $+7$ comes from a single edition with several individual medal opportunities
+and a standout athlete. For the U.S. gymnastics case, the 1999 appointment
+changed K\'arolyi's responsibilities. He had already been on the U.S. Olympic
+staff in both baseline editions~\cite{usag-karolyi}. The four excesses range
+from $-3.25$ to $+7.00$ medals, with a median of $+0.67$. The cases are
+illustrative and peer counts are small. Athlete
+turnover, qualification, prior investment, and field strength could all
+contribute to these changes. We therefore interpret the estimates as
+outcome changes associated with the documented cases. Identifying the share
+caused by a coach would require systematic appointment histories and a
+credible comparison of otherwise similar programmes.
+
+\subsection{Investment Scenarios for Three Countries}
+
+We consider programmes with a demonstrated medal pathway and a concrete use
+for specialist coaching. In the supplied data, India won three shooting
+medals in 2024 after two medal-free editions. Mexico won diving medals at
+each of the three latest Games (one, one, and two). Brazil's corresponding
+gymnastics counts were three, two, and four. These observations motivate three
+candidates for federation review.
+
+Let $p_{isk}$ be delegation $i$'s probability of taking a medal slot of color
+$k$ in sport $s$, conditional on a draw of delegation strengths, and let
+$m_{sk}$ be the number of those slots. We multiply the candidate country's
+allocation weight by $\rho$, preserving the event programme and every sport's
+medal supply. Renormalizing gives
+\begin{equation}
+    p'_{isk}=\frac{\rho p_{isk}}{1+(\rho-1)p_{isk}},
+    \qquad \Delta_{is}=\mathrm{E}\!\left[\sum_k m_{sk}(p'_{isk}-p_{isk})\right].
+    \label{eq:coach-scenario}
+\end{equation}
+We average over common draws of delegation strengths for both scenarios.
+Table~\ref{tab:coach-options} varies $\rho$ from $1.10$ to $1.50$. These values
+describe conditional improvements in the model's relative allocation weight.
+They are scenario assumptions, and the historical cases alone cannot calibrate
+them. Any gains come from the same medal pool shared with competitors.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Additional expected total medals under specialist coaching
+    scenarios. Each scenario changes one country and sport at a time.}
+    \label{tab:coach-options}
+    \begin{tabular}{lrrrrr}
+        \toprule
+        & & & \multicolumn{3}{c}{Additional expected medals} \\
+        \cmidrule(l){4-6}
+        Country and sport & Events & Base & $\rho=1.10$ & $\rho=1.25$ & $\rho=1.50$ \\
+        \midrule
+        India, shooting & 15 & 0.981 & 0.093 & 0.230 & 0.455 \\
+        Mexico, diving & 8 & 0.828 & 0.078 & 0.195 & 0.384 \\
+        Brazil, gymnastics & 18 & 1.998 & 0.191 & 0.474 & 0.938 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+India could prioritize finals preparation and test whether more finalists
+convert to podiums. Mexico could recruit expertise in execution consistency
+and synchronized routines, then track execution scores over comparable
+competitions. Brazil could use a programme-level technical lead to improve
+routine execution and depth across its squads. The gymnastics scenario uses
+the model's pooled sport grouping. A coach working only in one discipline
+would require a narrower estimate. At $\rho=1.25$, Brazil has the largest
+expected gain among the three plans. The probability of at least one medal in
+the selected sport rises from 62.4\% to 70.1\% for India, from 56.3\% to 64.1\%
+for Mexico, and from 85.5\% to 90.6\% for Brazil. The choice also depends on
+the staffing cost and the scope of athlete development the coach can support.

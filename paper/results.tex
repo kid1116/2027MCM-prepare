@@ -1,0 +1,118 @@
+\section{Historical Validation}
+
+\subsection{Aggregate Model Development}
+
+We first compare V0--V3 on the actual regular delegations in each target edition. Forecasts use only earlier medal counts, except that the identity of the upcoming host is known. Across the 2016, 2020, and 2024 targets, V0 and V1 gold MAEs are 0.638 and 0.641. Table~\ref{tab:aggregate-backtest} shows the staged total-medal comparison. Recent weighting improves the average total-medal error while leaving gold accuracy nearly unchanged. The host adjustment and fixed pool bring further average improvement. Pooling helps in 2016 and 2024, with a small reversal in 2020. An uncertain event total can offset the benefit of imposing a coherent budget.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Aggregate experiments. Total-medal MAE per target delegation.}
+    \label{tab:aggregate-backtest}
+    \begin{tabular}{lrrrr}
+        \toprule
+        Target & V0 & V1 & V2 & V3 \\
+        \midrule
+        2016 & 1.215 & 1.363 & 1.382 & 1.373 \\
+        2020 & 1.654 & 1.438 & 1.351 & 1.365 \\
+        2024 & 1.392 & 1.319 & 1.206 & 1.184 \\
+        \midrule
+        Mean & 1.420 & 1.373 & 1.313 & 1.307 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Sport Model Evaluation}
+
+We run separate rolling tests of the sport model. Each fold carries forward the previous edition's programme and roster and supplies the known upcoming host. The evaluation set is the union of the forecast roster and the actual regular delegations. Forecast and observed medals outside their respective rosters count as zero. This penalizes roster surprises and applies identically to all models in Table~\ref{tab:heldout}. It explains the higher persistence MAE here compared with Table~\ref{tab:aggregate-backtest}. For $n_t$ delegations, we compute
+\begin{equation}
+    \mathrm{MAE}_t=\frac{1}{n_t}\sum_{i=1}^{n_t}|\widehat y_{i,t}-y_{i,t}|,
+    \qquad
+    \mathrm{RMSE}_t=\left[\frac{1}{n_t}\sum_{i=1}^{n_t}(\widehat y_{i,t}-y_{i,t})^2\right]^{1/2}.
+    \label{eq:mae}
+\end{equation}
+We average the edition-level metrics equally. The delegation-weighted benchmark in this comparison uses up to four prior editions, and rescales colour totals to the same forecast budgets. The sport model is evaluated at the mean of 900 replications per historical fold.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Held-out performance, 2016, 2020, and 2024. Lower is better.}
+    \label{tab:heldout}
+    \begin{tabular}{lrrrr}
+        \toprule
+        Model & Gold MAE & Total MAE & Gold RMSE & Total RMSE \\
+        \midrule
+        Previous-edition persistence & 0.670 & 1.548 & 1.796 & 4.175 \\
+        Weighted delegation counts & 0.664 & 1.521 & 1.748 & 4.016 \\
+        Sport allocation, no host effect & 0.654 & 1.534 & 1.669 & 3.956 \\
+        Sport allocation, main specification & 0.654 & 1.517 & 1.621 & 3.888 \\
+        Diagnostic with realized inputs & 0.629 & 1.322 & 1.415 & 2.728 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The final model improves modestly over weighted delegation counts in point accuracy. Its larger gain over persistence is in RMSE, where large misses matter more. Total-medal MAEs for the final model were 1.379, 1.525, and 1.647 across the three folds. Using realized rosters and programmes retrospectively improves total MAE to 1.322. This diagnostic quantifies the value of better inputs without serving as a prospective score.
+
+\subsection{Interval Calibration}
+
+For a nominal 90\% interval $[L,U]$, we score each observation $y$ by its width plus $20(L-y)$ if $y<L$, or $20(y-U)$ if $y>U$. In the 2004, 2008, and 2012 development folds, we normalize each colour-target score by one plus its mean observed count and average the gold and total scores for delegations with at least ten total medals. This gives larger delegations a useful role in dispersion calibration because many small delegations have discrete intervals concentrated at zero. The grid $\{0,0.12,0.24,0.36,0.48\}$ gives $\sigma=0.24$, fixed for the three later tests and the 2028 forecast.
+
+Across the later folds, empirical coverage averages 96.3\% for gold and 94.0\% for total medals across all evaluated delegations. For delegations with at least ten observed total medals, the corresponding coverage is 94.7\% and 90.2\%, with mean interval widths of 11.4 and 26.5 medals. Coverage is estimated from three editions. It is conditional on the sport and roster assumptions, and the discrete count quantiles can overcover low counts.
+
+\section{Los Angeles 2028 Forecasts}
+
+\subsection{Projected Medal Table}
+
+The main forecast uses the Paris event programme and the same 204 regular delegations. Table~\ref{tab:top-forecast} shows the leading delegations ranked by mean gold medals. Appendix~\ref{app:forecasts} supplies mean gold and total forecasts and marginal 90\% prediction intervals for every modeled delegation. The United States leads with 56.69 gold and 167.63 total medals, followed by China with 34.97 gold and 83.95 total. The U.S. total interval, 115--229, reflects delegation performance variation in addition to individual slot variation. Its high mean depends heavily on the home-strength estimate.
+
+\input{generated/top_forecast_table}
+
+We define improvement as a simulated count strictly above the corresponding 2024 count, and decline as a count strictly below it. The United States has a 90.2\% probability of increasing gold and an 88.9\% probability of increasing total medals. Among the other delegations with at least ten Paris medals, Ukraine (62.3\%), Poland (56.4\%), and Germany (54.2\%) have the highest probabilities of a higher total. Great Britain has a 69.1\% chance of higher gold and a 59.5\% chance of fewer total medals, illustrating the distinction between targets. France has an 87.5\% probability of fewer gold and a 96.0\% probability of fewer total medals. Uzbekistan and South Korea have total-decline probabilities of 73.2\% and 71.2\%. Across the entire roster, Venezuela, Czech Republic, and Slovakia also rank high for total improvement, at 79.4\%, 74.1\%, and 70.5\%, respectively. Low Paris counts make even a small recovery qualify as growth.
+
+\subsection{First Olympic Medals}
+
+Of the 204 main-scenario delegations, 66 have no recorded prior Summer Olympic medal under the NOC crosswalk. The fitted first-medal multiplier is 0.927. The model estimates \textbf{3.83 first-medal delegations on average}, with median four and a central 90\% interval of one to seven. The probability of exactly four is 20.0\%, and the probability of at least one is 97.9\%. The exact count of three is slightly more probable than four, at 20.6\%. Figure~\ref{fig:first-medal-count} reports the count distribution, and Table~\ref{tab:first-medal-odds} shows the highest individual probabilities. The leading two, Angola and El Salvador, each have about a 17.7\% chance. All 66 probabilities accompany their forecasts in the appendix.
+
+In the 2016, 2020, and 2024 tests, the model forecast averages of 4.20, 3.72, and 3.56 eligible first medallists, with observed counts of two, three, and four within the forecast rosters. One further first-medal delegation in 2016 entered outside that forecast roster. The mean Brier score, calculated as the mean squared difference between each forecast probability and its medal indicator and then averaged across folds, was 0.041. The late-fold count forecasts averaged 3.83 versus 3.00 observed within the rosters. Individual probabilities should therefore be read as approximate planning estimates. Roster changes, qualification, and identity definitions can affect them.
+
+\input{generated/first_medal_figure}
+\input{generated/first_medal_table}
+
+\section{Event Programme and Host Effects}
+
+\subsection{Which Sports Matter Most}
+
+The model makes a sport important through both exposure and strength. A sport with many medal opportunities can make a large contribution even at moderate national shares. A country's historical specialization increases its share. Under the main scenario, U.S. athletics and swimming contribute 32.8 and 28.4 expected total medals, respectively. Australia draws 10.5 medals from swimming, or 22.3\% of its expected total. Japan's two largest contributions are wrestling (5.6) and judo (5.4), where sport strength combines with additional bronze slots. Kenya's athletics accounts for 5.9 medals, more than half of its portfolio. For a check on the sport-level allocation, the 35 pool-swimming gold slots at central strength allocate 10.07 to the United States, 3.91 to Australia, and 3.03 to China. Their forecasts and all remaining shares sum to the same 35 slots.
+
+\subsection{Changing Events While Holding the Host Fixed}
+
+We move two swimming events to athletics, keeping 329 events and the same medal supply. At the central-strength shares, the first-order change for delegation $i$ is
+\begin{equation}
+    \Delta\widehat T_i=2\sum_c(q_{i,\mathrm{athletics},c}-q_{i,\mathrm{swimming},c}).
+    \label{eq:swap}
+\end{equation}
+The allocation shifts 0.37 expected total medals away from Australia, 0.26 away from the United States, and 0.17 away from China. Kenya gains 0.21, Jamaica 0.15, and Ethiopia 0.09. The United States has more athletics medals in absolute terms, but swimming has fewer events and yields more U.S. medals per event. This illustrates a mechanism through which host-influenced event selection can change the host's expected medal count even at a fixed event budget.
+
+We also illustrate an expanded programme. We remove two breaking events and add two events each in baseball and softball (combined), cricket, flag football, lacrosse, and squash. These named categories appear in the supplied programme file. The eight-event net increase and the chosen event counts are scenario inputs. The expansion raises the U.S. projection by 3.4 total medals, from 167.6 to 171.0. Because that change includes 24 new medal slots, we interpret it alongside the fixed-budget exchange. The four sports with no modern medals in these inputs use pooled national strengths, which provide weak evidence for country-specific rankings in newly added sports.
+
+\subsection{Changing Home Strength and Participation}
+
+Table~\ref{tab:scenarios} holds the main event programme fixed when removing the U.S. host multiplier. The U.S. mean drops from 167.6 to 123.4 total medals while China rises from 84.0 to 88.5 through shared allocation. This is a model contrast, reflecting the historical host pattern plus its uncertainty. It does not identify a causal effect of hosting. The estimated change attributable to switching that multiplier is substantially larger than the change in the illustrative programme scenarios. If Russia and Belarus enter with their historical profiles, they receive 28.7 and 3.9 expected total medals, and the U.S. forecast drops to 161.9. The 2028 entrance decision and event schedule should therefore be revisited when working inputs are updated.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Illustrative 2028 scenarios. Entries are model means.}
+    \label{tab:scenarios}
+    \begin{tabular}{lrrrrr}
+        \toprule
+        Scenario & Events & U.S. gold & U.S. total & China total & First medals$^a$ \\
+        \midrule
+        Main & 329 & 56.7 & 167.6 & 84.0 & 3.83 \\
+        Expanded programme & 337 & 58.1 & 171.0 & 85.8 & 3.86 \\
+        Swimming to athletics & 329 & 56.6 & 167.1 & 83.8 & 3.80 \\
+        No 2028 host boost & 329 & 41.9 & 123.4 & 88.5 & 3.98 \\
+        Russia and Belarus return & 329 & 55.0 & 161.9 & 81.1 & 3.63 \\
+        \bottomrule
+    \end{tabular}
+
+    \smallskip
+    \footnotesize $^a$ Number of delegations winning their first Olympic medal.
+\end{table}

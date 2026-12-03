@@ -1,0 +1,1023 @@
+scenario,NOC,gold_change,total_change
+LA scenario,USA,0.0000,0.0000
+LA scenario,CHN,0.0000,0.0000
+LA scenario,GBR,0.0000,0.0000
+LA scenario,JPN,0.0000,0.0000
+LA scenario,AUS,0.0000,0.0000
+LA scenario,GER,0.0000,0.0000
+LA scenario,NED,0.0000,0.0000
+LA scenario,FRA,0.0000,0.0000
+LA scenario,ITA,0.0000,0.0000
+LA scenario,KOR,0.0000,0.0000
+LA scenario,NZL,0.0000,0.0000
+LA scenario,CAN,0.0000,0.0000
+LA scenario,HUN,0.0000,0.0000
+LA scenario,UZB,0.0000,0.0000
+LA scenario,ESP,0.0000,0.0000
+LA scenario,BRA,0.0000,0.0000
+LA scenario,KEN,0.0000,0.0000
+LA scenario,CUB,0.0000,0.0000
+LA scenario,SWE,0.0000,0.0000
+LA scenario,NOR,0.0000,0.0000
+LA scenario,CZE,0.0000,0.0000
+LA scenario,IRI,0.0000,0.0000
+LA scenario,UKR,0.0000,0.0000
+LA scenario,BEL,0.0000,0.0000
+LA scenario,IRL,0.0000,0.0000
+LA scenario,CRO,0.0000,0.0000
+LA scenario,JAM,0.0000,0.0000
+LA scenario,GEO,0.0000,0.0000
+LA scenario,ROU,0.0000,0.0000
+LA scenario,SRB,0.0000,0.0000
+LA scenario,POL,0.0000,0.0000
+LA scenario,BUL,0.0000,0.0000
+LA scenario,DEN,0.0000,0.0000
+LA scenario,SLO,0.0000,0.0000
+LA scenario,SUI,0.0000,0.0000
+LA scenario,TPE,0.0000,0.0000
+LA scenario,GRE,0.0000,0.0000
+LA scenario,AUT,0.0000,0.0000
+LA scenario,AZE,0.0000,0.0000
+LA scenario,RSA,0.0000,0.0000
+LA scenario,INA,0.0000,0.0000
+LA scenario,HKG,0.0000,0.0000
+LA scenario,PHI,0.0000,0.0000
+LA scenario,KAZ,0.0000,0.0000
+LA scenario,BRN,0.0000,0.0000
+LA scenario,ETH,0.0000,0.0000
+LA scenario,ARG,0.0000,0.0000
+LA scenario,ALG,0.0000,0.0000
+LA scenario,ISR,0.0000,0.0000
+LA scenario,THA,0.0000,0.0000
+LA scenario,ECU,0.0000,0.0000
+LA scenario,UGA,0.0000,0.0000
+LA scenario,POR,0.0000,0.0000
+LA scenario,TUN,0.0000,0.0000
+LA scenario,TUR,0.0000,0.0000
+LA scenario,MAR,0.0000,0.0000
+LA scenario,EGY,0.0000,0.0000
+LA scenario,DOM,0.0000,0.0000
+LA scenario,CHI,0.0000,0.0000
+LA scenario,BAH,0.0000,0.0000
+LA scenario,SVK,0.0000,0.0000
+LA scenario,KOS,0.0000,0.0000
+LA scenario,COL,0.0000,0.0000
+LA scenario,GUA,0.0000,0.0000
+LA scenario,PRK,0.0000,0.0000
+LA scenario,BOT,0.0000,0.0000
+LA scenario,PAK,0.0000,0.0000
+LA scenario,LCA,0.0000,0.0000
+LA scenario,DMA,0.0000,0.0000
+LA scenario,QAT,0.0000,0.0000
+LA scenario,IND,0.0000,0.0000
+LA scenario,PUR,0.0000,0.0000
+LA scenario,MEX,0.0000,0.0000
+LA scenario,LAT,0.0000,0.0000
+LA scenario,VEN,0.0000,0.0000
+LA scenario,FIJ,0.0000,0.0000
+LA scenario,EST,0.0000,0.0000
+LA scenario,LTU,0.0000,0.0000
+LA scenario,BER,0.0000,0.0000
+LA scenario,ARM,0.0000,0.0000
+LA scenario,SGP,0.0000,0.0000
+LA scenario,TJK,0.0000,0.0000
+LA scenario,VIE,0.0000,0.0000
+LA scenario,JOR,0.0000,0.0000
+LA scenario,MGL,0.0000,0.0000
+LA scenario,CIV,0.0000,0.0000
+LA scenario,FIN,0.0000,0.0000
+LA scenario,KGZ,0.0000,0.0000
+LA scenario,MAS,0.0000,0.0000
+LA scenario,MDA,0.0000,0.0000
+LA scenario,NGR,0.0000,0.0000
+LA scenario,TTO,0.0000,0.0000
+LA scenario,PER,0.0000,0.0000
+LA scenario,GRN,0.0000,0.0000
+LA scenario,CMR,0.0000,0.0000
+LA scenario,ESA,0.0000,0.0000
+LA scenario,ANG,0.0000,0.0000
+LA scenario,PAN,0.0000,0.0000
+LA scenario,ZIM,0.0000,0.0000
+LA scenario,CYP,0.0000,0.0000
+LA scenario,URU,0.0000,0.0000
+LA scenario,NCA,0.0000,0.0000
+LA scenario,MNE,0.0000,0.0000
+LA scenario,GUM,0.0000,0.0000
+LA scenario,ALB,0.0000,0.0000
+LA scenario,CRC,0.0000,0.0000
+LA scenario,LBN,0.0000,0.0000
+LA scenario,SAM,0.0000,0.0000
+LA scenario,MON,0.0000,0.0000
+LA scenario,ZAM,0.0000,0.0000
+LA scenario,UAE,0.0000,0.0000
+LA scenario,PAR,0.0000,0.0000
+LA scenario,MRI,0.0000,0.0000
+LA scenario,SEN,0.0000,0.0000
+LA scenario,HON,0.0000,0.0000
+LA scenario,SYR,0.0000,0.0000
+LA scenario,KSA,0.0000,0.0000
+LA scenario,MLI,0.0000,0.0000
+LA scenario,LUX,0.0000,0.0000
+LA scenario,GUI,0.0000,0.0000
+LA scenario,PNG,0.0000,0.0000
+LA scenario,SMR,0.0000,0.0000
+LA scenario,NEP,0.0000,0.0000
+LA scenario,LBA,0.0000,0.0000
+LA scenario,NAM,0.0000,0.0000
+LA scenario,PLE,0.0000,0.0000
+LA scenario,KUW,0.0000,0.0000
+LA scenario,VAN,0.0000,0.0000
+LA scenario,MAD,0.0000,0.0000
+LA scenario,ARU,0.0000,0.0000
+LA scenario,LIE,0.0000,0.0000
+LA scenario,CPV,0.0000,0.0000
+LA scenario,IRQ,0.0000,0.0000
+LA scenario,BAN,0.0000,0.0000
+LA scenario,GHA,0.0000,0.0000
+LA scenario,COD,0.0000,0.0000
+LA scenario,BUR,0.0000,0.0000
+LA scenario,MYA,0.0000,0.0000
+LA scenario,BIH,0.0000,0.0000
+LA scenario,MLT,0.0000,0.0000
+LA scenario,MKD,0.0000,0.0000
+LA scenario,ISL,0.0000,0.0000
+LA scenario,RWA,0.0000,0.0000
+LA scenario,SRI,0.0000,0.0000
+LA scenario,SSD,0.0000,0.0000
+LA scenario,SEY,0.0000,0.0000
+LA scenario,GBS,0.0000,0.0000
+LA scenario,NIG,0.0000,0.0000
+LA scenario,TKM,0.0000,0.0000
+LA scenario,MOZ,0.0000,0.0000
+LA scenario,HAI,0.0000,0.0000
+LA scenario,CGO,0.0000,0.0000
+LA scenario,TOG,0.0000,0.0000
+LA scenario,COK,0.0000,0.0000
+LA scenario,MDV,0.0000,0.0000
+LA scenario,BEN,0.0000,0.0000
+LA scenario,ISV,0.0000,0.0000
+LA scenario,BHU,0.0000,0.0000
+LA scenario,BOL,0.0000,0.0000
+LA scenario,BAR,0.0000,0.0000
+LA scenario,ANT,0.0000,0.0000
+LA scenario,YEM,0.0000,0.0000
+LA scenario,AND,0.0000,0.0000
+LA scenario,BDI,0.0000,0.0000
+LA scenario,GAB,0.0000,0.0000
+LA scenario,TGA,0.0000,0.0000
+LA scenario,GAM,0.0000,0.0000
+LA scenario,ASA,0.0000,0.0000
+LA scenario,SUR,0.0000,0.0000
+LA scenario,AFG,0.0000,0.0000
+LA scenario,LES,0.0000,0.0000
+LA scenario,CAY,0.0000,0.0000
+LA scenario,COM,0.0000,0.0000
+LA scenario,CAF,0.0000,0.0000
+LA scenario,TLS,0.0000,0.0000
+LA scenario,MAW,0.0000,0.0000
+LA scenario,OMA,0.0000,0.0000
+LA scenario,GUY,0.0000,0.0000
+LA scenario,CHA,0.0000,0.0000
+LA scenario,LAO,0.0000,0.0000
+LA scenario,PLW,0.0000,0.0000
+LA scenario,SUD,0.0000,0.0000
+LA scenario,KIR,0.0000,0.0000
+LA scenario,ERI,0.0000,0.0000
+LA scenario,CAM,0.0000,0.0000
+LA scenario,STP,0.0000,0.0000
+LA scenario,SLE,0.0000,0.0000
+LA scenario,DJI,0.0000,0.0000
+LA scenario,FSM,0.0000,0.0000
+LA scenario,MHL,0.0000,0.0000
+LA scenario,SOL,0.0000,0.0000
+LA scenario,IVB,0.0000,0.0000
+LA scenario,SWZ,0.0000,0.0000
+LA scenario,TAN,0.0000,0.0000
+LA scenario,BIZ,0.0000,0.0000
+LA scenario,BRU,0.0000,0.0000
+LA scenario,VIN,0.0000,0.0000
+LA scenario,NRU,0.0000,0.0000
+LA scenario,SKN,0.0000,0.0000
+LA scenario,GEQ,0.0000,0.0000
+LA scenario,TUV,0.0000,0.0000
+LA scenario,SOM,0.0000,0.0000
+LA scenario,MTN,0.0000,0.0000
+LA scenario,LBR,0.0000,0.0000
+Expanded programme,USA,1.4926,4.2635
+Expanded programme,CHN,0.8898,1.7790
+Expanded programme,GBR,0.4310,1.4509
+Expanded programme,JPN,0.4463,1.0582
+Expanded programme,AUS,0.4028,1.1575
+Expanded programme,NED,0.2867,0.6978
+Expanded programme,GER,0.2956,0.8420
+Expanded programme,ITA,0.2816,0.9191
+Expanded programme,FRA,0.2215,0.6712
+Expanded programme,KOR,0.2937,0.7103
+Expanded programme,NZL,0.2021,0.4616
+Expanded programme,CAN,-0.0116,0.5202
+Expanded programme,HUN,0.1532,0.4325
+Expanded programme,UZB,0.1365,0.2374
+Expanded programme,ESP,0.1162,0.4157
+Expanded programme,BRA,0.1029,0.4381
+Expanded programme,KEN,0.1003,0.2585
+Expanded programme,CUB,0.1189,0.3361
+Expanded programme,SWE,0.0802,0.2417
+Expanded programme,NOR,0.0838,0.1715
+Expanded programme,CZE,0.0745,0.1732
+Expanded programme,IRI,0.0765,0.2353
+Expanded programme,UKR,0.0360,0.2423
+Expanded programme,BEL,0.0656,0.1860
+Expanded programme,IRL,0.0674,0.1263
+Expanded programme,CRO,0.0627,0.1733
+Expanded programme,JAM,0.0621,0.1812
+Expanded programme,GEO,0.0611,0.1695
+Expanded programme,SRB,0.0652,0.1437
+Expanded programme,ROU,0.0574,0.1739
+Expanded programme,POL,0.0513,0.2582
+Expanded programme,BUL,0.0602,0.1422
+Expanded programme,DEN,0.0552,0.2310
+Expanded programme,SLO,0.0499,0.0896
+Expanded programme,SUI,0.0442,0.2022
+Expanded programme,TPE,0.0437,0.1618
+Expanded programme,GRE,0.0467,0.1754
+Expanded programme,AZE,0.0333,0.1878
+Expanded programme,AUT,0.0339,0.1070
+Expanded programme,INA,0.0367,0.0832
+Expanded programme,RSA,0.0359,0.1474
+Expanded programme,HKG,0.0331,0.0859
+Expanded programme,PHI,0.0329,0.0766
+Expanded programme,BRN,0.0309,0.0650
+Expanded programme,KAZ,0.0044,0.1324
+Expanded programme,ISR,0.0642,0.2284
+Expanded programme,ARG,0.0250,0.0772
+Expanded programme,ETH,0.0293,0.1124
+Expanded programme,ALG,0.0285,0.0478
+Expanded programme,THA,0.0272,0.1144
+Expanded programme,ECU,0.0258,0.0829
+Expanded programme,UGA,0.0268,0.0520
+Expanded programme,POR,0.0001,0.0197
+Expanded programme,TUN,0.0227,0.0625
+Expanded programme,TUR,0.0184,0.2000
+Expanded programme,MAR,-0.0086,-0.0491
+Expanded programme,EGY,0.0203,0.0870
+Expanded programme,DOM,0.0606,0.3233
+Expanded programme,SVK,0.0141,0.0564
+Expanded programme,CHI,0.0143,0.0293
+Expanded programme,BAH,0.0167,0.0209
+Expanded programme,KOS,0.0149,0.0402
+Expanded programme,COL,0.0100,0.1153
+Expanded programme,GUA,0.0136,0.0269
+Expanded programme,PRK,0.0118,0.1040
+Expanded programme,BOT,0.0136,0.0338
+Expanded programme,PAK,0.0135,0.0139
+Expanded programme,DMA,0.0134,0.0137
+Expanded programme,LCA,0.0135,0.0271
+Expanded programme,QAT,0.0123,0.0346
+Expanded programme,PUR,0.0133,0.0471
+Expanded programme,IND,0.0072,0.1255
+Expanded programme,MEX,0.0570,0.2629
+Expanded programme,VEN,0.0191,0.0674
+Expanded programme,LAT,0.0082,0.0175
+Expanded programme,EST,0.0070,0.0189
+Expanded programme,FIJ,0.0091,0.0283
+Expanded programme,BER,0.0062,0.0065
+Expanded programme,LTU,-0.0275,-0.2395
+Expanded programme,ARM,0.0030,0.0905
+Expanded programme,SGP,0.0030,0.0178
+Expanded programme,VIE,0.0030,0.0079
+Expanded programme,TJK,0.0029,0.0401
+Expanded programme,JOR,0.0029,0.0279
+Expanded programme,MGL,0.0015,0.0492
+Expanded programme,CIV,0.0030,0.0226
+Expanded programme,FIN,0.0013,0.0208
+Expanded programme,KGZ,0.0003,0.0925
+Expanded programme,MAS,0.0003,0.0514
+Expanded programme,TTO,0.0021,0.0093
+Expanded programme,NGR,0.0008,0.0188
+Expanded programme,MDA,0.0003,0.0549
+Expanded programme,PER,0.0003,0.0125
+Expanded programme,GRN,0.0014,0.0327
+Expanded programme,CMR,0.0011,0.0026
+Expanded programme,ANG,0.0003,0.0009
+Expanded programme,ESA,0.0002,0.0005
+Expanded programme,PAN,0.0007,0.0144
+Expanded programme,CYP,0.0003,0.0153
+Expanded programme,NCA,0.0066,0.0186
+Expanded programme,ZIM,0.0010,0.0035
+Expanded programme,URU,0.0003,0.0009
+Expanded programme,MNE,0.0003,0.0021
+Expanded programme,SAM,0.0003,0.0013
+Expanded programme,MON,0.0002,0.0004
+Expanded programme,CRC,0.0002,0.0008
+Expanded programme,LBN,0.0002,0.0005
+Expanded programme,ALB,0.0002,0.0237
+Expanded programme,PAR,0.0003,0.0011
+Expanded programme,SEN,0.0002,0.0007
+Expanded programme,GUM,0.0002,0.0005
+Expanded programme,MLI,0.0003,0.0007
+Expanded programme,HON,0.0002,0.0007
+Expanded programme,ZAM,0.0003,0.0125
+Expanded programme,LUX,0.0002,0.0006
+Expanded programme,SMR,0.0001,0.0168
+Expanded programme,UAE,0.0005,0.0032
+Expanded programme,KUW,0.0002,0.0069
+Expanded programme,KSA,0.0003,0.0080
+Expanded programme,LBA,0.0002,0.0004
+Expanded programme,NEP,0.0002,0.0005
+Expanded programme,PNG,0.0002,0.0005
+Expanded programme,CPV,0.0002,0.0120
+Expanded programme,SYR,0.0002,0.0059
+Expanded programme,MRI,0.0002,0.0011
+Expanded programme,NAM,0.0002,0.0066
+Expanded programme,GUI,0.0003,0.0007
+Expanded programme,MYA,0.0001,0.0003
+Expanded programme,PLE,0.0002,0.0005
+Expanded programme,VAN,0.0001,0.0004
+Expanded programme,BAN,0.0002,0.0004
+Expanded programme,ISL,0.0002,0.0011
+Expanded programme,BIH,0.0002,0.0005
+Expanded programme,RWA,0.0002,0.0005
+Expanded programme,IRQ,0.0003,0.0007
+Expanded programme,ARU,0.0001,0.0004
+Expanded programme,GBS,0.0001,0.0004
+Expanded programme,COD,0.0002,0.0004
+Expanded programme,MAD,0.0002,0.0005
+Expanded programme,LIE,0.0001,0.0003
+Expanded programme,HAI,0.0002,0.0005
+Expanded programme,TKM,0.0002,0.0065
+Expanded programme,BEN,0.0002,0.0004
+Expanded programme,MLT,0.0002,0.0004
+Expanded programme,MOZ,0.0003,0.0007
+Expanded programme,SEY,0.0001,0.0004
+Expanded programme,MDV,0.0001,0.0004
+Expanded programme,GHA,0.0002,0.0058
+Expanded programme,BOL,0.0002,0.0004
+Expanded programme,MKD,0.0002,0.0066
+Expanded programme,NIG,0.0002,0.0032
+Expanded programme,SRI,0.0002,0.0006
+Expanded programme,CGO,0.0001,0.0004
+Expanded programme,AND,0.0001,0.0003
+Expanded programme,BUR,0.0002,0.0057
+Expanded programme,ISV,0.0002,0.0004
+Expanded programme,GAM,0.0002,0.0004
+Expanded programme,AFG,0.0002,0.0020
+Expanded programme,SSD,0.0002,0.0005
+Expanded programme,YEM,0.0001,0.0004
+Expanded programme,TOG,0.0001,0.0009
+Expanded programme,BAR,0.0002,0.0006
+Expanded programme,LAO,0.0001,0.0004
+Expanded programme,LES,0.0001,0.0003
+Expanded programme,TLS,0.0001,0.0003
+Expanded programme,GAB,0.0002,0.0017
+Expanded programme,COK,0.0001,0.0004
+Expanded programme,CAY,0.0001,0.0004
+Expanded programme,BHU,0.0001,0.0003
+Expanded programme,MHL,0.0001,0.0004
+Expanded programme,FSM,0.0001,0.0003
+Expanded programme,PLW,0.0001,0.0003
+Expanded programme,ANT,0.0002,0.0004
+Expanded programme,TGA,0.0001,0.0005
+Expanded programme,BDI,0.0002,0.0032
+Expanded programme,ASA,0.0001,0.0003
+Expanded programme,MAW,0.0001,0.0004
+Expanded programme,CAM,0.0001,0.0004
+Expanded programme,GUY,0.0002,0.0004
+Expanded programme,CHA,0.0001,0.0003
+Expanded programme,KIR,0.0001,0.0003
+Expanded programme,COM,0.0001,0.0004
+Expanded programme,SUD,0.0001,0.0010
+Expanded programme,SUR,0.0001,0.0004
+Expanded programme,CAF,0.0001,0.0004
+Expanded programme,STP,0.0001,0.0003
+Expanded programme,OMA,0.0001,0.0004
+Expanded programme,DJI,0.0002,0.0005
+Expanded programme,BRU,0.0001,0.0003
+Expanded programme,SLE,0.0001,0.0004
+Expanded programme,ERI,0.0002,0.0008
+Expanded programme,TAN,0.0002,0.0005
+Expanded programme,IVB,0.0001,0.0004
+Expanded programme,SWZ,0.0001,0.0003
+Expanded programme,BIZ,0.0001,0.0003
+Expanded programme,VIN,0.0001,0.0004
+Expanded programme,SOL,0.0001,0.0003
+Expanded programme,GEQ,0.0001,0.0003
+Expanded programme,NRU,0.0001,0.0002
+Expanded programme,SOM,0.0001,0.0002
+Expanded programme,LBR,0.0002,0.0004
+Expanded programme,SKN,0.0001,0.0003
+Expanded programme,TUV,0.0001,0.0003
+Expanded programme,MTN,0.0001,0.0003
+Swimming to athletics,USA,-0.0767,-0.2607
+Swimming to athletics,CHN,-0.0359,-0.1677
+Swimming to athletics,GBR,-0.0228,0.0116
+Swimming to athletics,JPN,-0.0069,-0.0456
+Swimming to athletics,AUS,-0.1610,-0.3682
+Swimming to athletics,NED,0.0251,0.0515
+Swimming to athletics,GER,0.0054,0.0270
+Swimming to athletics,ITA,-0.0091,-0.0353
+Swimming to athletics,FRA,-0.0426,-0.0691
+Swimming to athletics,KOR,-0.0011,-0.0189
+Swimming to athletics,NZL,0.0122,0.0412
+Swimming to athletics,CAN,-0.0130,-0.0878
+Swimming to athletics,HUN,-0.0428,-0.0700
+Swimming to athletics,UZB,0.0002,0.0003
+Swimming to athletics,ESP,0.0194,0.0435
+Swimming to athletics,BRA,0.0019,0.0158
+Swimming to athletics,KEN,0.0775,0.2133
+Swimming to athletics,CUB,0.0022,0.0234
+Swimming to athletics,SWE,-0.0114,-0.0202
+Swimming to athletics,NOR,0.0291,0.0461
+Swimming to athletics,CZE,0.0027,0.0257
+Swimming to athletics,IRI,0.0002,0.0014
+Swimming to athletics,UKR,0.0102,0.0298
+Swimming to athletics,BEL,0.0177,0.0435
+Swimming to athletics,IRL,-0.0011,-0.0231
+Swimming to athletics,JAM,0.0487,0.1492
+Swimming to athletics,CRO,0.0053,0.0182
+Swimming to athletics,POL,0.0230,0.0632
+Swimming to athletics,SRB,0.0001,0.0015
+Swimming to athletics,GEO,0.0001,0.0002
+Swimming to athletics,ROU,-0.0140,-0.0294
+Swimming to athletics,BUL,0.0002,0.0023
+Swimming to athletics,DEN,-0.0031,-0.0107
+Swimming to athletics,SLO,0.0004,0.0010
+Swimming to athletics,SUI,-0.0012,-0.0290
+Swimming to athletics,TPE,0.0000,0.0002
+Swimming to athletics,GRE,0.0159,0.0145
+Swimming to athletics,AUT,0.0001,0.0035
+Swimming to athletics,AZE,0.0000,0.0002
+Swimming to athletics,INA,0.0000,-0.0000
+Swimming to athletics,HKG,-0.0019,-0.0440
+Swimming to athletics,RSA,-0.0194,-0.0255
+Swimming to athletics,PHI,0.0000,-0.0000
+Swimming to athletics,KAZ,-0.0012,0.0012
+Swimming to athletics,BRN,0.0132,0.0312
+Swimming to athletics,ETH,0.0238,0.0915
+Swimming to athletics,ISR,-0.0001,-0.0003
+Swimming to athletics,ALG,0.0017,0.0163
+Swimming to athletics,ARG,-0.0000,-0.0004
+Swimming to athletics,THA,-0.0000,0.0001
+Swimming to athletics,ECU,0.0101,0.0217
+Swimming to athletics,UGA,0.0200,0.0411
+Swimming to athletics,POR,0.0054,0.0211
+Swimming to athletics,TUN,-0.0067,-0.0087
+Swimming to athletics,TUR,0.0006,0.0036
+Swimming to athletics,MAR,0.0144,0.0182
+Swimming to athletics,EGY,-0.0000,-0.0001
+Swimming to athletics,DOM,0.0111,0.0222
+Swimming to athletics,BAH,0.0119,0.0163
+Swimming to athletics,CHI,-0.0000,-0.0000
+Swimming to athletics,SVK,0.0019,0.0020
+Swimming to athletics,KOS,-0.0000,-0.0001
+Swimming to athletics,COL,0.0024,0.0129
+Swimming to athletics,GUA,0.0000,0.0010
+Swimming to athletics,BOT,0.0103,0.0268
+Swimming to athletics,PRK,0.0001,0.0003
+Swimming to athletics,LCA,0.0100,0.0210
+Swimming to athletics,PAK,0.0095,0.0104
+Swimming to athletics,DMA,0.0096,0.0105
+Swimming to athletics,QAT,0.0049,0.0185
+Swimming to athletics,PUR,0.0048,0.0162
+Swimming to athletics,IND,0.0048,0.0156
+Swimming to athletics,MEX,0.0001,0.0027
+Swimming to athletics,VEN,0.0044,0.0089
+Swimming to athletics,FIJ,-0.0000,-0.0001
+Swimming to athletics,LAT,0.0000,0.0007
+Swimming to athletics,EST,0.0005,0.0015
+Swimming to athletics,LTU,-0.0005,0.0099
+Swimming to athletics,BER,-0.0000,-0.0001
+Swimming to athletics,ARM,-0.0000,0.0000
+Swimming to athletics,SGP,-0.0028,-0.0033
+Swimming to athletics,VIE,-0.0001,-0.0002
+Swimming to athletics,TJK,0.0019,0.0020
+Swimming to athletics,CIV,0.0000,0.0001
+Swimming to athletics,JOR,-0.0001,-0.0001
+Swimming to athletics,FIN,-0.0001,-0.0058
+Swimming to athletics,MGL,-0.0000,-0.0000
+Swimming to athletics,KGZ,-0.0001,0.0000
+Swimming to athletics,NGR,0.0004,0.0063
+Swimming to athletics,MAS,-0.0001,-0.0001
+Swimming to athletics,TTO,0.0015,0.0068
+Swimming to athletics,MDA,-0.0000,0.0001
+Swimming to athletics,PER,-0.0000,-0.0000
+Swimming to athletics,GRN,0.0021,0.0290
+Swimming to athletics,ANG,-0.0001,-0.0003
+Swimming to athletics,CMR,0.0005,0.0005
+Swimming to athletics,ESA,-0.0001,-0.0004
+Swimming to athletics,ZIM,-0.0009,-0.0033
+Swimming to athletics,CYP,-0.0000,-0.0000
+Swimming to athletics,PAN,0.0004,0.0004
+Swimming to athletics,SAM,-0.0000,0.0000
+Swimming to athletics,PAR,-0.0000,-0.0001
+Swimming to athletics,MNE,-0.0000,-0.0001
+Swimming to athletics,GUM,-0.0000,-0.0000
+Swimming to athletics,ALB,-0.0000,-0.0001
+Swimming to athletics,URU,-0.0000,-0.0001
+Swimming to athletics,NCA,-0.0001,-0.0003
+Swimming to athletics,LBN,-0.0001,-0.0003
+Swimming to athletics,MON,-0.0001,-0.0002
+Swimming to athletics,CRC,-0.0001,-0.0004
+Swimming to athletics,UAE,-0.0000,-0.0001
+Swimming to athletics,LUX,-0.0000,-0.0001
+Swimming to athletics,SEN,-0.0000,-0.0001
+Swimming to athletics,NEP,-0.0001,-0.0003
+Swimming to athletics,SYR,0.0000,-0.0000
+Swimming to athletics,ZAM,0.0004,0.0105
+Swimming to athletics,MRI,-0.0000,-0.0001
+Swimming to athletics,HON,-0.0001,-0.0003
+Swimming to athletics,SMR,-0.0000,-0.0001
+Swimming to athletics,LBA,-0.0001,-0.0002
+Swimming to athletics,KSA,-0.0000,0.0001
+Swimming to athletics,PLE,-0.0001,-0.0002
+Swimming to athletics,GUI,-0.0001,-0.0003
+Swimming to athletics,CPV,-0.0000,-0.0001
+Swimming to athletics,ARU,-0.0002,-0.0006
+Swimming to athletics,PNG,-0.0001,-0.0003
+Swimming to athletics,MKD,-0.0000,-0.0001
+Swimming to athletics,BAN,-0.0001,-0.0003
+Swimming to athletics,MLI,-0.0001,-0.0002
+Swimming to athletics,LIE,-0.0001,-0.0004
+Swimming to athletics,NAM,0.0003,0.0050
+Swimming to athletics,IRQ,-0.0000,-0.0000
+Swimming to athletics,MYA,-0.0001,-0.0002
+Swimming to athletics,MLT,-0.0001,-0.0003
+Swimming to athletics,MOZ,0.0000,-0.0000
+Swimming to athletics,KUW,-0.0000,-0.0001
+Swimming to athletics,VAN,-0.0001,-0.0002
+Swimming to athletics,NIG,-0.0000,-0.0001
+Swimming to athletics,ISL,-0.0001,-0.0002
+Swimming to athletics,GBS,-0.0000,-0.0000
+Swimming to athletics,SRI,-0.0000,0.0000
+Swimming to athletics,BUR,0.0002,0.0047
+Swimming to athletics,RWA,-0.0001,-0.0002
+Swimming to athletics,BIH,-0.0001,-0.0003
+Swimming to athletics,COD,-0.0000,-0.0001
+Swimming to athletics,MDV,-0.0001,-0.0003
+Swimming to athletics,GHA,-0.0000,-0.0000
+Swimming to athletics,BOL,-0.0001,-0.0002
+Swimming to athletics,MAD,-0.0001,-0.0002
+Swimming to athletics,COK,-0.0001,-0.0002
+Swimming to athletics,SEY,-0.0001,-0.0003
+Swimming to athletics,TOG,-0.0000,-0.0001
+Swimming to athletics,HAI,-0.0000,-0.0001
+Swimming to athletics,AND,0.0000,0.0000
+Swimming to athletics,BEN,-0.0001,-0.0002
+Swimming to athletics,ISV,-0.0000,-0.0001
+Swimming to athletics,TKM,-0.0001,-0.0001
+Swimming to athletics,YEM,-0.0001,-0.0002
+Swimming to athletics,SSD,0.0001,0.0003
+Swimming to athletics,CGO,-0.0001,-0.0002
+Swimming to athletics,GAM,-0.0000,-0.0000
+Swimming to athletics,LES,0.0001,0.0003
+Swimming to athletics,CAY,-0.0001,-0.0003
+Swimming to athletics,BAR,-0.0000,0.0000
+Swimming to athletics,BHU,-0.0001,-0.0002
+Swimming to athletics,ANT,-0.0001,-0.0002
+Swimming to athletics,TLS,-0.0001,-0.0002
+Swimming to athletics,TGA,-0.0000,-0.0001
+Swimming to athletics,BDI,0.0001,0.0021
+Swimming to athletics,CAF,-0.0001,-0.0002
+Swimming to athletics,GAB,-0.0000,-0.0001
+Swimming to athletics,ASA,-0.0001,-0.0002
+Swimming to athletics,AFG,-0.0000,-0.0000
+Swimming to athletics,COM,-0.0001,-0.0002
+Swimming to athletics,LAO,-0.0001,-0.0003
+Swimming to athletics,ERI,0.0000,0.0002
+Swimming to athletics,CHA,0.0001,0.0002
+Swimming to athletics,SUR,-0.0001,-0.0002
+Swimming to athletics,KIR,0.0001,0.0002
+Swimming to athletics,OMA,-0.0000,-0.0000
+Swimming to athletics,CAM,-0.0001,-0.0003
+Swimming to athletics,MAW,-0.0001,-0.0003
+Swimming to athletics,FSM,-0.0001,-0.0003
+Swimming to athletics,DJI,-0.0000,-0.0000
+Swimming to athletics,PLW,-0.0001,-0.0003
+Swimming to athletics,SUD,-0.0000,0.0003
+Swimming to athletics,MHL,-0.0001,-0.0003
+Swimming to athletics,GUY,-0.0000,-0.0001
+Swimming to athletics,SLE,-0.0001,-0.0002
+Swimming to athletics,IVB,0.0000,0.0001
+Swimming to athletics,BRU,-0.0001,-0.0002
+Swimming to athletics,STP,0.0001,0.0002
+Swimming to athletics,TAN,-0.0000,-0.0001
+Swimming to athletics,SWZ,-0.0001,-0.0002
+Swimming to athletics,BIZ,0.0001,0.0003
+Swimming to athletics,SOL,-0.0000,-0.0001
+Swimming to athletics,NRU,0.0001,0.0002
+Swimming to athletics,VIN,-0.0001,-0.0002
+Swimming to athletics,SKN,0.0000,0.0001
+Swimming to athletics,LBR,0.0001,0.0004
+Swimming to athletics,TUV,0.0001,0.0003
+Swimming to athletics,MTN,-0.0000,-0.0000
+Swimming to athletics,SOM,0.0001,0.0002
+Swimming to athletics,GEQ,-0.0000,-0.0000
+No host effect,USA,-15.0096,-45.2626
+No host effect,CHN,1.8461,4.5059
+No host effect,GBR,0.9417,3.2227
+No host effect,JPN,0.9502,2.1817
+No host effect,AUS,0.9678,2.7433
+No host effect,GER,0.6380,1.8106
+No host effect,NED,0.6322,1.6073
+No host effect,ITA,0.6070,1.9896
+No host effect,FRA,0.5869,2.0423
+No host effect,KOR,0.5226,1.3199
+No host effect,NZL,0.4005,0.9393
+No host effect,CAN,0.4683,1.4225
+No host effect,HUN,0.3530,0.9644
+No host effect,UZB,0.2551,0.4612
+No host effect,ESP,0.2635,0.8874
+No host effect,BRA,0.2379,1.0030
+No host effect,KEN,0.2760,0.6993
+No host effect,CUB,0.1962,0.5725
+No host effect,SWE,0.2142,0.5641
+No host effect,NOR,0.1900,0.3938
+No host effect,CZE,0.1518,0.3877
+No host effect,IRI,0.1655,0.5043
+No host effect,UKR,0.1631,0.7552
+No host effect,BEL,0.1621,0.4306
+No host effect,IRL,0.1410,0.2835
+No host effect,CRO,0.1301,0.3705
+No host effect,JAM,0.1721,0.4894
+No host effect,GEO,0.1215,0.3393
+No host effect,POL,0.1383,0.6079
+No host effect,ROU,0.1355,0.3940
+No host effect,SRB,0.1339,0.3115
+No host effect,BUL,0.1268,0.3117
+No host effect,DEN,0.1091,0.4669
+No host effect,SLO,0.0994,0.1883
+No host effect,SUI,0.1051,0.4689
+No host effect,TPE,0.0848,0.3361
+No host effect,GRE,0.0983,0.3528
+No host effect,AUT,0.0698,0.2398
+No host effect,RSA,0.1018,0.3828
+No host effect,AZE,0.0706,0.3828
+No host effect,INA,0.0698,0.1596
+No host effect,HKG,0.0821,0.2212
+No host effect,PHI,0.0794,0.1721
+No host effect,KAZ,0.0601,0.4062
+No host effect,BRN,0.0783,0.1651
+No host effect,ETH,0.0828,0.3044
+No host effect,ALG,0.0649,0.1214
+No host effect,ISR,0.0623,0.2599
+No host effect,ARG,0.0593,0.1730
+No host effect,THA,0.0548,0.2223
+No host effect,ECU,0.0649,0.1947
+No host effect,UGA,0.0725,0.1433
+No host effect,POR,0.0558,0.2026
+No host effect,TUN,0.0533,0.1436
+No host effect,TUR,0.0466,0.4168
+No host effect,MAR,0.0603,0.1092
+No host effect,EGY,0.0406,0.1807
+No host effect,DOM,0.0454,0.1661
+No host effect,CHI,0.0362,0.0799
+No host effect,SVK,0.0344,0.1212
+No host effect,BAH,0.0441,0.0573
+No host effect,KOS,0.0275,0.0736
+No host effect,GUA,0.0309,0.0625
+No host effect,COL,0.0320,0.2624
+No host effect,PRK,0.0280,0.2139
+No host effect,BOT,0.0371,0.0924
+No host effect,LCA,0.0364,0.0751
+No host effect,PAK,0.0360,0.0398
+No host effect,DMA,0.0353,0.0376
+No host effect,QAT,0.0295,0.0873
+No host effect,IND,0.0281,0.2753
+No host effect,PUR,0.0284,0.0985
+No host effect,VEN,0.0246,0.0899
+No host effect,LAT,0.0271,0.0527
+No host effect,MEX,0.0180,0.2505
+No host effect,FIJ,0.0175,0.0573
+No host effect,EST,0.0191,0.0491
+No host effect,LTU,0.0163,0.1776
+No host effect,BER,0.0124,0.0150
+No host effect,ARM,0.0121,0.1977
+No host effect,SGP,0.0113,0.0434
+No host effect,VIE,0.0084,0.0234
+No host effect,TJK,0.0095,0.0778
+No host effect,JOR,0.0069,0.0503
+No host effect,MGL,0.0068,0.0991
+No host effect,CIV,0.0073,0.0462
+No host effect,FIN,0.0072,0.0578
+No host effect,KGZ,0.0066,0.2052
+No host effect,MAS,0.0050,0.0988
+No host effect,TTO,0.0066,0.0266
+No host effect,MDA,0.0043,0.1083
+No host effect,NGR,0.0066,0.0511
+No host effect,PER,0.0051,0.0345
+No host effect,GRN,0.0062,0.0844
+No host effect,ESA,0.0038,0.0092
+No host effect,CMR,0.0038,0.0087
+No host effect,ZIM,0.0040,0.0130
+No host effect,ANG,0.0030,0.0082
+No host effect,PAN,0.0032,0.0326
+No host effect,CYP,0.0023,0.0319
+No host effect,URU,0.0021,0.0066
+No host effect,LBN,0.0020,0.0059
+No host effect,SAM,0.0018,0.0069
+No host effect,GUM,0.0019,0.0058
+No host effect,ALB,0.0025,0.0542
+No host effect,PAR,0.0025,0.0070
+No host effect,NCA,0.0032,0.0070
+No host effect,SEN,0.0022,0.0056
+No host effect,MNE,0.0022,0.0086
+No host effect,UAE,0.0018,0.0082
+No host effect,MON,0.0018,0.0056
+No host effect,ZAM,0.0024,0.0333
+No host effect,CRC,0.0029,0.0072
+No host effect,MRI,0.0016,0.0056
+No host effect,GUI,0.0019,0.0052
+No host effect,MLI,0.0022,0.0055
+No host effect,KSA,0.0017,0.0143
+No host effect,HON,0.0021,0.0054
+No host effect,CPV,0.0013,0.0253
+No host effect,SYR,0.0016,0.0144
+No host effect,SMR,0.0017,0.0395
+No host effect,LUX,0.0017,0.0053
+No host effect,NEP,0.0014,0.0042
+No host effect,PLE,0.0013,0.0041
+No host effect,LBA,0.0013,0.0040
+No host effect,KUW,0.0015,0.0166
+No host effect,PNG,0.0014,0.0042
+No host effect,LIE,0.0013,0.0038
+No host effect,IRQ,0.0014,0.0038
+No host effect,NAM,0.0015,0.0202
+No host effect,BIH,0.0013,0.0037
+No host effect,VAN,0.0011,0.0033
+No host effect,MYA,0.0010,0.0031
+No host effect,MAD,0.0012,0.0036
+No host effect,RWA,0.0013,0.0037
+No host effect,MKD,0.0011,0.0138
+No host effect,BUR,0.0013,0.0157
+No host effect,ISL,0.0012,0.0047
+No host effect,BAN,0.0015,0.0045
+No host effect,SRI,0.0011,0.0036
+No host effect,ARU,0.0012,0.0035
+No host effect,BOL,0.0012,0.0035
+No host effect,COD,0.0011,0.0033
+No host effect,GBS,0.0012,0.0032
+No host effect,TKM,0.0010,0.0132
+No host effect,GHA,0.0010,0.0127
+No host effect,AFG,0.0008,0.0051
+No host effect,ISV,0.0009,0.0028
+No host effect,GAM,0.0009,0.0026
+No host effect,BEN,0.0011,0.0031
+No host effect,COK,0.0009,0.0027
+No host effect,SSD,0.0023,0.0047
+No host effect,HAI,0.0011,0.0033
+No host effect,NIG,0.0011,0.0077
+No host effect,MLT,0.0012,0.0034
+No host effect,MOZ,0.0011,0.0029
+No host effect,GAB,0.0009,0.0044
+No host effect,MDV,0.0009,0.0026
+No host effect,CGO,0.0009,0.0026
+No host effect,BAR,0.0009,0.0031
+No host effect,SEY,0.0010,0.0029
+No host effect,CAY,0.0011,0.0031
+No host effect,TOG,0.0009,0.0035
+No host effect,COM,0.0008,0.0022
+No host effect,LAO,0.0009,0.0026
+No host effect,AND,0.0008,0.0022
+No host effect,YEM,0.0009,0.0027
+No host effect,CAF,0.0009,0.0025
+No host effect,BDI,0.0010,0.0095
+No host effect,TGA,0.0007,0.0024
+No host effect,BHU,0.0008,0.0028
+No host effect,TLS,0.0007,0.0021
+No host effect,ANT,0.0008,0.0025
+No host effect,CHA,0.0005,0.0019
+No host effect,SUR,0.0007,0.0021
+No host effect,CAM,0.0008,0.0021
+No host effect,ASA,0.0007,0.0022
+No host effect,STP,0.0005,0.0015
+No host effect,PLW,0.0008,0.0023
+No host effect,GUY,0.0007,0.0019
+No host effect,OMA,0.0008,0.0023
+No host effect,LES,0.0007,0.0020
+No host effect,ERI,0.0008,0.0027
+No host effect,MAW,0.0007,0.0023
+No host effect,BIZ,0.0005,0.0013
+No host effect,SWZ,0.0006,0.0017
+No host effect,MHL,0.0007,0.0020
+No host effect,TAN,0.0005,0.0015
+No host effect,SLE,0.0006,0.0018
+No host effect,FSM,0.0007,0.0020
+No host effect,KIR,0.0005,0.0015
+No host effect,IVB,0.0005,0.0016
+No host effect,SUD,0.0006,0.0032
+No host effect,DJI,0.0006,0.0017
+No host effect,SOL,0.0006,0.0016
+No host effect,BRU,0.0006,0.0016
+No host effect,NRU,0.0004,0.0010
+No host effect,VIN,0.0005,0.0015
+No host effect,GEQ,0.0005,0.0013
+No host effect,SKN,0.0004,0.0012
+No host effect,SOM,0.0003,0.0009
+No host effect,TUV,0.0003,0.0009
+No host effect,LBR,0.0004,0.0011
+No host effect,MTN,0.0004,0.0011
+Russia and Belarus return,USA,-1.5718,-5.1889
+Russia and Belarus return,CHN,-0.9882,-2.7951
+Russia and Belarus return,GBR,-0.3785,-1.6543
+Russia and Belarus return,JPN,-0.7001,-1.4685
+Russia and Belarus return,AUS,-0.3256,-1.1887
+Russia and Belarus return,NED,-0.2173,-0.7324
+Russia and Belarus return,GER,-0.2636,-0.9794
+Russia and Belarus return,FRA,-0.2891,-1.3015
+Russia and Belarus return,ITA,-0.3205,-1.3770
+Russia and Belarus return,KOR,-0.3297,-0.9349
+Russia and Belarus return,RUS,8.5426,28.6678
+Russia and Belarus return,NZL,-0.1423,-0.4337
+Russia and Belarus return,CAN,-0.1771,-0.7064
+Russia and Belarus return,HUN,-0.2019,-0.6130
+Russia and Belarus return,UZB,-0.1842,-0.3672
+Russia and Belarus return,ESP,-0.1123,-0.5616
+Russia and Belarus return,BRA,-0.1264,-0.6122
+Russia and Belarus return,KEN,-0.0890,-0.2569
+Russia and Belarus return,CUB,-0.1557,-0.4522
+Russia and Belarus return,SWE,-0.0718,-0.2722
+Russia and Belarus return,NOR,-0.0756,-0.1939
+Russia and Belarus return,CZE,-0.0918,-0.2532
+Russia and Belarus return,IRI,-0.1441,-0.4319
+Russia and Belarus return,UKR,-0.1225,-0.5617
+Russia and Belarus return,BEL,-0.0623,-0.2281
+Russia and Belarus return,IRL,-0.0853,-0.1683
+Russia and Belarus return,CRO,-0.0680,-0.2450
+Russia and Belarus return,JAM,-0.0553,-0.1808
+Russia and Belarus return,GEO,-0.0815,-0.2422
+Russia and Belarus return,ROU,-0.0578,-0.2608
+Russia and Belarus return,POL,-0.0535,-0.3206
+Russia and Belarus return,SRB,-0.0802,-0.2150
+Russia and Belarus return,DEN,-0.0487,-0.2717
+Russia and Belarus return,BUL,-0.1012,-0.2688
+Russia and Belarus return,SLO,-0.0425,-0.0966
+Russia and Belarus return,SUI,-0.0580,-0.2730
+Russia and Belarus return,TPE,-0.0433,-0.2519
+Russia and Belarus return,GRE,-0.0467,-0.2185
+Russia and Belarus return,AZE,-0.0512,-0.3189
+Russia and Belarus return,AUT,-0.0306,-0.1147
+Russia and Belarus return,INA,-0.0245,-0.0801
+Russia and Belarus return,RSA,-0.0334,-0.1567
+Russia and Belarus return,HKG,-0.0816,-0.1511
+Russia and Belarus return,PHI,-0.0603,-0.1481
+Russia and Belarus return,KAZ,-0.0403,-0.3364
+Russia and Belarus return,BRN,-0.0456,-0.0859
+Russia and Belarus return,ETH,-0.0263,-0.1130
+Russia and Belarus return,ISR,-0.0428,-0.2009
+Russia and Belarus return,ARG,-0.0268,-0.0903
+Russia and Belarus return,ALG,-0.0485,-0.0808
+Russia and Belarus return,THA,-0.0377,-0.1628
+Russia and Belarus return,ECU,-0.0239,-0.1036
+Russia and Belarus return,UGA,-0.0236,-0.0515
+Russia and Belarus return,POR,-0.0195,-0.1003
+Russia and Belarus return,TUN,-0.0342,-0.1171
+Russia and Belarus return,MAR,-0.0207,-0.0454
+Russia and Belarus return,TUR,-0.0362,-0.3317
+Russia and Belarus return,EGY,-0.0379,-0.1521
+Russia and Belarus return,DOM,-0.0175,-0.1072
+Russia and Belarus return,BLR,0.6582,3.8281
+Russia and Belarus return,CHI,-0.0235,-0.0611
+Russia and Belarus return,BAH,-0.0145,-0.0201
+Russia and Belarus return,SVK,-0.0184,-0.0785
+Russia and Belarus return,KOS,-0.0161,-0.0472
+Russia and Belarus return,COL,-0.0175,-0.1934
+Russia and Belarus return,PRK,-0.0187,-0.1587
+Russia and Belarus return,GUA,-0.0192,-0.0474
+Russia and Belarus return,PAK,-0.0120,-0.0142
+Russia and Belarus return,LCA,-0.0117,-0.0265
+Russia and Belarus return,BOT,-0.0121,-0.0340
+Russia and Belarus return,QAT,-0.0108,-0.0377
+Russia and Belarus return,DMA,-0.0115,-0.0123
+Russia and Belarus return,IND,-0.0149,-0.2058
+Russia and Belarus return,PUR,-0.0150,-0.0645
+Russia and Belarus return,VEN,-0.0133,-0.0576
+Russia and Belarus return,FIJ,-0.0067,-0.0240
+Russia and Belarus return,LAT,-0.0092,-0.0297
+Russia and Belarus return,MEX,-0.0165,-0.1545
+Russia and Belarus return,EST,-0.0185,-0.0424
+Russia and Belarus return,LTU,-0.0078,-0.0914
+Russia and Belarus return,BER,-0.0041,-0.0054
+Russia and Belarus return,ARM,-0.0129,-0.1835
+Russia and Belarus return,SGP,-0.0048,-0.0226
+Russia and Belarus return,TJK,-0.0047,-0.0681
+Russia and Belarus return,VIE,-0.0060,-0.0209
+Russia and Belarus return,CIV,-0.0065,-0.0326
+Russia and Belarus return,MGL,-0.0058,-0.0749
+Russia and Belarus return,JOR,-0.0062,-0.0407
+Russia and Belarus return,FIN,-0.0044,-0.0396
+Russia and Belarus return,KGZ,-0.0094,-0.1840
+Russia and Belarus return,MAS,-0.0025,-0.0536
+Russia and Belarus return,MDA,-0.0041,-0.0897
+Russia and Belarus return,NGR,-0.0043,-0.0351
+Russia and Belarus return,TTO,-0.0026,-0.0121
+Russia and Belarus return,GRN,-0.0018,-0.0340
+Russia and Belarus return,PER,-0.0029,-0.0196
+Russia and Belarus return,CMR,-0.0019,-0.0059
+Russia and Belarus return,ESA,-0.0015,-0.0057
+Russia and Belarus return,ZIM,-0.0014,-0.0058
+Russia and Belarus return,ANG,-0.0028,-0.0107
+Russia and Belarus return,PAN,-0.0023,-0.0231
+Russia and Belarus return,CYP,-0.0020,-0.0178
+Russia and Belarus return,PAR,-0.0013,-0.0045
+Russia and Belarus return,NCA,-0.0009,-0.0034
+Russia and Belarus return,MNE,-0.0021,-0.0093
+Russia and Belarus return,URU,-0.0015,-0.0050
+Russia and Belarus return,GUM,-0.0018,-0.0055
+Russia and Belarus return,MON,-0.0014,-0.0046
+Russia and Belarus return,UAE,-0.0012,-0.0064
+Russia and Belarus return,ZAM,-0.0010,-0.0145
+Russia and Belarus return,LUX,-0.0012,-0.0042
+Russia and Belarus return,KSA,-0.0011,-0.0091
+Russia and Belarus return,SAM,-0.0016,-0.0059
+Russia and Belarus return,ALB,-0.0032,-0.0525
+Russia and Belarus return,MLI,-0.0012,-0.0039
+Russia and Belarus return,LBN,-0.0027,-0.0078
+Russia and Belarus return,SEN,-0.0020,-0.0066
+Russia and Belarus return,CRC,-0.0011,-0.0039
+Russia and Belarus return,HON,-0.0015,-0.0043
+Russia and Belarus return,PNG,-0.0013,-0.0040
+Russia and Belarus return,GUI,-0.0011,-0.0036
+Russia and Belarus return,KUW,-0.0014,-0.0157
+Russia and Belarus return,SYR,-0.0012,-0.0099
+Russia and Belarus return,MRI,-0.0010,-0.0045
+Russia and Belarus return,SMR,-0.0017,-0.0370
+Russia and Belarus return,NAM,-0.0010,-0.0094
+Russia and Belarus return,MAD,-0.0009,-0.0030
+Russia and Belarus return,VAN,-0.0007,-0.0026
+Russia and Belarus return,IRQ,-0.0008,-0.0028
+Russia and Belarus return,LBA,-0.0010,-0.0037
+Russia and Belarus return,CPV,-0.0016,-0.0274
+Russia and Belarus return,ISL,-0.0010,-0.0044
+Russia and Belarus return,PLE,-0.0012,-0.0038
+Russia and Belarus return,NEP,-0.0010,-0.0036
+Russia and Belarus return,ARU,-0.0009,-0.0030
+Russia and Belarus return,GBS,-0.0016,-0.0041
+Russia and Belarus return,BIH,-0.0012,-0.0037
+Russia and Belarus return,SEY,-0.0006,-0.0022
+Russia and Belarus return,RWA,-0.0013,-0.0038
+Russia and Belarus return,MOZ,-0.0008,-0.0024
+Russia and Belarus return,BUR,-0.0009,-0.0076
+Russia and Belarus return,BEN,-0.0010,-0.0030
+Russia and Belarus return,LIE,-0.0044,-0.0072
+Russia and Belarus return,SRI,-0.0009,-0.0031
+Russia and Belarus return,GHA,-0.0008,-0.0128
+Russia and Belarus return,HAI,-0.0013,-0.0039
+Russia and Belarus return,COD,-0.0011,-0.0035
+Russia and Belarus return,BAN,-0.0009,-0.0039
+Russia and Belarus return,MKD,-0.0013,-0.0120
+Russia and Belarus return,MYA,-0.0007,-0.0028
+Russia and Belarus return,MLT,-0.0008,-0.0029
+Russia and Belarus return,SSD,-0.0008,-0.0055
+Russia and Belarus return,YEM,-0.0008,-0.0027
+Russia and Belarus return,BAR,-0.0007,-0.0022
+Russia and Belarus return,MDV,-0.0004,-0.0014
+Russia and Belarus return,NIG,-0.0013,-0.0071
+Russia and Belarus return,BHU,-0.0006,-0.0027
+Russia and Belarus return,CAY,-0.0008,-0.0027
+Russia and Belarus return,TKM,-0.0006,-0.0102
+Russia and Belarus return,TOG,-0.0006,-0.0024
+Russia and Belarus return,ISV,-0.0009,-0.0031
+Russia and Belarus return,COM,-0.0005,-0.0017
+Russia and Belarus return,AFG,-0.0007,-0.0040
+Russia and Belarus return,COK,-0.0006,-0.0021
+Russia and Belarus return,LAO,-0.0007,-0.0023
+Russia and Belarus return,OMA,-0.0005,-0.0020
+Russia and Belarus return,BOL,-0.0011,-0.0035
+Russia and Belarus return,AND,-0.0006,-0.0023
+Russia and Belarus return,SUR,-0.0004,-0.0015
+Russia and Belarus return,GAB,-0.0007,-0.0036
+Russia and Belarus return,BDI,-0.0005,-0.0042
+Russia and Belarus return,ERI,-0.0004,-0.0017
+Russia and Belarus return,STP,-0.0004,-0.0015
+Russia and Belarus return,CGO,-0.0006,-0.0019
+Russia and Belarus return,ASA,-0.0004,-0.0015
+Russia and Belarus return,GAM,-0.0007,-0.0020
+Russia and Belarus return,ANT,-0.0005,-0.0016
+Russia and Belarus return,LES,-0.0007,-0.0019
+Russia and Belarus return,CAF,-0.0008,-0.0023
+Russia and Belarus return,TGA,-0.0006,-0.0022
+Russia and Belarus return,KIR,-0.0004,-0.0013
+Russia and Belarus return,BIZ,-0.0004,-0.0012
+Russia and Belarus return,PLW,-0.0006,-0.0020
+Russia and Belarus return,CHA,-0.0004,-0.0019
+Russia and Belarus return,MAW,-0.0004,-0.0017
+Russia and Belarus return,SLE,-0.0004,-0.0012
+Russia and Belarus return,CAM,-0.0006,-0.0017
+Russia and Belarus return,MHL,-0.0004,-0.0013
+Russia and Belarus return,FSM,-0.0005,-0.0015
+Russia and Belarus return,TLS,-0.0006,-0.0016
+Russia and Belarus return,DJI,-0.0004,-0.0011
+Russia and Belarus return,TAN,-0.0004,-0.0011
+Russia and Belarus return,SOL,-0.0003,-0.0010
+Russia and Belarus return,SWZ,-0.0004,-0.0012
+Russia and Belarus return,SUD,-0.0004,-0.0018
+Russia and Belarus return,NRU,-0.0002,-0.0008
+Russia and Belarus return,VIN,-0.0002,-0.0007
+Russia and Belarus return,IVB,-0.0003,-0.0008
+Russia and Belarus return,GUY,-0.0004,-0.0014
+Russia and Belarus return,BRU,-0.0002,-0.0008
+Russia and Belarus return,MTN,-0.0002,-0.0005
+Russia and Belarus return,GEQ,-0.0002,-0.0006
+Russia and Belarus return,SKN,-0.0002,-0.0005
+Russia and Belarus return,TUV,-0.0001,-0.0005
+Russia and Belarus return,LBR,-0.0002,-0.0005
+Russia and Belarus return,SOM,-0.0002,-0.0008
