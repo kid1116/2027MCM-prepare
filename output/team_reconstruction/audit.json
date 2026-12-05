@@ -1,0 +1,66 @@
+{
+  "forecast_type": "Independent reconstruction from the PDF description and COMAP data",
+  "roster": "2024 observed rosters; both reference entries are included in budget normalization",
+  "budget": {
+    "gold": 329,
+    "total": 1044.0668054832552
+  },
+  "features": [
+    "Log(1 + prior gold)",
+    "Log(1 + prior total)",
+    "Log(1 + two-edition mean gold)",
+    "Log(1 + two-edition mean total)",
+    "Prior athlete count",
+    "Prior sport count",
+    "Log ratio of prior two athlete counts (+1)",
+    "Host flag",
+    "Global event-count ratio",
+    "Delegation-weighted event-count ratio"
+  ],
+  "training": "From 2000; train and predict on the previous edition roster, and standardize across training rows",
+  "feature_transform": "Use log(1 + count) for lagged medal counts and their two-edition means. Chosen after comparing historical errors with raw and square-root counts; the four-edition summary is a reconstruction diagnostic, not a separate test of transformation choice",
+  "zero_history": "An absent NOC has zero lagged medals and athletes",
+  "continuity": {
+    "LIB": "LBN",
+    "ROT": "EOR",
+    "ROC": "RUS"
+  },
+  "sport_mix": "Last two editions of deduplicated athlete podiums by NOC, sport group, event and medal color; delegation-event entries when there are no podiums",
+  "programme_features": "Target-to-prior ratios of total events and sport-mix-weighted events; use the global ratio if the weighted prior count is zero",
+  "tuning": "Mean of earlier raw MAE by edition; 2008 seed; deterministic ties in grid order",
+  "parameters_2028": {
+    "Gold": {
+      "alpha": 0.3,
+      "decay": 0.0
+    },
+    "Total": {
+      "alpha": 0.3,
+      "decay": 0.0
+    }
+  },
+  "intervals": "Marginal 90% historical residual intervals using 2008–2024; round half up and clip at zero",
+  "rounding": "Budgets retain their decimal precision; CSV values are rounded only on export",
+  "pdf_four_edition_mae": {
+    "GoldBudgetMAE": 0.634,
+    "TotalBudgetMAE": 1.419
+  },
+  "reconstruction_four_edition_mae": {
+    "GoldRawMAE": 0.6240464080911416,
+    "TotalRawMAE": 1.378518307360825,
+    "GoldBudgetMAE": 0.619738278884278,
+    "TotalBudgetMAE": 1.3845279501707728
+  },
+  "pdf_sha256": "14f6543d799751c84e070029e79c6a63d3ed6eedaa66ba13a84ee76ac0106203",
+  "comparison_to_pdf": {
+    "Gold": {
+      "mean_absolute_gap": 0.27024662557151985,
+      "matching_display_means": 7,
+      "matching_intervals": 47
+    },
+    "Total": {
+      "mean_absolute_gap": 1.0075717109026776,
+      "matching_display_means": 4,
+      "matching_intervals": 21
+    }
+  }
+}
