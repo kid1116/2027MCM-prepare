@@ -1,0 +1,1247 @@
+\documentclass[12pt]{article}
+
+\usepackage[hidelinks]{hyperref} 
+\usepackage{CJKutf8}
+\usepackage{lastpage}
+\usepackage{times}
+\usepackage{csquotes}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{svg}
+\usepackage{enumitem} % 在导言区加载 enumitem 包
+\usepackage{makecell}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{bm}
+\usepackage{booktabs} % 用于表格的美化
+\usepackage{float}    % 控制表格位置
+\usepackage{amsmath}  % 数学公式支持
+\usepackage{graphicx}
+\usepackage{indentfirst}
+\usepackage[ruled,vlined]{algorithm2e}
+\usepackage{svg}
+
+\usepackage{subcaption}
+\usepackage{geometry}
+\usepackage{enumitem}
+\geometry{left=1in,right=0.75in,top=1in,bottom=0.42in}
+\usepackage{fix-cm}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxmath}
+
+\usepackage{natbib} % 如果使用natbib加载的参考文献包
+% 在文档的导言区加入如下设置
+\setlength{\bibsep}{2pt} % 调整为你想要的行间距（单位为pt）
+
+\usepackage{graphicx} % 默认加载
+\usepackage{fancyhdr}
+\setlength{\headheight}{14.5pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}{Definition}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyhead[L]{Team \# 2506454}
+\fancyhead[R]{Page \thepage\ of 25}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\footskip}{8pt}
+
+\AtEndDocument{
+\fancyhf{}
+\thispagestyle{fancy}
+\fancyhead[L]{Team \# 2506454}
+\fancyhead[R]{Page \thepage\ of 25}
+\renewcommand{\headrulewidth}{0.4pt}
+}
+\setlength{\headsep}{5pt} % 调整为适当的值，例如 10pt
+
+\setlength{\floatsep}{5pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+
+\begin{document}
+
+\begin{CJK}{UTF8}{gkai}
+\graphicspath{{.}}
+\DeclareGraphicsExtensions{.pdf, .jpg, .tif, .png}
+\thispagestyle{empty}
+\vspace*{-8ex}
+\centerline{
+\begin{tabular}{*3{c}}
+	\parbox[t]{0.3\linewidth}{\begin{center}\textbf{Problem Chosen}\\ \Large \textcolor{red}{B}\end{center}}
+	& \parbox[t]{0.3\linewidth}{\begin{center}\textbf{2025\\ MCM/ICM\\ Summary Sheet}\end{center}}
+	& \parbox[t]{0.3\linewidth}{\begin{center}\textbf{Team Control Number}\\ \Large \textcolor{red}{2506454}\end{center}}	\\
+	\hline
+\end{tabular}
+}
+
+
+\begin{center}
+\Large{\textbf{Beyond the Ice: For Juneau's Sustainable Future}}\\
+\end{center}
+
+\begin{center}
+\textbf{Summary}
+\end{center}
+
+Juneau, Alaska, renowned for its pristine natural landscapes, has been experiencing a surge in cruise tourism that generates substantial economic benefits while simultaneously exerting adverse impacts on ecological-cultural resources and social equity. The accelerating glacial retreat underscores the urgency to establish sustainable tourism paradigms. To address these challenges, we developed an integrated framework comprising three models: Triple-E Multi-Objective Optimization Model, Temporal Feedback Allocation Model, and Stakeholder-Centric Stackelberg Game Model, supported by comprehensive analytical frameworks.
+
+\textbf{Model I: Triple-E Multi-Objective Optimization Model} 
+
+We synergized three subsystems:  \textbf{Economic Empowerment Model} utilizing \textbf{system dynamics} to optimize net economic benefit ($E_{\text{net}}$) through infrastructure capacity-demand analysis and seasonal tax policy design, combined with \textbf{Ecological Equilibrium Model} integrating carbon footprint quantification via logarithmic regression and tourist-generated pollutant dispersion classified by travel purpose, normalized into the Environmental Sustainability Index ($ESI$). Social equity was operationalized through \textbf{Equitable Enrichment Model} employing \textbf{fuzzy entropy-weighted evaluation} with multi-group interaction terms to derive the Resident Satisfaction Index ($RSI$). The \textbf{NSGA-II algorithm} generated \textbf{Pareto frontiers}, revealing three preference-oriented policy strategies.
+
+\textbf{Model II: Temporal Feedback Allocation Model} 
+
+Building upon Model I, we introduced a \textbf{dynamic reinvestment mechanism} where $\alpha E_{\text{net}}$ is allocated across four domains: environmental initiatives targeting carbon-neutral retrofits, infrastructure modernization to enhance service capacity, resident welfare programs mitigating housing stress, and alternative attraction development to alleviate congestion. \textbf{Time-series simulations} demonstrated iterative improvements over three operational cycles. Strategic investments in underutilized attractions reduced peak-season congestion.
+
+\textbf{Model III: Stackelberg Game Model} 
+
+A quadripartite game-theoretic framework quantified strategic interactions among government tax policies, enterprise promotional strategies, tourist utility-driven choices, and resident protest dynamics. \textbf{Nash equilibrium solutions} derived via \textbf{Newton-Raphson iteration} identified optimal policy configurations. Through the model, three strategic preferences effectively promote underutilized attractions while maintaining systemic balance.
+
+The models' spatial adaptability was rigorously validated through two archetypal cases: \textbf{Santorini's Mediterranean Island Model} and \textbf{Dubrovnik's Historic City Model}. Then we proposed a customized universal extension framework based on five-dimensional domains. Sensitivity analysis demonstrated robust performance across \textbf{parameter variations} and \textbf{decision scenarios}. A policy memorandum was developed for Juneau's Tourism Council, containing predictive insights, impact assessments, and optimized recommendations. \newline
+
+
+\textbf{Keywords}: Pareto Frontiers, NSGA-II Algorithm, Stackelberg Game, Newton-Raphson Iteration
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+\subsection{Background} \label{background}
+
+Juneau, Alaska, a city of 30,000 residents, hosted a record 1.6 million cruise passengers in 2023\cite{JuneauCruise}, generating \$375 million in revenue\cite{JuneauCruiseIncome}. However, this surge in tourism has led to overcrowding, environmental degradation, and strain on local infrastructure. The receding Mendenhall Glacier, shrinking by the equivalent of eight football fields since 2007\cite{MGrisks}, exemplifies the environmental costs of overtourism, raising concerns about the sustainability of Juneau’s tourism-dependent economy.
+
+In addition to environmental challenges, increased carbon emissions, housing shortages, and social disruptions have sparked debates among residents\cite{HouseShortage}. While some support stricter tourism controls, others fear economic losses. Efforts such as visitor caps and increased taxes have aimed to balance these issues\cite{JLimit}, but achieving a sustainable tourism model remains a complex challenge. This paper seeks to develop a model that optimizes economic benefits, environmental protection, and resident satisfaction, offering solutions not only for Juneau but also for other overtourism-impacted destinations.
+
+
+\subsection{Restatement of the problem}
+In developing a sustainable tourism model for Juneau, we consider multiple aspects to address key issues:
+
+\noindent\textbullet~Triple-E Model
+\begin{enumerate}
+    \item \textbf{Optimization and Constraints}: Optimize variables like tourist volume and tax rates, constrained by infrastructure and environmental capacities. 
+    \item \textbf{Revenue-Expenditure Allocation}: Invest $\alpha E_{net}$ of tourism revenue into environmental protection, infrastructure, resident welfare, and attractions to reduce pollution, upgrade facilities, and enhance satisfaction.
+    \item \textbf{Sensitivity Analysis}: Analyze the Triple-E model to evaluate trade-offs among economic gains ($E_{net}$), environmental sustainability ($ESI$), and resident satisfaction ($RSI$).
+\end{enumerate}
+
+\noindent\textbullet~Model Adaptability
+\begin{enumerate}
+    \item \textbf{Destination Customization}: Tailor the model for destinations like Santorini or Dubrovnik by adjusting local cost, environmental, and social factors.
+    \item \textbf{Tourism Balance}: Apply a Stackelberg game model to balance strategies among stakeholders, ensuring equitable tourism distribution.
+\end{enumerate}
+
+\noindent\textbullet~Policy Recommendations
+
+Use model outcomes to predict impacts and advise Juneau Tourism Council on sustainable strategies to maximize benefits.
+
+
+\subsection{Our Work} 
+To address the mentioned issues, our work can be illustrated with the following flowchart:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{figure/ourwork.png}
+    \caption{Our Work}
+    \label{OurWork}
+\end{figure}
+
+
+\section{Assumptions}
+
+\begin{itemize}[nosep]
+\item \textbf{Formulate policies on an annual basis.} Given that government budget preparation, data statistics, and policy evaluation are mostly carried out on an annual basis and need to fully cover the cycle of peak and off-peak tourist seasons, one year is taken as the basic cycle for policy-making.
+\item \textbf{Only consider \( CO_2 \), \( CH_4 \) and \( N_2O \) as greenhouse gases.} Approximately 30 - 50 types of gases are classified as greenhouse gases, but $CO_2, CH_4, N_2O$ are the main components of greenhouse gases, and the Juneau government only collects statistics on the emissions of $CO_2, CH_4$ and $N_2O$.\cite{Jenvir}
+\item \textbf{All tourists have the same daily generation rate of garbage and sewage.} Since the basic physiological needs and daily activities of different tourists have little difference in the generation of garbage and sewage, and there is a lack of accurate classification data, it is assumed that the daily generation rate of garbage and sewage for all tourists is the same to simplify the model.
+\item \textbf{Different types of infrastructure do not affect each other.} Since each infrastructure (such as buildings, roads, electricity, etc.) is relatively independent in terms of function, construction, and management, and the expansion or capacity change of one infrastructure will not directly change the demand and cost of other facilities, they can be regarded as independent modules that do not affect each other.
+\item \textbf{The unit demand for infrastructure by tourists and residents remains unchanged in the short term.} In the short term, the resident population and tourist behavior patterns (such as length of stay, and consumption habits) are relatively stable, and the usage habits of infrastructure are not easy to change rapidly. Therefore, it can be assumed that the unit demand remains unchanged to simplify the model.
+\end{itemize}
+
+\section{Notations}
+\begin{table}[H]
+\centering
+\begin{tabular}{clc}
+\Xhline{2pt}
+\textbf{Symbol}       & \hspace{5mm}\textbf{Description}                                & \textbf{Unit} \\ 
+\Xhline{1pt}
+$N_{\mathrm{v}}$               & \hspace{5mm}Daily average tourist volume                        & persons/day \\ 
+$N_{\mathrm{r}}$               & \hspace{5mm}Resident population                                 & persons \\ 
+$\alpha_{\mathrm{v} i}$        & \hspace{5mm}Per capita demand coefficient for tourists          & unit/person \\ 
+$\alpha_{\mathrm{r} i}$        & \hspace{5mm}Per capita demand coefficient for residents         & unit/person \\ 
+$C_i$                 & \hspace{5mm}Baseline daily service capacity of infrastructure $i$ & units/day \\ 
+$E_i$                 & \hspace{5mm}Expansion volume of infrastructure $i$             & units \\ 
+$p_1, p_2$            & \hspace{5mm}Tourism revenue tax rates in peak/off-peak seasons & \% \\ 
+$T_1, T_2$            & \hspace{5mm}Number of tourists in peak/off-peak seasons        & persons \\ 
+$A$                   & \hspace{5mm}Destination attractiveness level                   & - \\ 
+$E_{\mathrm{net}}$    & \hspace{5mm}Net economic return from tourism                    & \$ \\ 
+$ESI$                 & \hspace{5mm}Environmental Sustainability Index                 & - \\ 
+$RSI$                 & \hspace{5mm}Resident Satisfaction Index                        & - \\ 
+\Xhline{2pt}
+\end{tabular}
+\end{table}
+
+
+% \section{Data Source}\label{Data Source}
+
+% \begin{table}[H]
+% \caption{Data Source}
+% \centering
+% \renewcommand{\arraystretch}{1.25} % 调整此数值控制行距（1.5为示例）
+% \begin{tabular}{c|c}
+% \Xhline{2pt}
+% Data & Source \\
+% \Xhline{1pt}
+% Greenhouse Gas Emissions & https://datacommons.org/place/geoId/02110?category=Environment \\
+% \Xhline{2pt}
+% \end{tabular}
+% \end{table}
+
+\section{Sustainable Tourism Development Model}
+To achieve sustainable development in the tourism industry, we have established the following Triple-E model, which includes the Economic Empowerment Model, Ecological Equilibrium Model, and Equitable Enrichment Model.
+\subsection{Economic Empowerment Model}\label{Economy model}
+\subsubsection{Infrastructure Model}\label{Infrastructure Model}
+
+The large influx of visitors strains local infrastructure, reducing resident satisfaction and necessitating expansion to alleviate operational strain. Yet, excessive development increases costs. Thus, an optimization model is created to evaluate the economic impacts of these infrastructure changes.
+
+The total daily demand \( D_i \) for infrastructure \( i \) is formulated as:
+
+\begin{equation}
+    D_i=N_{\mathrm{v}}\alpha_{\mathrm{v}i}+N_\mathrm{r}\alpha_{\mathrm{r}i}.
+\end{equation}
+
+The required expansion is determined by demand-capacity imbalance:
+\begin{equation}\label{eq:expansion_volume}
+  E_i = \max(D_i - C_i,\ 0) = \begin{cases}
+    D_i - C_i, & \text{if } D_i \geq C_i, \\
+    0, & \text{otherwise}.
+  \end{cases}
+\end{equation}
+
+The capital expenditure function for infrastructure expansion is formulated as:
+\begin{equation}\label{eq:expansion_cost}
+  C_{\mathrm{ep},i}(E_i) = k_{i0} + k_{i1} \cdot E_i^\sigma ,
+\end{equation}
+where $k_{i0}$ denotes the fixed setup cost (planning and design expenditure), $k_{i1}$ represents the marginal expansion cost coefficient, $\sigma$ characterizes scale effects. The fixed cost component derives from historical expenditure data:
+\begin{equation}\label{eq:fixed_cost}
+  k_{i0} = \frac{M_{\mathrm{actual},i}}{C_{\mathrm{actual},i}},
+\end{equation}
+where $M_{\mathrm{actual},i}$ is the historical maintenance expenditure and $C_{\mathrm{actual},i}$ is the existing capacity of infrastructure $i$.
+
+
+Define the capacity utilization rate (load factor) as $L_i = \frac{D_i}{C_i + E_i}$. When $L_i\geq1$, the maintenance cost function exhibits nonlinear behavior:
+\begin{equation}\label{eq:maintenance_cost}
+  C_{\mathrm{maint},i}(L_i) = a_{i0} + a_{i1} \cdot L_i^\gamma,
+\end{equation}
+where parameter $a_{i0}$ represents fixed maintenance cost at zero utilization, $a_{i1}$ represents marginal maintenance cost coefficient. The increase in infrastructure load may exhibit nonlinear effects on maintenance costs across different facilities. A correction factor $\gamma$ is introduced to characterize such nonlinearities, thereby enhancing the model's alignment with empirical observations.
+
+This section specifies the operational constraint definitions while deferring their mathematical formulations to dedicated equation blocks in \textit{Section }.
+
+
+\begin{itemize}[nosep]
+  \item The load factor $L_i$ for each facility must not exceed a critical threshold $\overline{L}_i$, beyond which excessive congestion occurs, rendering the infrastructure inoperable.
+  \item The total expansion budget $B_{\mathrm{gt}}$ allocated by administrative entities per operational cycle is subject to a hard constraint.
+  \item Expansion volumes $E_i$ must satisfy non-negativity requirements: $E_i \geq 0, \forall i$.
+\end{itemize}
+
+\subsubsection{Tourism Economic Income Model}\label{Tourism Economic Income Model}
+
+\subsubsection*{Seasonal Partitioning}
+
+The tourism sector in Juneau exhibits marked seasonality, predominantly concentrated during the summer months. To enhance model tractability, the annual cycle is partitioned into two distinct seasonal regimes:
+
+\begin{itemize}[nosep]
+    \item Summer (Peak season, denoted as $S_1$): June to August
+    \item Non-summer (Off-peak season, denoted as $S_2$): September to May
+\end{itemize}
+
+This seasonal partitioning scheme accentuates the substantial impacts of summer tourist influxes on municipal economic returns and infrastructure stress, particularly through the intensified demand dynamics during $S_1$.
+\paragraph{Decision Variables}
+\begin{itemize}[nosep]
+    \item $p_{1}$: Tourism revenue tax rate during peak summer season 
+    \item $p_{2}$: Tourism revenue tax rate during off-peak seasons
+    \item $\alpha_{\mathrm{reinv}}$: Revenue reinvestment ratio $[0 \leq \alpha_{\mathrm{reinv}} \leq 1]$
+\end{itemize}
+\subsubsection*{Revenues and costs}
+
+Let $r_{1}^i$ denote the per capita tourism revenue in $S_1$ and $S_2$ for infrastructure category $i$, and $r_{2}^i$ represent the corresponding per capita tax revenue derived from applicable rates (e.g., hotel accommodation levies).
+
+The composite revenue streams are formulated as:
+\begin{equation}
+   TotalR = \sum_{i=1}^{2} \bigl(r_1^i \cdot T_i + p_i \cdot r_2^i \cdot T_i\bigr).
+\end{equation}
+
+The cost structure comprises explicit costs and implicit costs, where the former is represented as:
+\begin{equation}
+    C_{\text{op}} = \sum_{i=1}^{2} \gamma_i \cdot T_i,
+\end{equation}
+where \(\gamma_1\), \(\gamma_2\) are the average operating cost per visitor of $S_1$ and $S_2$ respectively.
+
+Taking \textbf{implicit costs} into consideration, the cost formulation derived from \textit{Section \ref{Infrastructure Model}} is expressed as:
+\begin{equation}
+    C_{\text{infra}} = \sum_{j} (C_{\mathrm{main},j} + C_{\mathrm{ep},j}).
+\end{equation}
+
+\subsubsection*{Objective Function}
+The objective is to maximize the net economic return, defined as total revenue minus operating and infrastructure costs:
+\begin{equation}
+    \max \; E_{\text{net}} = \sum_{i=1}^{2} \bigl(r_1^i \cdot T_i + p_i \cdot r_2^i \cdot T_i\bigr)\; - \sum_{i=1}^{2} \gamma_i \cdot T_i \; - \sum_{j} (C_{\mathrm{main},j} +C_{\mathrm{ep},j}).
+    \label{Enet}
+\end{equation}
+
+\subsubsection*{Attractiveness Dynamics and Reinvestment Mechanism}
+
+To reflect the impact of taxes on the number of tourists (as tourist numbers decrease with higher tax rates), a tourist demand function is introduced. Meanwhile, a portion of the net income \((\alpha \cdot E_{\text{net}})\) should be used to enhance attractiveness \(A\) to increase tourist numbers. However, \(A\) is constrained by \textbf{diminishing marginal returns} and \textbf{an upper limit \(A_{\text{max}}\)}.
+
+
+\textbullet~Attractiveness Enhancement Model
+
+Assuming an initial attractiveness level \(A_0\). If net revenue \(E_{\mathrm{net}}\) is generated in the current period, a proportion \(\alpha \cdot E_{\mathrm{net}}\) is allocated to attractiveness enhancement. To model diminishing marginal returns, the attractiveness evolution is formulated as:
+\begin{equation}
+    A = A_0 + \eta \biggl(1 - \frac{A_0}{A_{\max}}\biggr) \cdot (\alpha \cdot E_{\text{net}}), \quad 0 < A_0 < A_{\max},
+\end{equation}
+where \(\eta > 0\) is the investment conversion efficiency coefficient, and \(A_{\max}\) represents the attractiveness saturation level. This formulation captures the diminishing marginal effect, as the conversion efficiency decreases when \(A_t\) approaches \(A_{\max}\) through the attenuation factor \(\left(1 - {A_t}/{A_{\max}}\right)\).
+
+\textbullet~Impact of attractiveness on tourist numbers
+
+Incorporating attractiveness into the demand function, the tourist volume estimation function can be formulated as:
+\begin{equation}
+    T_i = a_i + \tau  \cdot A - b_i \cdot p_i, \quad (i = 1, 2),
+\label{tourists}
+\end{equation}
+where \(\tau > 0\) quantifies the amplification effect of attractiveness on tourist demand. Enhanced attractiveness \(A\) induces growth in \(T_i\), generating increased tourism revenue. Synthesizing these interdependent factors, the causal loop diagram of the economic system is constructed as Figure \ref{economic cycle}:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{figure/cycle.png}
+    \caption{Causal Loop Diagrams}
+    \label{economic cycle}
+\end{figure}
+
+\textbullet~Objective Functions and Constraints
+
+Synthesizing these considerations, our optimization objective is to maximize the retained earnings $(1-\alpha)E_{\mathrm{net}}$. The complete system constraints and multi-objective optimization conditions are formally specified in Equation~\ref{multi-obj}.
+
+\subsection{Ecological Equilibrium Model}\label{Ecologial Model}
+
+\subsubsection{Carbon Footprint Model}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{0.45\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figure/line-gradient.png}
+    \caption{GHG’s Hidden Toll}
+    \label{fig:IGGE}
+\end{minipage}
+\hspace{1cm} 
+\begin{minipage}[b]{0.4\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figure/CarbonFootprint.png}
+    \caption{Carbon footprint}
+    \label{carbon footprint}
+\end{minipage}
+\end{figure}
+
+
+Tourist arrivals cause carbon emissions, which can harm local ecosystems by first raising temperatures and subsequently leading to glacier melting and other adverse effects. We built a carbon footprint model to evaluate its impact.
+
+
+The literature \cite{effectOfTourism} shows that tourism, economic activity, energy use, and urbanization positively affect $CO_2$ emissions long-term. Based on Alaska's data \cite{Jenvir}, we also included $CH_4$ and $N_2O$ (Figure \ref{carbon footprint}) and derived the following formula from the literature:
+\begin{equation}
+\ln Em_x = \beta_0^{(x)} + \sum_{i=1}^4 \beta_i^{(x)} \ln Z_i + \epsilon_x,
+\label{emission}
+\end{equation}
+where:
+\begin{itemize}[nosep]
+  \item $Em_x$ denotes the emission quantity of pollutant $x$, where $x \in \{\mathrm{CO}_2, \mathrm{CH}_4, \mathrm{N}_2\mathrm{O}\}$
+  
+  \item $Z_i$ represents the $i$-th influencing factor,where $Z_i\in
+  \{\mathrm{TOR},\mathrm{GDP},\mathrm{ENG},\mathrm{URB}
+  \}$ which represents the annual tourist volume in Juneau, the annual Gross Domestic Product of Juneau, the annual energy consumption in Juneau, and the urbanization rate (proportion of the urban population), respectively.
+  \item $\beta_i^{(x)}$ indicates the regression coefficient of the $i$-th factor for pollutant $x$
+  
+  \item $\epsilon_x$ corresponds to the regression residual for pollutant $x$
+\end{itemize}
+
+The carbon footprint (or greenhouse gas footprint) is a quantitative measure of the total greenhouse gas emissions attributable to an activity, product, organization, or nation. It is typically expressed in metric tons of carbon dioxide equivalent ($\mathrm{CO}_2\mathrm{e}$). This leads to the formal expression of the carbon footprint as:
+\begin{equation}
+Em_{\text{CO}_2\text{e}} = \sum_{x=1}^3 \mathrm{GWP_x}\cdot Em_x ,
+\end{equation}
+where $\mathrm{GWP}_x$ denotes the Global Warming Potential\cite{GWP} of gas $x$ ($x \in \{\mathrm{CO}_2, \mathrm{CH}_4, \mathrm{N}_2\mathrm{O}\}$). 
+
+
+\subsubsection{Tourist-Generated Pollutant Model}
+\subsubsection*{Basic Model}
+
+Based on the data \cite{visitorCategory}, the purpose of tourism significantly affects tourists' stay patterns, consumption behavior, and the type and amount of waste and sewage generated in the local area, which in turn affects the overall environmental load. As shown in Figure \ref{Tourist Types}, tourists are categorized into four categories. This classification can help us to quantify more precisely the pollutants, such as garbage/sewage, brought by tourists.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figure/Tourist Types.pdf}
+\caption{Tourist Types}
+\label{Tourist Types}
+\end{figure}
+
+Tourists are classified into four categories denoted by $ I \in \{\mathrm{Vac}, \mathrm{VFR}, \mathrm{Bus}, \mathrm{BusP}\}$, corresponding to the aforementioned travel purposes. The key parameters are defined as:
+\vspace{-1pt}
+\begin{itemize}[nosep,topsep=0pt]
+  \item $T^{c}_i$: Annual visitor count for category $i$
+  \item $\ell_i$: Average length of stay for category $i$ 
+  \item $\alpha_{\mathrm{waste},i}$: Per capita daily waste generation rate 
+  \item $\rho_i$: Correction factor for local disposal rate
+  \item $W_{\mathrm{total}}(t)$: Gross solid waste generation in period $t$ 
+  \item $S_{\mathrm{total}}(t)$: Gross wastewater generation in period $t$ 
+\end{itemize}
+
+The estimation formula is shown as follows:
+\begin{equation}
+\begin{aligned}
+\begin{bmatrix}
+W_{\mathrm{total}},
+S_{\mathrm{total}}
+\end{bmatrix}^T
+=
+\sum_{i \in \{\mathrm{Vac, VFR, Bus, BusP}\}}
+\begin{bmatrix}
+\alpha_{\mathrm{waste},i},\alpha_{\mathrm{sewage},i}
+\end{bmatrix}^T
+\cdot T^{c}_{i} \cdot \ell_i \cdot \rho_i,
+\end{aligned}
+\end{equation}
+
+
+If there is no need to make a special distinction between local disposal rates, it is also possible to make $\rho_{i}=1$, incorporating it into the estimation of $\alpha_{waste, i}$.
+\subsubsection*{Seasonal Partitioning}
+
+The majority of tourists visiting Juneau are concentrated in the summer season. Therefore, the data is separated into peak ($t=1$) and off-peak seasons ($t=2$), allowing the establishment of a time series model with seasonal segmentation:
+\begin{equation}
+\begin{aligned}
+\begin{bmatrix}
+W_{\mathrm{total}}(t), 
+S_{\mathrm{total}}(t)
+\end{bmatrix}^T
+=
+\sum_{i \in \{\mathrm{Vac, VFR, Bus, BusP}\}}
+\begin{bmatrix}
+\alpha_{\mathrm{waste},i}(t), \alpha_{\mathrm{sewage},i}(t)
+\end{bmatrix}^T
+\cdot T^{c}_{i}(t) \cdot \ell_i(t).
+\end{aligned}
+\end{equation}
+
+\subsubsection*{Integration of Reduction Measures}
+The so-called reduction measures generally refer to reducing waste generation at the source or during usage. Examples include: restricting disposable products, promoting the use of personal water bottles, etc. 
+
+In the model, a \textbf{policy effectiveness coefficient} $RR_i$ is introduced to quantify the reduction effect of these measures on the per capita waste/sewage generation rate. It is estimated at the beginning of the policy issuance and then dynamically changes in conjunction with the degree of policy coercion and public acceptance. Therefore, the new time-series reduction formula as follows:
+
+\begin{equation}
+\begin{aligned}
+\!\!\!\! % 调整公式整体向左移动
+\begin{bmatrix}
+W_{\mathrm{total}}(t), 
+S_{\mathrm{total}}(t)
+\end{bmatrix}^T
+=
+\sum_{\tiny {i \in \{\mathrm{Vac, VFR, Bus, BusP}}\}}
+\begin{bmatrix}
+\alpha_{\mathrm{waste},i}(t), 
+\alpha_{\mathrm{sewage},i}(t)
+\end{bmatrix}^T
+\cdot \left(1 - \mathrm{RR}_i(t)\right)
+\cdot T^{c}_{i}(t) \cdot \ell_i(t).
+\end{aligned}
+\end{equation}
+
+
+\subsubsection*{Integrated Into Recycling \& Reuse}
+
+Even when waste is generated, not all of it enters landfills or is incinerated. The recycling rate $\theta_{cycle}$ can be defined as the proportion of waste diverted from conventional end-of-pipe disposal.
+
+\begin{equation}
+\widetilde{W}_{\mathrm{final}}(t)=
+\begin{bmatrix}
+1-\theta_{\mathrm{recycle}}(t)
+\end{bmatrix}\times W_{\mathrm{total}}(t),
+\label{Wfinal}
+\end{equation}
+where $\theta_{cycle}(t)$ denotes the overall recycling rate at time $t$, which can exist in parallel with reduction, and $W_{final}$ is the amount of end-of-pipe waste to be landfilled/incinerated at time $t$.
+
+\subsubsection*{Constraints}
+
+Let $C_W(t)$ be the maximum treatment capacity of the waste treatment facility in time period $t$, and $C_S(t)$ be the maximum treatment capacity of the wastewater treatment facility in time period $t$; $K_W$ denotes the ecological upper limit of the end-of-pipe discharge of garbage, and $K_S$ denotes the ecological upper limit of the water body's carrying capacity of wastewater discharge. The limiting equations for the amount of end-of-pipe garbage and wastewater for $\forall t$ are shown in Equation \eqref{multi-obj}.
+
+\subsubsection*{Comprehensive Environmental Indicator}
+
+\textbullet~Use the \textbf{Min-Max Normalization} method to normalize the carbon emission and pollutant indicators $Em_{CO2e}$, $W_{\text{total}}$, $S_{\text{total}}$, resulting in the normalized indicators $\tilde{Em}_{CO2e}$, $\tilde{W}_{\text{total}}$, $\tilde{S}_{\text{total}}$.
+
+
+\textbullet~Define EP and ESI
+
+\begin{equation}
+EP = \omega_1 \cdot \tilde{Em}_{CO2e} + \omega_2 \cdot \tilde{W}_{\text{total}} + \omega_3 \cdot \tilde{S}_{\text{total}}, \quad ESI = 1 - EP,
+\label{ESI}
+\end{equation}
+where $\omega_1, \omega_2, \omega_3$ are weighting factors ($\sum_{i=1}^3\omega_i = 1$) that reflect the relative priority of carbon emissions, waste, and sewage contributions to environmental pressure; $EP$ denotes the comprehensive environmental pressure index, where higher values indicate greater environmental burden.
+
+
+\subsection{Equitable Enrichment Model}\label{Equitable model}
+
+Tourism brings economic benefits but causes noise and congestion, affecting resident satisfaction. We developed a model to maximize satisfaction, considering constraints, using \textbf{fuzzy evaluation} and \textbf{entropy weight} methods, with innovations in \textbf{multi-group} evaluation and \textbf{interaction effects}.
+
+\subsubsection{Model Construction}
+
+\subsubsection*{Evaluation Indicator System Construction}
+
+We begin by introducing the four key metrics:
+\begin{itemize}[itemsep=2pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+    \item \textbf{Noise ($N$)}: Influx of tourists Tourists causes congestion, noise, and reduced resident satisfaction.
+    
+    \item \textbf{Housing Stress ($H$)}: Tourism reduces housing and raises costs, lowering satisfaction.
+    
+    \item \textbf{Congestion Level ($C$)}: Peak tourism overcrowds transit and attractions, disrupting residents and lowering satisfaction.
+    
+    \item \textbf{Employment \& Income ($I$)}: Tourism boosts the economy, creates jobs, and enhances resident satisfaction.
+\end{itemize}
+
+From the above analysis, the metrics $N$, $H$, and $C$ are \textbf{negative indicators},while $I$ is a \textbf{positive indicator}.
+
+\subsubsection*{Basic Model Construction}
+
+\noindent{\textbullet~Construction of Evaluation Set and Membership Functions}
+
+The evaluation set is defined as $V = \{\text{``Very Dissatisfied''}, \text{``Dissatisfied''}, \text{``Neutral''}, \text{``Satisfied''},\\ \text{``Very Satisfied''}\}$. After normalizing each indicator, we construct triangular fuzzy membership functions $\mu_i \in [0,1]$ for both positive and negative indicators.
+
+\noindent{\textbullet~Entropy-based Weight Determination}
+
+For the indicators $\{N, H, C, I\}$, the \textbf{entropy weight method} can be employed to determine their weights $w_i$ in a comprehensive evaluation. The procedure is as follows:
+    \begin{enumerate}[nosep]
+        \item Normalize all samples or scenarios
+        \item Calculate the entropy value of indicator $i$: 
+              $E_i = -k \sum_j r_{ij}\ln(r_{ij})$ (where $j$ denotes the $j$-th sample), 
+              with $k = 1/\ln(j_{\text{max}})$
+        \item Define the deviation degree as $d_i = 1 - E_i$, then normalize it to obtain the weight: 
+              $w_i = d_i / \sum_k d_k$
+    \end{enumerate}
+
+\noindent{\textbullet~Satisfaction Aggregation}
+
+For each indicator $i$, let $\mu_i$ denote the fuzzy evaluation membership degree and $w_i$ be the corresponding weight. The \textbf{Residents' Overall Satisfaction Index (RSI)} is then calculated as:
+\begin{equation}
+    RSI= \sum_{i\in\{N,H,C,I\}} w_i \,\mu_i,
+\end{equation}
+where the $RSI$ value lies within the interval $[0,1]$, and values closer to 1 indicate higher satisfaction levels.
+
+
+\subsubsection*{Model Innovation}
+
+In real-world scenarios, different resident groups exhibit varying sensitivities to individual indicators, coupled with \textbf{interaction effects} among these indicators. To better align with practical conditions, our model innovatively introduces the following enhancements:
+
+\noindent{\textbullet~Multi-Group Fuzzy Synthesis Evaluation}
+
+The age composition of urban residents is diverse, encompassing young adults, middle-aged individuals, and seniors. Their priorities regarding noise, housing pressure, crowding degree, and income vary significantly. Therefore, we categorize residents into groups $G_1$, $G_2$, $G_3$ (with proportions $\lambda_1,\lambda_2,\lambda_3$ respectively, where $ \sum_{i=1}^{3}\lambda_i =1 $). The aggregated satisfaction index is formulated as:
+
+\begin{equation}
+RSI_{\text{multi}} = \sum_{i=1}^3 \lambda_i\,RSI^{(G_i)}.
+\end{equation}
+where $\mathrm{RSI}^{(G_k)}$ denotes the satisfaction function for group $k$, calculated by
+$RSI^{(G_k)} = \sum_{i=1}^{3} w_i^{(k)} \mu_i^{(k)}$.
+
+
+\noindent{\textbullet~Interaction Effects}
+
+For instance, both "housing pressure" and "crowding" negatively impact resident satisfaction, but their combined effect is not simply additive due to interdependency. For scenarios where correlations exist among different indicators, we incorporate \textbf{second-order interaction terms} into the $\mathrm{RSI}$ formulation:
+\begin{equation}
+RSI_{\text{inter}} = \sum_{i} w_i \,\mu_i 
+\;+\; \sum_{p,q} \kappa _{pq}\,\mu_p\,\mu_q(p,q\in V),
+\end{equation}
+where $\kappa_{pq}$ represents the mutual influence coefficient between evaluation indicators $p$ and $q$.
+
+\subsubsection{Optimization objectives and constraints}
+To account for distinct interaction coefficients across different resident groups, we extend the interaction formulation as:
+\begin{equation}
+ RSI_{\mathrm{multi,~inter}}
+= \sum_{g=1}^{3}
+  \lambda_{g}
+  \Biggl[
+    \sum_{i} w_{i}^{(g)} \,\mu_{i}^{(g)}
+    \;+\;
+    \sum_{(p,q)\in V} \kappa _{pq}^{(g)} \,\mu_{p}^{(g)} \,\mu_{q}^{(g)}
+  \Biggr].
+  \label{RSI}
+\end{equation}
+where the interaction coefficient of group $k$with indicators $p,q$ is $\kappa_{pq}^{(k)}$.The goal is to maximize the value of Equation \eqref{RSI}.
+
+The constraints are as follows: 
+\begin{itemize}[itemsep=1pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+\item The satisfaction of group $k$ has a lower threshold of $\delta_k$. \item The weight $w_i$ ranges from 0 to 1
+\end{itemize}
+The constraint equation can be seen in Equation \eqref{multi-obj}.
+\subsection{Triple-E Multi-Objective Optimization Model}
+
+Integrating Economic Empowerment(\textit{Section \ref{Economy model}}), Ecological Equilibrium(\textit{Section \ref{Ecologial Model}}), and Equitable Enrichment(\textit{Section \ref{Equitable model}}) models, the Triple-E Model enables dynamic policy simulation.
+
+\subsubsection{Model construction}
+The multi-objective optimization model and constraints are derived from Equations \eqref{Enet}, \eqref{ESI}, \eqref{RSI}:
+
+\begin{equation}
+\begin{aligned}
+&\mathcal{F}(X) = \mathrm{max}\mathbf{\big[}\,E_{\text{net}}(X),\,ESI(X),\,RSI_{\mathrm{multi,inter}}(X)\mathbf{\big]}
+ \\
+&\text{s.t.}\quad
+\left\{
+\begin{aligned}
+&0 \le T_i \le T_{i,max} , \quad 0 \le p_i \le p_{i,\max},\quad i=1,2,\\
+& 0 \le A \le A_{\max}, \quad 0 \le \alpha \le 1,\\
+&\sum_{j} C_{\mathrm{ep},j}\bigl(E_j\bigr) \le B_{\mathrm{gt}},\quad E_j \ge 0,\\
+&\frac{\,N_{\mathrm{v}}\,\alpha_{v j} + N_r\,\alpha_{r j}\,}{C_j + E_j}
+  \;\le\; \overline{L}_j,\quad \forall j,\\
+& \widetilde{W}_{\mathrm{final}}(t) \leq C_W(t), \quad S_{\mathrm{total}}(t) \leq C_S(t),  \\
+& \sum_{t=1}^T \widetilde{W}_{\mathrm{final}}(t) \leq K_W, \quad \sum_{t=1}^T S_{\mathrm{final}}(t) \leq K_{\mathrm{S}},\\
+&RSI_{\mathrm{multi,~inter}} \ge \delta_k, \quad w_i \in [0,1],
+\end{aligned}
+\right.
+\end{aligned}
+\label{multi-obj}
+\end{equation}
+where $X = \{p_1,p_2,\alpha,\{E_j\},T_{1,\mathrm{max}},T_{2,\mathrm{max}}\}$ denotes the decision variables to be determined.
+
+\subsubsection{Generate Pareto frontiers}
+We adopted Pareto optimal solutions for the Triple-E model to balance economy, ecology, and equity. The computational procedure, detailed in pseudocode \ref{alg:triple_e_nsga2}, operates on decision variables from the Triple-E framework\cite{Pareto}. Penalty functions dynamically handle complex constraints to prevent population dominance by infeasible solutions.
+
+The resulting distribution of feasible solutions is visualized in Figure \ref{PF}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{figure/3D_scattered.pdf}
+\caption{Pareto Frontiers}
+\label{PF}
+\end{figure}
+
+
+\begin{algorithm}
+\setlength{\lineskip}{-5pt} % 减小行间距
+\caption{NSGA-II for Triple-E Tourism Optimization}
+\label{alg:triple_e_nsga2}
+\KwIn{Population size $N$, Max generations $G_{max}$, Decision variables $X = \{p_1, p_2, \alpha, \{E_j\}, T_{1,max}, T_{2,max}\}$}
+\KwOut{Pareto-optimal solutions $\mathcal{F}(X) = \{E_{\text{net}}, ESI, RSI\}$}
+
+\textbf{Step 1: Initialization}\\
+Generate initial population $P_0$ with $N$ random solutions in the decision space $X$\;
+Evaluate objectives $\mathcal{F}(X) = \{E_{\text{net}}, ESI, RSI\}$ for each $x \in P_0$\;
+Perform \textbf{Fast Non-dominated Sort} and assign crowding distances\;
+
+\textbf{Step 2: Evolutionary Process}\\
+\For{$G = 1$ to $G_{max}$}{
+    \textbf{Offspring Generation:}\\
+    Select parents using tournament selection based on rank and crowding distance\;
+    Apply crossover and mutation to generate offspring $Q_G$\;
+    
+    \textbf{Population Update:}\\
+    Combine current and offspring populations: $R_G = P_G \cup Q_G$\;
+    Perform Fast Non-dominated Sort on $R_G$ to form fronts $\mathcal{F} = \{\mathcal{F}_1, \mathcal{F}_2, \ldots\}$\;
+    Select top $N$ solutions based on dominance rank and crowding distance to form $P_{G+1}$\;
+    
+    \textbf{Objective Evaluation:}\\
+    Re-evaluate $\mathcal{F}(X)$ for all solutions in $P_{G+1}$\;
+}
+
+\textbf{Step 3: Output}\\
+Return Pareto front $\mathcal{F}(X)$ from the final population $P_{G_{max}}$\;
+\end{algorithm}
+
+
+
+\subsubsection{Policy Recommendations}
+
+Based on the distribution of the above solutions, we give economic preference measures, environmental preference measures, and social preference measures for the government to choose from. The effects of each type of measure and their mutual comparisons are shown in Figure \ref{radars}. The decision-making data available are shown in Table \ref{Result}:
+
+\begin{longtable}[H]{cccccccc}
+\caption{Decision-making results} \\
+\hline
+Strategy   & $p_1$  & $p_2$  & $E_1$ & $E_2$ & $E_3$ & $T_{1,\mathrm{max}}$ & $T_{2,\mathrm{max}}$ \\ \hline
+\endfirsthead
+%
+\hline
+Strategy   & $p_1$  & $p_2$  & $E_1$ & $E_2$ & $E_3$ & $T_{1,max}$ & $T_{2,max}$ \\ \hline
+\endhead
+%
+\hline
+\endfoot
+%
+\endlastfoot
+%
+Economy      & 7.20\% & 2.33\% & 30\% & 26\% & 37\% & 1563k & 1266k \\ 
+Environment  & 4.05\% & 1.66\% & 21\% & 15\% & 25\% & 1037k & 888k \\ 
+Equity    & 3.16\% & 0.81\% & 26\% & 20\% & 30\% & 1247k & 1073k \\ \hline
+\label{Result}
+\end{longtable}
+\vspace{-15pt} 
+{\fontsize{8pt}{10pt}\selectfont
+    \parbox{\textwidth}{\centering \textbf{Note:} $E_1$, $E_2$, and $E_3$ represent the expansion percentages for buildings, roads, and electricity infrastructure, respectively.}
+    }
+\vspace{-25pt} % 减少注释和后续内容之间的间距
+
+\subsubsection*{Economic Preference Measures}
+
+    Prioritize maximizing local tourism revenue and overall economic benefits while preventing severe ecological/social deterioration:
+    \begin{enumerate}[nosep]
+        \item \textbf{Elevate visitor carrying capacity limits}: Set higher $T_{1,\mathrm{max}}$ and $T_{2,\mathrm{max}}$ thresholds across all seasons to stimulate tourism-industrial chain development and boost GDP.
+        
+        \item \textbf{Augment tourism tax rates}: Implement moderate tax increases to amplify fiscal revenue, thereby accelerating economic growth.
+        
+        \item \textbf{Expand critical infrastructure}: Scale up housing, transportation, and power systems (as tabulated) to ensure operational resilience during peak seasons, reducing service strain while sustaining elevated tourism capacity.
+    \end{enumerate}
+    
+\subsubsection*{Environmental Preference Measures}
+Focus on ecological preservation and sustainable development as primary objectives:  
+    \begin{enumerate}[nosep]
+        \item \textbf{Impose stringent visitor caps}: Maintain reduced $T_{1,\mathrm{max}}$ and $T_{2,\mathrm{max}}$ thresholds across seasons to mitigate tourism-induced carbon emissions and wastewater/solid waste outputs, safeguarding glacial ecosystems, rainforests, and other fragile resources.
+        
+        \item \textbf{Optimize infrastructure scaling}: Excessive expansion increases carbon emissions and harms ecology; controlled visitor numbers ensure moderate expansion suffices.
+        
+        \item \textbf{Implement moderate tax increments}: Allocate eco-remediation funds through taxation. Coupled with strict visitation controls, calibrated tax rates appeal to higher-value tourist demographics while maintaining ecological integrity.
+    \end{enumerate}
+    
+\begin{figure}[H]
+    \centering
+    % 第一行的三张图片
+    \begin{subfigure}[b]{0.25\textwidth}
+        \includegraphics[width=\textwidth]{figure/radar1.png} 
+        \caption{Society-friendly}
+        \label{fig:image7}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.25\textwidth}
+        \includegraphics[width=\textwidth]{figure/radar2.png} 
+        \caption{Economy-friendly}
+        \label{fig:image2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.25\textwidth}
+        \includegraphics[width=\textwidth]{figure/radar3.png} 
+        \caption{Environment-friendly}
+        \label{fig:image3}
+    \end{subfigure}
+
+    \caption{Three Different Situations}
+    \label{radars}
+\end{figure}
+
+\subsubsection*{Social Preference Measures}
+
+Prioritize resident satisfaction and social equity as key drivers, mitigating resident-visitor tensions:
+    \begin{enumerate}[nosep]
+        \item \textbf{Moderate visitor flows}: Maintain balanced $T_{1,\mathrm{max}}$ and $T_{2,\mathrm{max}}$ to avoid overcrowding-induced resident distress while preserving tourism-dependent employment opportunities.
+        
+        \item \textbf{Calibrate infrastructure scaling}: Strategically expand public facilities to alleviate service congestion and public resource competition, ensuring baseline quality-of-life standards for locals.
+    \end{enumerate}
+
+
+
+
+\section{Temporal Feedback Allocation Model}
+This section explores how extra income can be reallocated to different projects and how those allocations feedback into our overall framework (see Figure \ref{feed-back}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figure/feed-back.pdf}
+\caption{Feed-Back Architecture}
+\label{feed-back}
+\end{figure}
+
+\subsection{Additional Income}
+The Tourism Economic Income Model (\textit{Section \ref{Tourism Economic Income Model}}) illustrates the economic revenue generated by tourism. To achieve sustainable development in economic, environmental, and social dimensions, a portion of the total income, denoted as $\alpha E_\mathrm{net}$, should be allocated for reinvestment.
+
+\subsection{Expenditure Categorization}
+To achieve sustainable development across economic, social, and ecological dimensions through our Triple-E framework, strategic investments should prioritize four key domains:
+\begin{itemize}[nosep]
+    \item \textbf{Environmental Initiatives}: Carbon-neutral technology retrofits, advanced pollutant treatment systems, etc.
+    
+    \item \textbf{Infrastructure Modernization}: Smart building clusters, transportation grid modernization, renewable energy integration, etc.  
+    
+    \item \textbf{Community Welfare Programs}: Housing affordability schemes, acoustic buffer installations for noise mitigation, etc.
+    
+    \item \textbf{Alternative Attraction Development}: Rainforest canopy trails, whale-watching platforms, and other satellite sites to alleviate congestion pressures.
+\end{itemize}
+
+Let $M_i$ be the amount spent on category $i$. Each $M_i$ satisfies:
+\begin{equation}
+    M_i = \alpha E_{\text{net}} \cdot \xi_i \quad 
+    \left( \xi_i \geq 0, \, \sum_{i=1}^{4} \xi_i = 1 \right),
+\end{equation}
+where $\xi_i$ is the allocation ratio for category $i$. These ratios $\{\xi_i\}$ become key decision variables in our Triple-E model.
+
+
+\subsection{Model Calibration}
+\subsubsection*{Environmental Initiatives (\texorpdfstring{$M_1$}{M1})}
+Environmental funds allocated to carbon-neutral technology retrofits reduce net carbon emissions, while pollutant treatment investments decrease total waste discharge. The original carbon footprint and pollutant models are accordingly calibrated:
+
+\begin{equation}
+\mathbf{Y}=\mathbf{Z}\circ\boldsymbol{\phi}(\mathbf{X},M_1)
+\end{equation}
+
+The corrected variable matrix is $\mathbf{Y} = 
+    \begin{bmatrix} 
+    Em'_{CO_2e},W'_{\text{total}},S'_{\text{total}} 
+    \end{bmatrix}^T$.
+The original variable matrix is $
+    \mathbf{Z} = 
+    \begin{bmatrix} 
+    Em_{CO_2e},W_{\text{total}},S_{\text{total}} 
+    \end{bmatrix}^T
+    $.
+The weight vector is $
+    \mathbf{X} = 
+    \begin{bmatrix} 
+    x_1,x_2,x_3 
+    \end{bmatrix}^T
+    (\sum_{i=1}^3 x_i = 1, x_i \in [0,1])
+    $, indicating the proportion of \(M_1\) allocated to each component.
+The correction coefficient matrix is $
+    \boldsymbol{\phi}(\mathbf{X}, M_1) = 
+    \begin{bmatrix} 
+    1 - \phi_1(x_1 M_1), 
+    1 - \phi_2(x_2 M_1),
+    1 - \phi_3(x_3 M_1) 
+    \end{bmatrix}^T
+    $.
+\(\phi_i(\cdot)\) is the ``emission reduction ratio'' function, modeled using an exponential form to reflect diminishing marginal benefits and the presence of a saturation value.
+\subsubsection*{Infrastructure (\texorpdfstring{$M_2$}{M2})}  
+\(M_2\) is allocated for infrastructure development (e.g., road expansion, building repairs, and improvements to power systems), which affects the \textbf{unit infrastructure capacity} and \textbf{expansion and maintenance costs}. Specifically:  
+\begin{itemize}[nosep]
+\item A portion of \(M_2\) is used to improve infrastructure quality, thereby enhancing its capacity. Given the diminishing marginal benefit of investment, \(\phi_4(M_2)\) is introduced to characterize this effect.  
+\item Another portion of \(M_2\) is utilized for infrastructure expansion and maintenance, offsetting part of the total cost of expansion and maintenance, which is linearly reflected in \(C_{\mathrm{infra},i}(E_i)\).  
+\end{itemize}  
+Thus, we have:  
+
+\begin{equation}
+\begin{aligned}
+&C_i^{\prime} = C_i(1+\phi_4(\eta_1M_2)), \quad 
+C_{\mathrm{infra},i}^{\prime}(E_i) = C_{\mathrm{infra},i}(E_i) - \eta_2 M_2.
+\end{aligned}
+\end{equation}
+
+where \(\eta_i\) represents the proportion of \(M_2\) allocated to improving infrastructure capacity and covering the total costs of infrastructure expansion and maintenance($\sum_{i=1}^{2} \eta_i = 1, \quad \eta_i \in [0, 1], \quad \forall i$).
+\subsubsection*{Resident Welfare (\texorpdfstring{$M_3$}{M3})}  \label{Resident I'}
+\(M_3\) is allocated to improving resident satisfaction. This affects four indicators, and the indicators are first adjusted as follows:
+
+
+
+\begin{equation}
+    \mathbf{X}^{\prime}=\mathbf{M}\cdot\mathbf{X},
+\end{equation}
+where the new indicator vector is given by $\mathbf{X'} = [N', H', C', I']^T$, while the original indicator vector is $\mathbf{X} = [N, H, C, I]^T$. The correction coefficient matrix is defined as:  
+$
+\mathbf{M} = \mathrm{diag}(1 - \phi_N(u_1 M_3),  
+1 - \phi_H(u_2 M_3),  
+1 - \phi_C(u_3 M_3),  
+1 + \phi_I(u_4 M_3)).  
+$
+The function \(\phi_i(\cdot)\) represents the effect coefficient of resident welfare on each indicator, which also characterizes marginal effects. \(u_i\) denotes the weight of \(M_3\) allocated to each indicator.  
+
+At this point, the new indicator set \(\{N', H', C', I'\}\) is established. Based on this, the membership functions \(\mu_i' \in [0,1]\) can be redefined to adjust the original model.  
+
+\subsubsection*{Tourist Attraction Development (\texorpdfstring{$M_4$}{M4})}  
+Considering the situation we mentioned in \textit{Section \ref{background}} , the development of alternative attractions is urgent. The benefits include:  
+\begin{itemize}[nosep]  
+\item Diversion of tourists, mitigating the impact of overtourism on glacier retreat and promoting ecological sustainability.  
+\item Enhancing tourist appeal, fostering economic sustainability.  
+\item Increasing job opportunities, improving resident satisfaction, and promoting social sustainability.  
+\end{itemize}  
+
+The submodel is constructed as follows:  \\
+\textbf{Tourist Redistribution Mechanism}  
+Let the number of existing attractions be \(Q_0\), the number of newly added attractions be \(Q\), the capacity of attraction \(i\) be \(P_i\), and the total number of visitors received by attraction \(i\) be \(V_i\). The overload level of attraction \(i\) is defined as \(L_i = (V_i - P_i) / P_i\). After adding \(Q\) new attractions, the average overload level of attractions in Juneau is given by:  
+
+\begin{equation}
+L_{\mathrm{ave}}=\frac{\sum_{i=1}^{Q_0+Q}L_i}{Q_0+Q},
+\label{Lave}
+\end{equation}
+
+We aim to minimize Eq\eqref{Lave}. Furthermore, it is subject to the constraint 
+$\sum_{i=1}^{Q_0+q}V_i=T$.\\
+\textbf{Attraction Model Adjustment}  
+Let the investment in attraction \(i\) be \(q_i\), and the attractiveness of attraction \(i\), denoted as \(A_i\), be positively correlated with \(q_i\), with diminishing marginal effects. Referring to the method used in Equation (10) to characterize marginal benefits, we define:  
+$
+A_i = \rho q_i \left(1 - \frac{A_{i,0}}{A_{i,\max}}\right).
+$
+Thus, the average attractiveness of all attractions, \(A_{\mathrm{ave}}\), is given by:  
+
+
+\begin{equation}
+    A_{\mathrm{ave}}=\frac{\sum_{i=1}^{Q_0+Q}A_i}{Q_0+Q},
+    \label{avae}
+\end{equation}
+
+We aim to minimize Equation \eqref{avae}. Furthermore, it is subject to the constraint 
+$\sum_{i=1}^{Q_0+q}V_i=T$.\\
+\textbf{Further Adjustment of the Social Model}  
+The greater the number of attractions developed, the more job opportunities are available for residents, which positively influences resident satisfaction. Therefore, the indicator \(I'\) in \textit{Section \ref{Resident I'}} is adjusted as $I'' = I' \times \left[1 + \phi_{I'}(M_4)\right]$.
+\subsection{Feedback of Revenue Investment}  
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figure/feed-back_details.pdf}
+\caption{How allocation feeds back into our model}
+\label{fb_details}
+\end{figure}
+
+All these changes loop back into the Triple-E model, updating economic, environmental, and social objectives. We solve the new set of constraints and objectives at each period $t$:
+
+\begin{equation}
+E_{\mathrm{net}}(t+1)=f(E_{\mathrm{net}}(t),\alpha(t),\xi_{i}(t),x_{i}(t),\eta_{i}(t),u_{i}(t),Q(t))
+\end{equation}
+
+
+The schematic diagram of capital flows and feedback is shown in Figure \ref{fb_details}.
+
+By simulating and solving the dynamic evolution of the Triple-E model over $N$ periods, the temporal evolution results are presented in Table \ref{Sequence result}. The detailed weight data are illustrated in Figure \ref{Sankey}.
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{figure/Sankey.png}
+\caption{Sankey Diagram}
+\label{Sankey}
+\end{figure}
+
+
+
+\begin{table}[H]
+\centering
+\caption{Multi-period Iterative Temporal Results}
+\begin{tabular}{cccccc}
+\toprule
+Periods $t$  
+& $E_{\mathrm{net}}(t)$
+& $M_1(t)$ 
+& $M_2(t)$
+& $M_3(t)$
+& $M_4(t)$
+\\
+\midrule
+1  & \$28.34M & \$2.06M & \$1.07M & \$1.01M & \$1.4M \\
+2  & \$29.51M & \$2.35M & \$1.13M & \$1.13M & \$2.3M   \\
+3  & \$31.44M & \$2.47M & \$1.22M & \$1.33M & \$1.6M  \\
+\bottomrule
+\end{tabular}
+\label{Sequence result}
+\end{table}
+
+The sensitivity analysis is presented in \textit{Section \ref{Sensitivity Analysis}}.
+
+
+
+
+
+
+
+
+\section{Spatial Adaptability of Model}
+
+
+The following sections will use \textbf{Santorini, Greece} (a Mediterranean island) and \textbf{Dubrovnik, Croatia} (a historic city) as examples to explore methods for model extension.
+
+\subsection{Mediterranean Island Model—Santorini}
+
+Mediterranean islands frequently face overtourism challenges such as freshwater shortages, fragile marine ecosystems, high logistics costs, and significant impacts on communities during peak seasons. The original model is extended and revised as follows:
+
+In the \textbf{Economic Empowerment Model}, the original components are retained, with the addition of the extra cost of freshwater $E_{\mathrm{water}}$ (for desalination or water transportation) and logistics cost $TC$ (expenses for transporting supplies to the island) as part of the operating costs.
+
+In the \textbf{Ecological Equilibrium Model}, the critical factor of ``marine ecological damage'' is incorporated. A normalized indicator $MarineDegrad(t)$ is introduced to represent the level of marine ecosystem degradation.
+
+In the \textbf{Equitable Enrichment Model}, ``water bill pressure'' is added as a negative indicator in the fuzzy evaluation. The sensitivity of different groups to seasonal price fluctuations (peak/off-peak) is included to refine the evaluation system for resident satisfaction.
+
+The three objective functions for Santorini are summarized as Equation \eqref{Island}:
+
+Based on this, with a series of constraints imposed, including water resource and budget limitations, a triple-objective optimization model is constructed as $\max [ E_\mathrm{net}^{(\mathrm{island})},\, ESI^{(\mathrm{island})},\, RSI^{(\mathrm{island})} ]$
+. This enables optimization to address the overtourism challenges in Santorini, ensuring its sustainability.
+\begin{equation}		
+		\resizebox{0.9\hsize}{!}{$\left\{\begin{aligned}
+		%公式内容
+        &E_{\mathrm{net}}^{(\mathrm{island})} \;=\; 
+    \sum_{s=1}^{2}\bigl[(r_s + p_s)\,T_s\bigr] 
+    \;-\;\sum_{s=1}^{2} \gamma_s \, T_s 
+    \;-\;\sum_{j}C_{\mathrm{infra},j}
+    \;-\;E_{\mathrm{water}}(T_1, T_2)-TC(T_1,T_2),
+\\[6pt]
+&RSI^{(\mathrm{island})} \;=\;
+    \sum_{g=1}^{G} \lambda_g
+    \Bigl[
+       \sum_{i} w_{i}^{(g)} \,\mu_{i}^{(g)}(T_1, T_2)
+       \;+\;\sum_{(p,q)} \kappa_{pq}^{(g)}\, \mu_p^{(g)}\, \mu_q^{(g)}
+    \Bigr],
+\\[6pt]
+&ESI^{(\mathrm{island})} \;=\;
+    1 
+    - \Bigl[
+      \omega_1 \,\widetilde{Em}_{\mathrm{CO_2e}}
+      + \omega_2 \,\widetilde{W}_{\mathrm{total}}
+      + \omega_3 \,\widetilde{S}_{\mathrm{total}}
+      + \omega_4 \,\widetilde{MarineDegrad}
+       \Bigr].
+	\end{aligned}\right.$}
+    \label{Island}
+\end{equation}
+
+\subsection{Historic City Model—Dubrovnik}
+
+Historic cities face challenges such as the vulnerability of heritage sites to damage with high restoration costs, the impact of commercialization, and the erosion of cultural ambiance. In the \textbf{Economic Empowerment Model}, a restoration cost function $HR$ is added.  In the \textbf{Ecological Equilibrium Model}, "carbon footprint" is replaced by a heritage damage function $HD$ and a commercialization impact function $CI$.  In the \textbf{Equitable Enrichment Model}, negative indicators such as the loss of cultural ambiance are incorporated into the evaluation system.
+
+The three objective functions for Dubrovnik are summarized as follows:
+
+\begin{equation}		
+		\resizebox{0.75\hsize}{!}{$
+        \left\{
+        \begin{aligned}
+        % 经济目标函数
+        &E_{\mathrm{net}}^{(\mathrm{ancient})} \;=\;
+        \sum_{s=1}^{2} \bigl[(r_s + p_s)\,T_s\bigr]
+        \;-\;\sum_{s=1}^{2} \gamma_s \, T_s
+        \;-\; HR(T_1,T_2)
+        \;-\; \sum_{j} C_{\mathrm{infra},j},
+        \\[6pt]
+        % 社会目标函数
+        &RSI^{(\mathrm{ancient})} \;=\;
+        \sum_{g=1}^{G} \lambda_g \Bigl[
+           \sum_{i} w_{i}^{(g)} \,\mu_{i}^{(g)}(T_1, T_2)
+           + \sum_{(p,q)} \kappa_{pq}^{(g)} \,\mu_p^{(g)}\, \mu_q^{(g)}
+        \Bigr],
+        \\[6pt]
+        % 环境目标函数
+        &ESI^{(\mathrm{ancient})} \;=\;
+        1 
+        - \Bigl[
+           \omega_1 \,\widetilde{HD}
+           + \omega_2 \,\widetilde{W}_{\mathrm{total}}
+           + \omega_3 \,\widetilde{S}_{\mathrm{total}}
+           + \omega_4 \,\widetilde{CI}
+        \Bigr].
+        \end{aligned}
+        \right.$}
+\end{equation}
+
+Similarly, a triple-objective optimization model, $\max [E_{\mathrm{net}}^{(\mathrm{ancient})},\, ESI^{(\mathrm{ancient})},\, RSI^{(\mathrm{ancient})}]$, is constructed by combining specific thresholds and management measures (e.g., daily visitor capacity limits for the historic city). This approach facilitates solving the overtourism challenges in Dubrovnik, ensuring its sustainability.
+
+\subsection{Model Transfer to Other Locations}
+
+From the above extensions of models for \textbf{Mediterranean islands} and \textbf{historic cities}, it is evident that our core principle is to maintain the overarching framework while adapting or extending individual sub-modules based on local conditions.
+
+The detailed operational process is illustrated in Figure \ref{Model Migration Flowchart}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{figure/flowchart.png}
+\vspace{-12pt}
+{\fontsize{8pt}{10pt}\selectfont
+    \parbox{\textwidth}{\centering *5D(Five Dimension): Infrastructure/Economy/Environment/Pollution/Society.}
+    }
+\vspace{-8pt}
+\caption{Model Migration Flowchart Design}
+\label{Model Migration Flowchart}
+\end{figure}
+
+
+\section{Stackelberg Game Model: Beyond Hotspots}
+
+In the tourism scenario of Juneau, multiple stakeholders—government, businesses, tourists, and residents—interact dynamically. The government formulates tax policies and investment plans; businesses decide on route frequencies and pricing; tourists choose whether to visit and which attractions to explore; and residents express their stance by supporting or opposing policies. Through \textbf{multi-party strategy formulation}, the model aims to promote less-visited locations or regions. Consequently, a Stackelberg game model is constructed, with the government acting as the leader.
+
+\noindent\textbullet~\textbf{Identification of Game Participants and Strategy Space}
+
+In this game model, the identification of participants and their corresponding strategy spaces is the first step, as detailed in Table \ref{strategySpace}.
+{\small
+\begin{longtable}[c]{lll}
+\caption{Game Participants and Strategy Space}
+\\
+\hline 
+Participant & Strategy Variable        & Strategy Description                    \\ \hline
+\endfirsthead
+%
+\endhead
+%
+\hline
+\endfoot
+%
+\endlastfoot
+%
+Government  & Tax rates $p_1,p_2$       & Tourist tax rates for peak and off-peak seasons \\
+            & Tourist limit $T_{max}$   & Maximum number of tourists at each attraction          \\
+            & Promotional investment $\xi_k^{promo}$ & Proportion of funds allocated for promoting less-visited attractions   \\
+Businesses  & Cruise frequency $n$     & Adjust route frequency to respond to tourist demand     \\
+            & Tour package pricing $q_k$ &  Tourists to  less-visited attractions using  discounts or bundled sales \\
+Tourists    & Visit choice $x_i$       & Choose visit times and attractions based on utility maximization \\
+Residents   & Protest intensity $\vartheta$ & Express dissatisfaction with overtourism through protests \\ \hline
+\label{strategySpace}
+\end{longtable}
+}
+\vspace{-25pt} % 减少和后续内容之间的间距
+
+\noindent\textbullet~\textbf{Construction of Payoff Functions for Participants}
+
+Based on the previously discussed model and the strategy variables within the strategy space, the following four payoff functions for participants are constructed:
+\begin{equation}
+\begin{cases}
+U_G = \sum_{i=1}^2 p_i \cdot T_i \cdot r_2^i + \omega_R \cdot RSI - \omega_E \cdot Em_{\mathrm{CO_2e}} - c_{\mathrm{protest}} \cdot \lambda, \\
+U_F = \sum_{i=1}^2 (r_1^i - \gamma_i) \cdot T_i - c_{\mathrm{ship}} \cdot n - \varphi \cdot \lambda, \\
+U_V = \sum_{k=1}^m \theta_k \ln(A_k) - \varphi \cdot \left(\frac{T_k}{C_k}\right)^2 - \sum_{i=1}^2 p_i \cdot T_i, \\
+U_R = w_{\mathrm{job}} \cdot I + w_{\mathrm{env}} \cdot ESI - w_{\mathrm{crowd}} \cdot \left(\frac{T}{N_{r}}\right),
+\end{cases}
+\end{equation}
+where, $U_G$, $U_F$, $U_V$, and $U_R$ represent the utility functions of the government, businesses, tourists, and residents, respectively. $T_i$ is determined by the tourist quantity equation in the economic model, Equation \eqref{tourists}; $C_{ship}$ denotes the operational cost of a single cruise trip, and $\varphi\cdot\vartheta$ represents the additional costs incurred due to protest activities. In the tourists' utility function, $A_k$ is influenced by the promotional investment $M_{4,k}$.
+
+
+\noindent\textbullet~\textbf{Equilibrium Solution of the Game}
+
+Since the decision-making sequence of the government and businesses can be regarded as a Stackelberg game structure, the optimization problems of each participant are solved hierarchically. The iterative algorithm for solving the equilibrium of this game is presented in Algorithm \ref{alg:game}.
+
+
+\begin{algorithm}[H]
+\setlength{\lineskip}{-2pt} % 减小行间距
+\SetAlgoLined
+\KwIn{Initial parameters: $A_k^{(0)}, T_{\max}^{(0)}$}
+\KwOut{Optimal policies $(p^*, T_{\max}^*, \xi^*)$}
+
+\For{$t=1$ to $T_{\max}$}{
+Follower optimization: \\
+\quad $n^{(t)} \leftarrow \arg\max U_F(p^{(t-1)})$ \\
+\quad $T^{(t)} \leftarrow f(n^{(t)}, p^{(t-1)})$ \\
+
+Leader optimization: \\
+\quad $(p^*, T_{\max}^*) \leftarrow \arg\max U_G(T^{(t)})$ \\
+
+Attraction update: \\
+\quad $A_k^{(t)} = \eta_k M_k^{\text{promo}}(1 - A_k^{(t-1)}/A_{\max})$
+}
+\caption{Stackelberg Equilibrium Solution}
+\label{alg:game}
+\end{algorithm}
+
+To further determine the equilibrium solution, the following system of equations must be solved to constrain the utility optimization conditions of each participant and account for residents' tolerance toward overtourism:
+\begin{equation}
+\begin{aligned}
+&\nabla\mathbf{U} = \mathbf{0}, & R_s \geq \delta,
+\end{aligned}
+\end{equation}
+where $\nabla=\text{diag}\left(\frac{\partial}{\partial p_1},\frac{\partial}{\partial p_2},\frac{\partial}{\partial p_n},\frac{\partial}{\partial x_1},\frac{\partial}{\partial x_2}\right)$, $\mathbf{U}=[U_G,U_G,U_F,U_V,U_V]^T$, and $R_s$ represents the protest intensity indicator of local residents, with $\delta$ denoting the tolerance threshold for overtourism. The \textbf{Newton iteration method} is employed to numerically solve the above nonlinear system of equations.
+
+Through the above iteration, the equilibrium solution of the game model satisfying the optimal conditions and constraints, $\bigl(p^*,\,T_{\max}^*,\,n^*,\,x_i^*\bigr)$, can be obtained. By substituting the three strategy parameters derived from the Triple-E model into this system, the tourist numbers and tax rates for glaciers, whale watching, and rainforests are illustrated in Figure \ref{Attrationvs}.
+
+When adopting the three strategies (\textbf{Economy, Environment, Equity}), the government’s decision variables \( p_1, p_2, T_{\text{max}}, \xi_k^{\text{promo}} \) are:
+
+\[
+\begin{aligned}
+\text{Economy:} & \quad \{ p_1 = 6.50\%, \, p_2 = 2.12\%, \, T_{\text{max}} = 20500, \, \xi_k^{\text{promo}} = 14.7\% \}, \\
+\text{Environment:} & \quad \{ p_1 = 3.02\%, \, p_2 = 1.19\%, \, T_{\text{max}} = 12400, \, \xi_k^{\text{promo}} = 24.3\% \}, \\
+\text{Equity:} & \quad \{ p_1 = 4.53\%, \, p_2 = 0.73\%, \, T_{\text{max}} = 10200, \, \xi_k^{\text{promo}} = 29.6\% \}.
+\end{aligned}
+\]
+
+
+
+
+
+From the results in Figure \ref{Attrationvs}, the promotion strategies for less-visited attractions/locations under the three strategies are as follows:
+\begin{itemize}[nosep]
+    \item \textbf{Economy-Oriented Strategy}: 
+    Increase tax rates and raise the overall tourist limit to maximize revenue, while allocating minimal promotional funds for less-visited attractions.
+
+    \item \textbf{Environment-Oriented Strategy}: 
+    Lower the tourist limit to reduce peak-season inflow, and devote more promotional funds to less-visited attractions. This spreads visitors more evenly and eases ecological pressure. Businesses respond by adjusting cruise frequencies and package pricing to attract tourists to these alternative sites.
+
+    \item \textbf{Equity-Oriented Strategy}: 
+    Reduce off-season tax rates to boost visits in quieter periods, limit the peak-season cap to address resident concerns, and allocate a larger share of promotional funds to less-visited attractions to attract additional tourists.
+\end{itemize}
+
+It can be seen that, through the Stackelberg game model, regardless of the preference strategy adopted, a significant number of tourists can be diverted to less-visited attractions/locations, achieving a better balance.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{figure/tourists.pdf}
+\caption{Tourist Numbers and Tax Rates \cite{GImage}\cite{WImage}\cite{RImage}}
+\label{Attrationvs}
+\end{figure}
+
+
+
+\section{Sensitivity Analysis}\label{Sensitivity Analysis}
+
+\subsection{Parameter Sensitivity}
+We conducted a local sensitivity analysis on three key parameters: the operational nonlinearity exponent $\gamma$, the economies-of-scale exponent $\sigma$, and the carbon emission factor $\omega_1$. Table~\ref{sensiPara} summarizes the outcomes.
+
+\begin{table}[ht]
+\centering
+\caption{Summary of Parameters and Metrics}
+\label{sensiPara}
+\begin{tabular}{cccccccc}
+\hline
+\textbf{Param} & \textbf{Variation} & \textbf{$E_{\text{net}}$} & \textbf{\%$\Delta E_{\text{net}}$} 
+ & \textbf{$ESI$} & \textbf{\%$\Delta ESI$} & \textbf{$RSI$} & \textbf{\%$\Delta RSI$} \\ \hline
+$\sigma$       & Baseline            & 206k                    & --                              & 0.512        & --                     & 0.734        & --                     \\
+$\sigma$       & -3\%                & 210k                    & +1.94\%                        & 0.515        & +0.59\%                & 0.739        & +0.69\%                \\
+$\sigma$       & +3\%                & 201k                    & -2.43\%                        & 0.509        & -0.67\%                & 0.730        & -0.52\%                \\
+$\gamma$       & Baseline            & 206k                    & --                              & 0.512        & --                     & 0.734        & --                     \\
+$\gamma$       & -3\%                & 208k                    & +0.97\%                        & 0.514        & +0.39\%                & 0.737        & +0.41\%                \\
+$\gamma$       & +3\%                & 203k                    & -1.46\%                        & 0.509        & -0.57\%                & 0.731        & -0.41\%                \\
+$\omega_1$     & Baseline            & 206k                    & --                              & 0.512        & --                     & 0.734        & --                     \\
+$\omega_1$     & -3\%                & 207k                    & +0.49\%                        & 0.515        & +0.59\%                & 0.734        & 0.00\%                 \\
+$\omega_1$     & +3\%                & 204k                    & -0.97\%                        & 0.510        & -0.39\%                & 0.734        & 0.00\%                 \\ \hline
+\end{tabular}
+\end{table}
+
+From Table~\ref{sensiPara}, $E_{\text{net}}$ is notably sensitive to $\sigma$ and $\gamma$, suggesting that modeling results depend heavily on these two exponents. In contrast, $ESI$ and $RSI$ exhibit smaller changes under variations of $\sigma$ and $\gamma$. All three indicators remain relatively insensitive to $\omega_1$, providing some buffer for the system, though the cumulative impact of $\omega_1$ may still matter in long-term scenarios.
+
+\subsection{Decision-Variable Sensitivity}
+We also examined how changes in two decision variables—the maximum tourist capacity $T_{\max}$ and the tax rate $p$—affect the three objectives. $T_{\max}$ and $p$ are varied within $\pm5\%$ and $\pm10\%$ ranges respectively while holding other factors constant yielded the objective-function trends in Figure~\ref{fig:sensitivity}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{figure/sensitivity analysis.png}
+    \caption{Objective Function Values vs. $T_{\max}$ and $p$}
+    \label{fig:sensitivity}
+\end{figure}
+
+As shown in Figure~\ref{fig:sensitivity}, the model remains robust under moderate ($\pm 5\%$) changes in $T_{\max}$ and $p$, with all three objective functions showing small deviations. At the same time, $T_{\max}$ has a stronger effect on $ESI$ than $p$, implying that capping tourist numbers is crucial for environmental protection. Both $T_{\max}$ and $p$ influence $E_{\text{net}}$ and $RSI$, making them key levers for balancing economic returns and resident satisfaction.
+
+\section{Discussion}
+
+\subsection{Strengths} 
+\begin{enumerate}[noitemsep,nolistsep]
+    \item \textbf{Multidimensional sustainability}: Integrating economic, ecological, and social goals.
+    \item \textbf{Dynamic temporal modeling}: Cross-cycle parameter iteration and reinvestment feedback.
+    \item \textbf{Adaptability to diverse tourism scenarios}: Modular design for islands, heritage cities, etc.
+    \item \textbf{Quantified metric system}: Standardized carbon footprints, fuzzy entropy-weighted satisfaction.
+\end{enumerate}
+
+\subsection{Weaknesses}
+\begin{enumerate}[noitemsep,nolistsep]
+    \item \textbf{Exclusion of exogenous shocks}: Extreme weather/policy shifts unaddressed (non-critical).
+    \item \textbf{Historical data dependency}: Resident satisfaction weights rely on past surveys.
+    \item \textbf{Static marginal utility}: Fixed diminishing returns of attraction function limits flexibility.
+\end{enumerate}
+\subsection{Future Work}
+
+To enhance the model’s adaptability and resilience in real-world scenarios, future efforts will prioritize dynamic responsiveness and data-driven precision. Key focuses include:
+
+\noindent{\textbullet~Dynamic External Shock Modeling}
+\begin{enumerate}[noitemsep,nolistsep]
+    \item Integrate exogenous variables, such as extreme weather events and policy changes, to enhance resilience against disruptions.
+    \item Quantify the cascading effects of external shocks on economic, environmental, and social objectives through climate models or policy simulations.
+\end{enumerate}
+
+\noindent{\textbullet~Real-time Data-driven Parameter Optimization}
+\begin{enumerate}[noitemsep,nolistsep]
+    \item Implement dynamic calibration mechanisms using real-time data, such as tourist flows and resident feedback, to minimize bias.
+    \item Apply advanced machine learning techniques, including reinforcement learning, for adaptive utility optimization and weight adjustments.
+\end{enumerate}
+\bibliographystyle{unsrt}   % 强制按引用顺序排序（更严格）
+\bibliography{references}
+
+
+
+
+
+\end{CJK}
+\end{document}
